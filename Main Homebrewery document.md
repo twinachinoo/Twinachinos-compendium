@@ -883,9 +883,8 @@ Criticality is a unique custom option. it's an appreciated damage increase at th
 
 ## rogue
 
-
 ### level 5: sneak attack die [in use]
-At level 5, your sneak attacks become more decisive and deadly. Your sneak attack die increase from a d6 to a d8.
+At level 5, your sneak attacks become more decisive and deadly. Your sneak attack die increase from a d6 to a d10. 
 
 ### level 6: Subclass progression [in use]
 At 6th level, you gain a feature from your Rogue subclass. Your subclass grants you features at 3rd, 6th, 19th, and 13th level.
@@ -914,20 +913,60 @@ Number of Uses. You can confer a Bardic Inspiration die a number of times equal 
 \column
 ## fighter
 
-### Champion level 3: martial champion [in use]
-Once per turn, when you deal damage with a martial weapon, you deal additional damage equal to your proficiency bonus.
+### level 10: Action surge (x2)
+You can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action, except the Magic action.
+:
+Once you use this feature, you can’t do so again until you finish a Short or Long Rest. Starting at level 10, you can use it twice before a rest but only once on a turn. Starting at level 17, you can use it thrice before a long rest.
 
 ### level 5: master of arms [in use]
 As a figher, you understand the techniques of each weapon more than anyone else. 
 :
 **Maneuvers.** You learn one maneuvers of your choice from the “Maneuver Options” list. Many maneuvers enhance an attack in some way. You can use only one maneuver per attack.
 :
-**Superiority Dice.** You have a Superiority Die, which is a d8. A Superiority Die is expended when you use it. You regain all expended Superiority Dice when you finish a Long Rest, and 1 die when you finish a short rest. 
+**Superiority Dice.** You have a Superiority Die, which is a d8. A Superiority Die is expended when you use it. You regain all expended Superiority Dice when you finish a Long Rest, and 1 die when you finish a short rest. If you already have superiority dice, these are added to your total pool.
 :
 You learn an additional maneuver of your choice, and gain an additional superiority dice, when you reach Fighter levels 9, 13, 17 an 20. Each time you learn a new maneuver, you can also replace one maneuver you know with a different one.
 :
 **Saving Throws.** If a maneuver requires a saving throw, the DC equals 8 plus your Strength or Dexterity modifier (your choice) and Proficiency Bonus.
 
+
+
+{{pageNumber,auto}}
+
+\page
+
+## cleric
+
+### level 10: Destructive divinity
+As a magic action, you present your holy symbol, and you channel divine power through your body and expel it in a 30ft emanation centered on you, capable of devastating damage. All creatures of your choice in this area must make a constitution saving throw or take 6d10 + your cleric level in radiant damage, and half as much on a successful save. 
+:
+Alternatively, select a different damage type or effect depending on your cleric domain. You can’t use this feature again until you finish a Long Rest.
+:
+**Forge, light**: fire damage <br>
+**arcana**: Force
+**War**: magical slashing, piercing, or bludgeoning (your choice) damage <br>
+**nature, tempest**: lightning damage <br>
+**trickery, knowledge**: psychic damage<br>
+**Death, grave, twilight**: necrotic damage<br>
+**Life**: Creatures of your choice restore 5d8 + your cleric level in hitpoints instead.
+
+### level 18: Divine intervention (x2)
+You can use divine intervention an additional time before you must finish a long rest.
+
+## druid
+### wildshape (now scales)
+
+##### Character Advancement
+| Druid Level | Known Forms | Max CR | Fly speed
+|:------------------|:-----:|:-----------------:|:-----------------:|
+| 2                 | 4     | 1/4                | No
+| 4               | 6     | 1/2                | No
+| 8               | 8     | 1                | Yes
+| 12             | 10     | 2           | Yes
+| 16             | 10     | 3               | Yes
+| 18            | 10     | 4                | Yes
+
+\column
 
 ## ranger 
 
@@ -943,10 +982,7 @@ hunter's mark no longer requires concentration.
 ### hunter's mark
 Using a Higher-Level Spell Slot. The damage die of this spell changes when you cast it with a spell slot of level 2 (1d8), 3 (d10), 4 (1d12) or 5+ (2d6)
 
-{{pageNumber,auto}}
-
 \page
-
 
 {{partCover}}
 
