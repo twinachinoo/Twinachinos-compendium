@@ -1002,24 +1002,14 @@ ___
 # new subclasses
 there are currently three new custom subclasses planned. 
 
-## Ranger: Spirit sword
 
-The borderlands are a distant, mysterious location on the edge of civilization, often told through druidic myths, a land of reflections, where the lines between planes blur, and the mind fragments within the endless mirrors. the rangers who wander them are silent, secluded nomads, with unknown motivations.
-
-### Level 3: borderlander Spells
-When you reach a Ranger level specified in the borderlander spells table, you thereafter always have the listed spells prepared.
-
-### spirit weapon
-When you take the attack action, your mirror blade attacks alongside you, making an attack roll against a creature of your choice within 60ft. On a hit, the spirit blade deals 1d8 + your wisdom modifier.
-
-\column
 
 ## rogue: mirrors
 
 Rogues of the Mirrors archetype hold an intimate connection with the space between light and dark, slipping past eyes and ears to vanish and reappear from thin air. They weave illusions not with magic, but through subtle psionic misdirection - editing themselves out from the perception of other creatures.
 
 ### level 3: phantom ambush
-you are most deadly when others haven't noticed you yet. whilst *invisible*, the number you need to roll to score a critical hit is reduced by 1. In addition, When you end the invisible condition by attacking a creature, if you hit, you add an additional 2d6 to that damage roll.
+you are most deadly when others haven't noticed you yet. whilst *invisible*, the number you need to roll to score a critical hit is reduced by 1. In addition, When you end the invisible condition by attacking a creature, if you hit, you add an additional 2d6 to that damage roll. This increases to 3d6 at level 9, 4d6 at level 13, and 5d6 at level 17,
 
 ### level 3: Mirror casting
 Your psionic focus allows you to replicate the effects of spells through an elegant mirroring.
@@ -1031,17 +1021,19 @@ At this level, you can expend a mirror slot to cast the spell *invisiblity*.
 ### level 9: improved illusions
 You can now expend two mirror slots to cast the spell *major image*. In addition, when you take your cunning action: hide, you can immediately expend mirror slots to cast a spell as part of the same bonus action.
 
+\column
 ### level 13: Vanish
 You can now expend three mirror slots to cast the spell *greater invisibility*. 
 
 ### level 13: soul mirroring
 whilst *invisible*, the number you need to roll to score a critical hit is now reduced by 2.
 
-
 ### level 17: With the wind
 You can now expend five slots to cast the spell *mislead*, and you can cast it once without expending any mirror slots. Once you cast this spell this way, you can't do so again until you finish a long rest. 
 :
 When you cast this spell, you may treat the spell attack rolls against selected creatures as melee weapon attack rolls, making them eligible for *sneak attack*.
+
+
 \page
 
 # commentary: the psion of 2024
