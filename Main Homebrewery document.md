@@ -579,12 +579,12 @@ Protected creatures gain a +2 bonus to their AC against ranged attack rolls, and
 #### Dark-shattering lance
 *4th level evocation (wizard)*
 
-**Casting Time:** :: 1 bonus action
+**Casting Time:** :: 1 action
 **Range:**        :: 120ft
 **Components:**   :: S, M
-**Duration:**     :: 1 hour
+**Duration:**     :: 8 hours
 
-You manifest a polearm of your choice from wisps of negative energy, which hovers beside you. Until the spell ends, as an action, you send the polearm towards a creature within range, and make a ranged spell attack roll. On a hit, the target takes 10d6 necrotic damage, and cannot regain hitpoints or grant another creature hitpoints for the duration of the spell.
+You manifest a polearm of your choice from wisps of negative energy, which vanishes into the air and reappears to pierce a creature within range. You make a ranged spell attack roll against them. On a hit, the target takes 10d6+6 necrotic damage, and they cannot recieve or grant hitpoints or temporary hitpoints for the duration of the spell.
 :
 Alternatively, you can manifest it as a javelin with a thrown range of 120ft (no long range), which uses the thrower's strength for the attack roll. The javelin benefits from any bonuses to ranged attack or damage rolls. 
 
@@ -627,7 +627,7 @@ You sink psychic fangs into a creature, piercing through physical defense. A cre
 **Components:**   :: V, S, M
 **Duration:**     :: 8 hours, Only one hollow projection can be active at one time
 
-You project a shield of shimmering magical energy to protect you and your allies, that moves with you, centered on you. Creatures of your choice within the radius of the spell gain a +2 bonus to their strength, dexterity and constitution saving throws.
+You project a shield of shimmering magical energy to protect you and your allies, that moves with you, centered on you. Creatures of your choice within the radius of the spell gain a +1 bonus to their armor class.
 
 :
 **At higher levels.**: When you cast this spell using a spell slot of 4th level or higher, the AC and saving throw bonus increases by 1 for every slot above 3rd level.
@@ -642,7 +642,7 @@ You project a shield of shimmering magical energy to protect you and your allies
 **Components:**   :: V, S, M 
 **Duration:**     :: 8 hours, Only one hollow projection can be active at one time
 
-you project shimmering magical energy that crystallizes around up to six creatures of your choice within range. When an attack roll is made against a creature affected by this spell, the attacking creature takes 2 points of force damage, regardless if the attack hits or misses. 
+you project shimmering magical energy that crystallizes around up to six creatures of your choice within range. When a creature affected by the spell is hit with an attack roll, the attacking creature takes 2 points of force damage. 
 :
 **At higher levels.**: When you cast this spell using a spell slot of 3rd level or higher, the force damage increases by 1 for every slot above 2nd level.
 
@@ -849,16 +849,14 @@ These are a collection of house rules gathered over time playing with multiple d
 The new beshadowed blast feature is much more impactful on a 2014 warlock than a 2024 warlock, as the latter learns more invocations and spells. 
 
 ### bard
-These are very much campaign specific house rules, due to the length of time between long rests in my campaigns, bard simply replenishes all their bardic inspiration on a short rest, and regains the song of rest feature. These features mean the bard can still use their signiature abilities between long rests, and they actually *help* recovery during short rests with SoR.
-:
-Don't kill me. I know swords bard exists.
+These are campaign specific house rules, due to the length of time between long rests in my campaigns, bard simply replenishes all their bardic inspiration on a short rest, and regains the song of rest feature. These features mean the bard can still use their signiature abilities between long rests. 
 
 ### fighter
-:
-Fighter's great in 24. The champion is still considered the worst subclass, though, so their buff buff is mainly aimed at helping weaker builds just...do more damage - PB damage once per turn doesn't help the sweaty crossbow expert a lot, but it does make sword and board feel a bit nicer. 
+
+Fighter's great in 24. It's a common request to add scaling superiority dice into their base class, so here it is. An additional use of action surge between their two existing uses is also nice.
 
 #### master of arms
-The implementation of adding maneuvers and superiority dice into the base class is a common house rule for the fighter. This is a noticeable power boost, so I've chosen to grant the dice and maneuver gains at important "spike" levels - 5, 9, 13, 17, mirroring half caster progression. This also means they gain a direct damaging feature on levels 9 and 13. I would only reccomend this if the fighter doesn't already get scaling dice from their subclass.
+Adding maneuvers and superiority dice into the base class is a noticeable power boost, so I've chosen to grant the dice and maneuver gains at important "spike" levels - 5, 9, 13, 17, mirroring half caster progression. This also means they gain a direct damaging feature on levels 9 and 13. 
 
 
 \column
@@ -867,15 +865,16 @@ The implementation of adding maneuvers and superiority dice into the base class 
 Ranger's *favoured foe* has been updated to allow the expenditure of multiple uses of the ability to upcast hunter's mark, which can be useful for low-encounter number adventuring days. Furthermore, hunter's mark no longer requires concentration by level 10, which is after their powerful, concentration 3rd level spells come online.
 
 ### rogue
-There's a lot to say about rogue, and that's because it's maybe my favourite class. Rogue damage is considered fine for T(ier) 1 play, levels 1-4. T2 is when they really begin to fall off without extra attack. Are these new features individually as good as extra attack? No. I don't think rogues should get Extra attack, and their current 2024 identity still focuses on a single, precise strike. 
+There's a lot to say about rogue, and that's because it's maybe my favourite class. Rogue damage is considered fine for Tier 1. T2 is when they suffer without extra attack. Are these new features individually as good as extra attack? No. I don't think rogues should get Extra attack, and their current 2024 identity still focuses on a single, precise strike. 
 
-#### d8 sneak attack
+#### sneak attack dice increase
 This is less powerful than it seems, but it scales much nicer into late game play. 
 
 #### Subclass feature
 With the exception of the arcane trickster, the rogue subclass features at mid levels are not so cripplingly strong, that they can't be given out earlier. The rogue is the only class that waits until level 9 for their second subclass feature. This does mean I will have to create a level 17 feature for the class. This also helps their class power in the notorious level 5-6 range.
+
 #### critcality
-Criticality is a unique custom option. it's an appreciated damage increase at this breakpoint level, but ability to nova is the real selling point - dump 10d6 or 10d8 on someone you *Really*, really want dead. It gives a "pseudo auto crit" - allowing them to turn a sneak attack hit into a crit *after the attack lands*, so it's not a free auto-crit.
+Criticality is a unique custom option. it's an appreciated damage increase at this breakpoint level, but ability to nova is the real selling point. It gives a "pseudo auto crit" - allowing them to turn a sneak attack hit into a crit *after the attack lands*, so it's not a free auto-crit.
 
 
 {{pageNumber,auto}}
@@ -884,21 +883,21 @@ Criticality is a unique custom option. it's an appreciated damage increase at th
 ## rogue
 
 ### level 5: sneak attack die [in use]
-At level 5, your sneak attacks become more decisive and deadly. Your sneak attack die increase from a d6 to a d10. 
+At level 5, your sneak attacks become more decisive and deadly. You gain two sneak attack dice this level instead of 1, and likewise at level 11 and 17.
 
 ### level 6: Subclass progression [in use]
-At 6th level, you gain a feature from your Rogue subclass. Your subclass grants you features at 3rd, 6th, 19th, and 13th level.
+At 6th level, you gain a feature from your Rogue subclass. Your subclass grants you features at 3rd, 6th, 9th, and 13th level.
 :
 This applies for all subclass except the arcane trickster.
 
-### level 11: criticality
-When you hit a creature and are eligible for sneak attack, you can choose to turn that hit into a critical hit. You regain the ability to use this feature after a short rest.
+### level 10: criticality
+When you hit a creature and are eligible for sneak attack, you can choose to turn that hit into a critical hit. You regain the ability to use this feature after a short rest. 
 
 ## warlock 
 ### level 1: beshadowed blast
 A warlock's signiature channel of their eldritch magic is in their *eldritch blast*. 
 :
-you learn the *eldritch blast* cantrip, and gain the *agonizing blast* invocation. These do not count towards the number of cantrips or invocations you know.
+you learn the *eldritch blast* cantrip, and gain the *hex* spell. These do not count towards the number of cantrips or spells you know.
 
 ## bard
 
@@ -937,21 +936,27 @@ You learn an additional maneuver of your choice, and gain an additional superior
 
 ## cleric
 
-### level 10: Destructive divinity
-As a magic action, you present your holy symbol, and you channel divine power through your body and expel it in a 30ft emanation centered on you, capable of devastating damage. All creatures of your choice in this area must make a constitution saving throw or take 6d10 + your cleric level in radiant damage, and half as much on a successful save. 
+### level 10: divine intervention
+When you take the magic action of your *divine intervention* feature, you can instead choose to channel the essence of your divine deity or pantheon into a destructive blast of energy, a sacred weapon, or restore vigor to your allies, Depending on your divine domain. 
 :
-Alternatively, select a different damage type or effect depending on your cleric domain. You can’t use this feature again until you finish a Long Rest.
+**Light, twilight**: All creatures of your choice in a 30ft emanation centered on you must make a constitution saving throw or take 6d10 + your cleric level in radiant damage, and half as much on a successful save. 
 :
-**Forge, light**: fire damage <br>
-**arcana**: Force
-**War**: magical slashing, piercing, or bludgeoning (your choice) damage <br>
-**nature, tempest**: lightning damage <br>
-**trickery, knowledge**: psychic damage<br>
-**Death, grave, twilight**: necrotic damage<br>
-**Life**: Creatures of your choice restore 5d8 + your cleric level in hitpoints instead.
+**Grave, Death**: All creatures of your choice in a 30ft emanation centered on you must make a constitution saving throw or take 6d10 + your cleric level in necrotic damage, and half as much on a successful save. 
+:
+**trickery**: All creatures of your choice in a 30ft emanation centered on you must make a constitution saving throw or take 6d10 + your cleric level in poison damage, and half as much on a successful save. 
+:
+**tempest**: All creatures of your choice in a 30ft emanation centered on you must make a constitution saving throw or take 6d10 + your cleric level in lightning damage, and half as much on a successful save. 
+:
+**Forge, War:** You summon a +2 simple or martial melee weapon of your choice, that is considered a magical weapon. When you use this feature again, the previous weapon dissapears. at level 18, this becomes a +3 weapon instead.
+:
+**Arcana, Knowledge**: you and a creature of your choice regain spell slots up to a total number of spell levels equal to your proficiency bonus.
+:
+**Nature, Life**: One creature of your choice regains 6d10 + your cleric level in hitpoints, and is restored as if by the *greater restoration* spell.
 
 ### level 18: Divine intervention (x2)
 You can use divine intervention an additional time before you must finish a long rest.
+
+\column
 
 ## druid
 ### wildshape (now scales)
@@ -965,8 +970,6 @@ You can use divine intervention an additional time before you must finish a long
 | 12             | 10     | 2           | Yes
 | 16             | 10     | 3               | Yes
 | 18            | 10     | 4                | Yes
-
-\column
 
 ## ranger 
 
@@ -987,7 +990,7 @@ Using a Higher-Level Spell Slot. The damage die of this spell changes when you c
 {{partCover}}
 
 # part: 4
-## the psion
+## Work in progress
 
 ___
 
@@ -995,6 +998,50 @@ ___
   ![yeah](https://i.pinimg.com/1200x/8c/ad/f4/8cadf4018cfc329512ac09e5f9374861.jpg){position:absolute,bottom:px,right:0px,height:130%}
 }}
 
+\page
+# new subclasses
+there are currently three new custom subclasses planned. 
+
+## Ranger: Spirit sword
+
+The borderlands are a distant, mysterious location on the edge of civilization, often told through druidic myths, a land of reflections, where the lines between planes blur, and the mind fragments within the endless mirrors. the rangers who wander them are silent, secluded nomads, with unknown motivations.
+
+### Level 3: borderlander Spells
+When you reach a Ranger level specified in the borderlander spells table, you thereafter always have the listed spells prepared.
+
+### spirit weapon
+When you take the attack action, your mirror blade attacks alongside you, making an attack roll against a creature of your choice within 60ft. On a hit, the spirit blade deals 1d8 + your wisdom modifier.
+
+\column
+
+## rogue: mirrors
+
+Rogues of the Mirrors archetype hold an intimate connection with the space between light and dark, slipping past eyes and ears to vanish and reappear from thin air. They weave illusions not with magic, but through subtle psionic misdirection - editing themselves out from the perception of other creatures.
+
+### level 3: phantom ambush
+you are most deadly when others haven't noticed you yet. whilst *invisible*, the number you need to roll to score a critical hit is reduced by 1. In addition, When you end the invisible condition by attacking a creature, if you hit, you add an additional 2d6 to that damage roll.
+
+### level 3: Mirror casting
+Your psionic focus allows you to replicate the effects of spells through an elegant mirroring.
+:
+You gain a number of mirror slots equal to your proficiency bonus, and you regain all expended uses when you finish a short or long rest. Mirror slots can be used in place of spell slots to cast certain spells. When you do so, you can cast the spells psionically, without performing the somatic or verbal components.
+:
+At this level, you can expend a mirror slot to cast the spell *invisiblity*.
+
+### level 9: improved illusions
+You can now expend two mirror slots to cast the spell *major image*. In addition, when you take your cunning action: hide, you can immediately expend mirror slots to cast a spell as part of the same bonus action.
+
+### level 13: Vanish
+You can now expend three mirror slots to cast the spell *greater invisibility*. 
+
+### level 13: soul mirroring
+whilst *invisible*, the number you need to roll to score a critical hit is now reduced by 2.
+
+
+### level 17: With the wind
+You can now expend five slots to cast the spell *mislead*, and you can cast it once without expending any mirror slots. Once you cast this spell this way, you can't do so again until you finish a long rest. 
+:
+When you cast this spell, you may treat the spell attack rolls against selected creatures as melee weapon attack rolls, making them eligible for *sneak attack*.
 \page
 
 # commentary: the psion of 2024
@@ -1054,7 +1101,7 @@ How about permenant destructive state? Permenant flight, and an additional energ
 Overral decent, some features changed to reduce psionic energy die overreliance. And since their base telepathy is better, their 6th level feature simply buffs it.
 
 #### level 3: mind infiltrator
-This costs a full 2nd level spell slot and a psionic energy die. And that's the entire subclass feature. Are we noticing a pattern? detect thoughts is a great spell, but a subclass dedicated to telepathy should be able to do it at little cost.
+This costs a full 2nd level spell slot and a psionic energy die. And that's the entire subclass feature. Are we noticing a pattern? Gave them free casts.
 
 #### level 6: Potent thoughts
 just adds +60 feet to your telepathy. Again, already gain base telepathy for free.
