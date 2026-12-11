@@ -35,81 +35,82 @@ ___
 # this is the everything book.
 Welcome, travellers from afar. Thank you for playing in a twinachino campaign. Below is content that is used in all of my campaigns, though not all of it will be made avaliable at once. Consider this a compendium for all my homebrew.
 
-
 {{toc,wide
 # Contents
 
-- ### [{{ this is the everything book.}}{{ 3}}](#p3)
 - ### [{{ usage of custom features}}{{ 4}}](#p4)
 - ### [{{ new conditions}}{{ 5}}](#p5)
 - #### [{{ spell (and other) buffs}}{{ 5}}](#p5)
 - #### [{{ coated with acid}}{{ 5}}](#p5)
-- #### [{{ off balance}}{{ 5}}](#p5)
 - #### [{{ class specific conditions}}{{ 5}}](#p5)
   - [{{ shadowflame}}{{ 5}}](#p5)
   - [{{ Hollow projection}}{{ 5}}](#p5)
-- ### [{{ part: 1}}{{ 6}}](#p6)
-- ### [{{ new spells by class}}{{ 7}}](#p7)
-- #### [{{ ranger….}}{{ 7}}](#p7)
-- #### [{{ druid}}{{ 7}}](#p7)
-- #### [{{ bard}}{{ 7}}](#p7)
-- #### [{{ artificer}}{{ 7}}](#p7)
-- #### [{{ warlock}}{{ 7}}](#p7)
-- #### [{{ what’s next? + work in progress}}{{ 7}}](#p7)
-- #### [{{ magical consumables}}{{ 8}}](#p8)
-  - [{{ mana potions}}{{ 8}}](#p8)
-  - [{{ runes}}{{ 8}}](#p8)
-- ### [{{ spells}}{{ 9}}](#p9)
-- #### [{{ Ranger: Elemental arrows}}{{ 9}}](#p9)
-- #### [{{ druid spells}}{{ 10}}](#p10)
-- #### [{{ bard spells}}{{ 11}}](#p11)
-- #### [{{ Wizard spells}}{{ 12}}](#p12)
-- #### [{{ warlock spells}}{{ 12}}](#p12)
-- #### [{{ artificer: Hollow projections}}{{ 13}}](#p13)
-- ### [{{ part: 2}}{{ 14}}](#p14)
-- ### [{{ martials like good feats}}{{ 15}}](#p15)
-- #### [{{ feat scaling?}}{{ 15}}](#p15)
-- #### [{{ fighting styles}}{{ 15}}](#p15)
-  - [{{ magus}}{{ 15}}](#p15)
-  - [{{ focused aim}}{{ 15}}](#p15)
-  - [{{ Lethal accuracy}}{{ 15}}](#p15)
-  - [{{ Dextrous}}{{ 15}}](#p15)
-  - [{{ Critical disaster}}{{ 15}}](#p15)
-  - [{{ weapon expert}}{{ 15}}](#p15)
-- ### [{{ New invocations}}{{ 16}}](#p16)
-- #### [{{ level 1}}{{ 16}}](#p16)
-- #### [{{ level 2}}{{ 16}}](#p16)
-- #### [{{ level 5}}{{ 16}}](#p16)
-- #### [{{ level 7}}{{ 16}}](#p16)
-- #### [{{ level 9}}{{ 16}}](#p16)
-- ### [{{ part: 3}}{{ 17}}](#p17)
-- ### [{{ new class features}}{{ 18}}](#p18)
-- #### [{{ design commentary}}{{ 18}}](#p18)
-  - [{{ warlock}}{{ 18}}](#p18)
-  - [{{ bard}}{{ 18}}](#p18)
-  - [{{ fighter}}{{ 18}}](#p18)
-  - [{{ ranger}}{{ 18}}](#p18)
-  - [{{ rogue}}{{ 18}}](#p18)
-- #### [{{ rogue}}{{ 19}}](#p19)
-  - [{{ level 5: improved critical}}{{ 19}}](#p19)
-  - [{{ level 5: sneak attack die [in use]}}{{ 19}}](#p19)
-  - [{{ level 6: ASI [in use]}}{{ 19}}](#p19)
-  - [{{ level 9: Criticality}}{{ 19}}](#p19)
-- #### [{{ warlock}}{{ 19}}](#p19)
-  - [{{ level 1: beshadowed blast}}{{ 19}}](#p19)
-- #### [{{ bard}}{{ 19}}](#p19)
-  - [{{ level 1: bardic inspiration [in use]}}{{ 19}}](#p19)
-  - [{{ level 2: song of rest [in use]}}{{ 19}}](#p19)
-- #### [{{ fighter}}{{ 19}}](#p19)
-  - [{{ Champion level 3: martial champion [in use]}}{{ 19}}](#p19)
-  - [{{ level 5: master of arms [in use]}}{{ 19}}](#p19)
-- #### [{{ ranger}}{{ 19}}](#p19)
-  - [{{ Level 1: Favored Enemy}}{{ 19}}](#p19)
-  - [{{ level 2: elemental quiver}}{{ 19}}](#p19)
-- ### [{{ part: 4, WIP}}{{ 20}}](#p20)
-- ### [{{ commentary: the psion of 2024}}{{ 21}}](#p21)
-- ### [{{ psionic spells}}{{ 25}}](#p25)
+- ## [{{ part: 1}}{{ 6}}](#p6)
+- ### [{{ spells}}{{ 8}}](#p8)
+- #### [{{ Ranger: Elemental arrows}}{{ 8}}](#p8)
+- #### [{{ druid spells}}{{ 9}}](#p9)
+- #### [{{ bard spells}}{{ 9}}](#p9)
+- #### [{{ Wizard spells}}{{ 10}}](#p10)
+- #### [{{ warlock spells}}{{ 10}}](#p10)
+- #### [{{ artificer spells}}{{ 10}}](#p10)
+- #### [{{ magical consumables}}{{ 11}}](#p11)
+  - [{{ mana potions}}{{ 11}}](#p11)
+  - [{{ runes}}{{ 11}}](#p11)
+- ## [{{ part: 2}}{{ 12}}](#p12)
+- ### [{{ martials like good feats}}{{ 13}}](#p13)
+- #### [{{ feat scaling?}}{{ 13}}](#p13)
+- #### [{{ fighting styles}}{{ 13}}](#p13)
+  - [{{ magus}}{{ 13}}](#p13)
+  - [{{ Lethal accuracy}}{{ 13}}](#p13)
+  - [{{ Dextrous}}{{ 13}}](#p13)
+  - [{{ Critical disaster}}{{ 13}}](#p13)
+  - [{{ weapon expert}}{{ 13}}](#p13)
+- ### [{{ New invocations}}{{ 14}}](#p14)
+
+- ## [{{ part: 3}}{{ 15}}](#p15)
+- ### [{{ Full-caster progression changes}}{{ 16}}](#p16)
+- #### [{{ compensation in late game}}{{ 16}}](#p16)
+- #### [{{ new Caster spell slot progression tables}}{{ 17}}](#p17)
+  - [{{ full caster spell slot progression}}{{ 17}}](#p17)
+  - [{{ warlock spell slot progression}}{{ 17}}](#p17)
+- #### [{{ adjusted endgame caster features}}{{ 18}}](#p18)
+- #### [{{ wizard}}{{ 18}}](#p18)
+  - [{{ level 15: spell mastery}}{{ 18}}](#p18)
+  - [{{ level 18: Signature Spells}}{{ 18}}](#p18)
+  - [{{ Level 20: The Height of Magic}}{{ 18}}](#p18)
+- #### [{{ sorcerer}}{{ 18}}](#p18)
+  - [{{ level 15: arcane overflow}}{{ 18}}](#p18)
+- #### [{{ cleric}}{{ 18}}](#p18)
+  - [{{ level 15: destroy undead}}{{ 18}}](#p18)
+  - [{{ level 17: Enhanced Divine intervention}}{{ 18}}](#p18)
+- #### [{{ druid}}{{ 18}}](#p18)
+  - [{{ wildshape (CR scaling)}}{{ 18}}](#p18)
+- #### [{{ warlock}}{{ 18}}](#p18)
+  - [{{ level 20: additional pact magic slot}}{{ 18}}](#p18)
+- #### [{{ ranger}}{{ 18}}](#p18)
+  - [{{ Level 10: Relentless Hunter}}{{ 18}}](#p18)
+- ### [{{ optional class features}}{{ 19}}](#p19)
+- #### [{{ design commentary}}{{ 19}}](#p19)
+- #### [{{ rogue}}{{ 20}}](#p20)
+  - [{{ level 5: sneak attack die [in use]}}{{ 20}}](#p20)
+  - [{{ level 6: Subclass progression [in use]}}{{ 20}}](#p20)
+- #### [{{ warlock}}{{ 20}}](#p20)
+  - [{{ level 1: beshadowed blast}}{{ 20}}](#p20)
+- #### [{{ bard}}{{ 20}}](#p20)
+  - [{{ level 1: bardic inspiration [in use]}}{{ 20}}](#p20)
+  - [{{ level 2: song of rest [in use]}}{{ 20}}](#p20)
+- #### [{{ fighter}}{{ 20}}](#p20)
+  - [{{ level 10: Action surge (x2)}}{{ 20}}](#p20)
+- #### [{{ monk}}{{ 20}}](#p20)
+  - [{{ level 9: ki reserve}}{{ 20}}](#p20)
+- #### [{{ ranger}}{{ 20}}](#p20)
+  - [{{ Level 1: Favored Enemy}}{{ 20}}](#p20)
+  - [{{ hunter’s mark}}{{ 20}}](#p20)
+- #### [{{ cleric}}{{ 21}}](#p21)
+  - [{{ level 10: divine intervention}}{{ 21}}](#p21)
+- ## [{{ part: 4: WIP}}{{ 22}}](#p22)
 }}
+
 
 
 
@@ -175,11 +176,6 @@ This effect becomes permenant against a *construct*-type creature, or at least, 
 :
 *vitriolic sphere* now also inflicts *coated with vicious acid* on a failed save.
 
-### off balance
-Seeing as strength-based melee martials can get screwed over a million different ways with conditions, this condition gives characters an oppertunity to screw over a rogue. 
-:
-**off balance**: The affected creature gains disadvantage on dexterity checks and saving throws, and can no longer take the dash or dodge actions. A creature recovers from being off balance at the start of their next turn.
-
 \column
 ## class specific conditions
 
@@ -232,11 +228,8 @@ they're also non-concentrationm meaning rangers might be able to do something wh
 :
 ##### 2nd Level 
 - caustic arrow
-- smoldering arrow
 - pressurised gale
 
-##### 3rd Level 
-- primal shell
 }}
 
 
@@ -253,11 +246,8 @@ Druid's spell list is already fantastic, and the only spells provided here are t
 - 
 ##### 2nd Level 
 - acidic exhalation
-
 - pressurised gale
 
-##### 3rd level
-- primal shell
 ##### 4th Level 
 - Mote of moonlight
 
@@ -295,9 +285,6 @@ We’ve introduced the artificer’s new custom mechanic, hollow projection, in 
 ##### 3rd Level 
 - Hollow projection: shield
 
-##### 4th Level 
-- Hollow projection: sword dance
-
 }}
 
 ### warlock
@@ -313,7 +300,7 @@ warlock gains new mystic arcanum options:
 
 
 }}
-### what's next? + work in progress
+### work in progress
 warlock and cleric are to recieve some custom spells as well. At the present moment, Wizard a class unique option for 4th level:
 #### Wizard  New Spells
 
@@ -335,6 +322,221 @@ warlock and cleric are to recieve some custom spells as well. At the present mom
 - Mote of moonlight
 
 }}
+
+{{pageNumber,auto}}
+
+
+\page
+# spells
+
+## Ranger: Elemental arrows
+
+#### whistling arrow
+*1st level transmutation (Ranger)*
+
+**Casting Time:** :: Bonus Action
+**Range:**        :: Self
+**Components:**   :: S
+**Duration:**     :: 1 minute
+
+You suffuse an piece of ammunition with the elemental energy of air that can create a rushing current of air to knock creatures prone.
+:
+When you hit a creature with an attack roll using this ammunition, In addition to the normal effect of the attack, the creature takes 1d8 thunder damage, and is knocked prone.
+
+#### Aquatic arrow
+*1st level transmutation (Ranger)* 
+
+**Casting Time:** :: Bonus Action
+**Range:**        :: Self
+**Components:**   :: S
+**Duration:**     :: 1 minute
+
+You suffuse an piece of ammunition with the elemental energy of water that can freeze creatures in place.
+:
+When you hit a creature with an attack roll using this ammunition within, In addition to the normal effect of the attack, they take 1d8 cold damage, and must make a strength saving throw or have their speed reduced to 0 and become *vunerable* to lightning damage until the end of your next turn.
+
+#### arcane arrow
+*1st level transmutation (Ranger, artificer)*
+
+**Casting Time:** :: Bonus Action
+**Range:**        :: Self
+**Components:**   :: S
+**Duration:**     :: 8 hours
+
+You suffuse up to three pieces of ammunition with magical potency, allowing them to seek out targets. For the duration of the spell, they become arcane arrows, which gain a +1 to attack and damage rolls. When you miss with an arcane arrow, you can use your reaction to reroll the attack against a different target within 30 feet.
+:
+**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, the increase to attack and damage rolls increases to by one, and you select an additional three pieces of ammunition for each slot level above 2nd.
+
+\column
+
+#### caustic arrow
+*2nd level transmutation (Ranger)*
+
+**Casting Time:** :: Bonus Action
+**Range:**        :: Self
+**Components:**   :: S
+**Duration:**     :: 1 minute
+
+You suffuse an piece of ammunition with the elemental energy of acid that eats away at metal equipment.
+:
+When you hit a creature with an attack roll using this ammunition, In addition to the normal effect of the attack, they must make a Constitution saving throw, or take 2d8 acid damage, and become *coated with acid*, until the acid is washed off or the spell ends.
+
+#### serpent's bite
+*1st level transmutation (Ranger, druid)*
+
+**Casting Time:** :: Bonus Action, which you take immediately after hitting a target with an ranged attack roll.
+**Range:**        :: Self
+**Components:**   :: S, V
+**Duration:**     :: instantaneous
+
+As your attack strikes the target, you transmute it into a coiling serpent that pulls creatures together.
+:
+In addition to the normal effect of the attack, they take 1d8 poison damage, and must make a strength saving throw, or be pulled up to 15ft towards you. Alternatively, you forgo the save and pull yourself 15ft towards them.
+
+{{pageNumber,auto}}
+\page
+
+## druid spells
+
+#### acidic exhalation 
+*2nd level evocation (Druid)*
+
+**Casting Time:** :: Action
+**Range:**        :: 30ft (cone)
+**Components:**   :: V
+**Duration:**     :: 1 minute (acid duration)
+Your breath is infused with the elemental energy of acid. Each creature in a 30-foot cone must make a Constitution saving throw. 
+:
+On a failed save, they take 6d4 acid damage, and become *coated with acid*, until the acid is washed off or the spell ends. On a successful save, a creature takes half as much damage and isn’t coated with acid.
+:
+**At Higher Levels.** When you cast this spell using a spell slot of 4th level or higher, the damage increases by 2d4 for each slot level above 2nd.
+
+#### Mote of moonlight 
+*4th level conjuration (Druid, cleric)*
+
+**Casting Time:** :: Action
+**Range:**        :: 300ft, under open sky
+**Components:**   :: V, S, M
+**Duration:**     :: instantaneous
+
+You call down a silver pillar of moonlight that descends in a 20-foot-radius, 40-foot-high cylinder centered on a point within range. All creatures inside the cylinder must make a constitution saving throw or take 6d8 radiant damage, and are blinded. On a successful save, they take half damage, and are not blinded.
+:
+
+**At Higher Levels.** When you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d8 for each slot level above 1st.
+
+\column
+
+
+#### Pressurised gale 
+*2nd level conjuration (ranger, druid)*
+
+**Casting Time:** :: 1 Action
+**Range:**        :: 60ft
+**Components:**   :: S, M
+**Duration:**     :: 10 minutes (wind ball duration)
+
+You compress whirling winds into a pressurised vortex in a 20ft radius sphere centered on a point within range. Each creature within this area and must make a strength saving throw. On a failed save, they are pulled towards the center of the sphere and land prone.
+:
+**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, the vortex's radius increases by 5ft for each slot level above 1st.
+
+## bard spells
+
+#### encore
+*1st level enchantment (bard)*
+
+**Casting Time:** :: 1 reaction, which you take when you or a creature you can see within range makes a weapon attack roll as an action.
+**Range:**        :: 30ft
+**Components:**   :: V
+**Duration:**     :: Instantaneous
+If the selected creature can hear you, it can immediately make one weapon attack with the same weapon as part of the same action. This attack follows the weapon’s normal restrictions, including the loading property. If the attack hits, it deals an extra 1d6 thunder damage.
+:
+**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, the extra thunder damage increases by 1d6 for each slot level above 1st.
+
+#### Symphonic shield
+*4th level abjuration (bard)*
+
+**Casting Time:** :: 1 action
+**Range:**        :: self (20ft radius)
+**Components:**   :: V
+**Duration:**     :: concentration, up to 1 minute
+Waves of sonic energy reverbate from you, repelling incoming attacks, and protecting you and creatures of your choice within a 20ft sphere centered on you that moves with you. 
+:
+Protected creatures gain a +2 bonus to their AC against ranged attack rolls, and +2 bonus to all dexterity saving throws. A projectile from a ranged attack that misses is deflected back to the attacking creature using the same attack roll.
+
+{{pageNumber,auto}}
+
+\page
+
+## Wizard spells
+
+
+#### Dark-shattering lance
+*4th level evocation (wizard)*
+
+**Casting Time:** :: 1 action
+**Range:**        :: 120ft
+**Components:**   :: S, M
+**Duration:**     :: 8 hours
+
+You manifest a polearm of your choice from wisps of negative energy, which vanishes into the air and reappears to pierce a creature within range. You make a ranged spell attack roll against them. On a hit, the target takes 10d6+6 necrotic damage, and they cannot recieve or grant hitpoints or temporary hitpoints for the duration of the spell.
+:
+Alternatively, you can manifest it as a javelin with a thrown range of 120ft (no long range), which uses the thrower's strength for the attack roll. The javelin benefits from any bonuses to ranged attack or damage rolls. 
+
+
+## warlock spells
+
+#### shadowflame strike
+*6th level evocation (warlock)*
+
+**Casting Time:** :: 1 Action
+**Range:**        :: 300ft
+**Components:**   :: V, S, M
+**Duration:**     :: instantaneous 
+A pillar of ghastly blue flame fills the air alongside the screech of sacrificed souls in a 30-foot-radius, 60-foot-high cylinder. Each creature in the cylinder must make a dexterity saving throw, or take 10d6 fire damage, and begin burning with *shadowflame*. A creature that succeeds the save takes half damage and does not begin burning.
+
+
+#### devour mind
+*6th level necromancy (psion, warlock)*
+
+**Casting Time:** :: 1 Action
+**Range:**        :: 5ft
+**Components:**   :: S
+**Duration:**     :: Instantaneous
+
+You sink psychic fangs into a creature, piercing through physical defense. A creature you can see within range must make an intelligence saving throw. On a failed save, they take 10d8+8 psychic damage, and are stunned until the end of your next turn. On a successful save, they take half as much damage, and are not stunned.
+
+
+\column
+
+## artificer spells
+
+
+#### Hollow projection: Shield
+*3rd level abjuration (artificer)*
+
+**Casting Time:** :: 1 action
+**Range:**        :: self (20ft radius)
+**Components:**   :: V, S, M
+**Duration:**     :: 8 hours, Only one hollow projection can be active at one time
+
+You project a shield of shimmering magical energy to protect you and your allies, that moves with you, centered on you. Creatures of your choice within the radius of the spell gain a +1 bonus to their armor class.
+
+:
+**At higher levels.**: When you cast this spell using a spell slot of 4th level or higher, the AC and saving throw bonus increases by 1 for every slot above 3rd level.
+
+
+#### Hollow projection: Thorn
+*2nd level abjuration (artificer),*
+
+**Casting Time:** :: 1 action
+**Range:**        :: 60ft
+**Components:**   :: V, S, M 
+**Duration:**     :: 8 hours, Only one hollow projection can be active at one time
+
+you project shimmering magical energy that crystallizes around up to six creatures of your choice within range. When a creature affected by the spell is hit with an attack roll, the attacking creature takes 2 points of force damage. 
+:
+**At higher levels.**: When you cast this spell using a spell slot of 3rd level or higher, the force damage increases by 1 for every slot above 2nd level.
+
 
 {{pageNumber,auto}}
 
@@ -404,263 +606,6 @@ The class's spell list is determined by what kind of rune it is.
 
 }}
 
-\page
-# spells
-
-## Ranger: Elemental arrows
-
-#### whistling arrow
-*1st level transmutation (Ranger)*
-
-**Casting Time:** :: Bonus Action
-**Range:**        :: Self
-**Components:**   :: S
-**Duration:**     :: 1 minute
-
-You suffuse an piece of ammunition with the elemental energy of air that can create a rushing current of air to knock creatures prone.
-:
-When you hit a creature with an attack roll using this ammunition, In addition to the normal effect of the attack, the creature takes 1d8 thunder damage, and is knocked prone.
-
-#### Aquatic arrow
-*1st level transmutation (Ranger)* 
-
-**Casting Time:** :: Bonus Action
-**Range:**        :: Self
-**Components:**   :: S
-**Duration:**     :: 1 minute
-
-You suffuse an piece of ammunition with the elemental energy of water that can freeze creatures in place.
-:
-When you hit a creature with an attack roll using this ammunition within, In addition to the normal effect of the attack, they take 1d8 cold damage, and must make a strength saving throw or have their speed reduced to 0 and become *vunerable* to lightning damage until the end of your next turn.
-
-#### arcane arrow
-*1st level transmutation (Ranger, artificer)*
-
-**Casting Time:** :: Bonus Action
-**Range:**        :: Self
-**Components:**   :: S
-**Duration:**     :: 8 hours
-
-You suffuse up to three pieces of ammunition with magical potency, allowing them to seek out targets. For the duration of the spell, they become arcane arrows, which gain a +1 to attack and damage rolls. When you miss with an arcane arrow, you can use your reaction to reroll the attack against a different target within 30 feet.
-:
-**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, the increase to attack and damage rolls increases to by one, and you select an additional three pieces of ammunition for each slot level above 2nd.
-
-\column
-
-#### caustic arrow
-*2nd level transmutation (Ranger)*
-
-**Casting Time:** :: Bonus Action
-**Range:**        :: Self
-**Components:**   :: S
-**Duration:**     :: 1 minute
-
-You suffuse an piece of ammunition with the elemental energy of acid that eats away at metal equipment.
-:
-When you hit a creature with an attack roll using this ammunition, In addition to the normal effect of the attack, they must make a Constitution saving throw, or take 2d8 acid damage, and become *coated with acid*, until the acid is washed off or the spell ends.
-
-#### Smoldering arrow
-*2nd level transmutation (Ranger)*
-
-**Casting Time:** :: Bonus Action
-**Range:**        :: Self
-**Components:**   :: S
-**Duration:**     :: 1 minute
-
-You suffuse an piece of ammunition with the elemental energy of fire that erupts into a blossom of flames.
-:
-When you hit a creature with an attack roll using this ammunition, In addition to the normal effect of the attack, they and all creatures within a 10ft radius of them must make dexterity saving throws. On a failed save, they take 3d8 fire damage. On a successful save, they take half damage.
-
-
-#### serpent's bite
-*1st level transmutation (Ranger, druid)*
-
-**Casting Time:** :: Bonus Action, which you take immediately after hitting a target with an ranged attack roll.
-**Range:**        :: Self
-**Components:**   :: S, V
-**Duration:**     :: instantaneous
-
-As your attack strikes the target, you transmute it into a coiling serpent that pulls creatures together.
-:
-In addition to the normal effect of the attack, they take 1d8 poison damage, and must make a strength saving throw, or be pulled up to 15ft towards you. Alternatively, you forgo the save and pull yourself 15ft towards them.
-
-{{pageNumber,auto}}
-\page
-
-## druid spells
-
-#### acidic exhalation 
-*2nd level evocation (Druid)*
-
-**Casting Time:** :: Action
-**Range:**        :: 30ft (cone)
-**Components:**   :: V
-**Duration:**     :: 1 minute (acid duration)
-Your breath is infused with the elemental energy of acid. Each creature in a 30-foot cone must make a Constitution saving throw. 
-:
-On a failed save, they take 6d4 acid damage, and become *coated with acid*, until the acid is washed off or the spell ends. On a successful save, a creature takes half as much damage and isn’t coated with acid.
-:
-**At Higher Levels.** When you cast this spell using a spell slot of 4th level or higher, the damage increases by 2d4 for each slot level above 2nd.
-
-#### Mote of moonlight 
-*4th level conjuration (Druid, cleric)*
-
-**Casting Time:** :: Action
-**Range:**        :: 300ft, under open sky
-**Components:**   :: V, S, M
-**Duration:**     :: instantaneous
-
-You call down a silver pillar of moonlight that descends in a 20-foot-radius, 40-foot-high cylinder centered on a point within range. All creatures inside the cylinder must make a constitution saving throw or take 6d8 radiant damage, and are blinded. On a successful save, they take half damage, and are not blinded.
-:
-
-**At Higher Levels.** When you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d8 for each slot level above 1st.
-
-\column
-
-
-#### Pressurised gale 
-*2nd level conjuration (ranger, druid)*
-
-**Casting Time:** :: 1 Action
-**Range:**        :: 60ft
-**Components:**   :: S, M
-**Duration:**     :: 10 minutes (wind ball duration)
-
-You compress whirling winds into a pressurised vortex in a 15ft radius sphere centered on a point within range. Each creature within this area is pulled towards the center of the sphere, and must make a strength saving throw. On a failed save, they land prone.
-:
-**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, the vortex's radius increases by 5ft for each slot level above 1st.
-
-#### primal shell 
-*3rd level abjuration (ranger, druid)*
-
-**Casting Time:** :: 1 action
-**Range:**        :: touch
-**Components:**   :: S
-**Duration:**     :: 8 hours
-
-you touch a beast, and a dark-green aura of druidic magic shields them from harm. The beast's AC cannot be lower than 18, and they gain resistance to your choice between nonmagical bludgeoning, piercing, or slashing damage.
-:
-If you have the *wildshape* feature, you may target yourself, and the spell's effect takes place during the duration of your shapeshifted beast-form. The spell lasts for its full duration, even if you change beast-forms.
-
-\page
-
-
-## bard spells
-
-#### encore
-*1st level enchantment (bard)*
-
-**Casting Time:** :: 1 reaction, which you take when you or a creature you can see within range makes a weapon attack roll as an action.
-**Range:**        :: 30ft
-**Components:**   :: V
-**Duration:**     :: Instantaneous
-If the selected creature can hear you, it can immediately make one weapon attack with the same weapon as part of the same action. This attack follows the weapon’s normal restrictions, including the loading property. If the attack hits, it deals an extra 1d6 thunder damage.
-:
-**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, the extra thunder damage increases by 1d6 for each slot level above 1st.
-
-#### Symphonic shield
-*4th level abjuration (bard)*
-
-**Casting Time:** :: 1 action
-**Range:**        :: self (20ft radius)
-**Components:**   :: V
-**Duration:**     :: concentration, up to 1 minute
-Waves of sonic energy reverbate from you, repelling incoming attacks, and protecting you and creatures of your choice within a 20ft sphere centered on you that moves with you. 
-:
-Protected creatures gain a +2 bonus to their AC against ranged attack rolls, and +2 bonus to all dexterity saving throws. A projectile from a ranged attack that misses is deflected back to the attacking creature using the same attack roll.
-
-
-
-\page
-
-## Wizard spells
-
-
-#### Dark-shattering lance
-*4th level evocation (wizard)*
-
-**Casting Time:** :: 1 action
-**Range:**        :: 120ft
-**Components:**   :: S, M
-**Duration:**     :: 8 hours
-
-You manifest a polearm of your choice from wisps of negative energy, which vanishes into the air and reappears to pierce a creature within range. You make a ranged spell attack roll against them. On a hit, the target takes 10d6+6 necrotic damage, and they cannot recieve or grant hitpoints or temporary hitpoints for the duration of the spell.
-:
-Alternatively, you can manifest it as a javelin with a thrown range of 120ft (no long range), which uses the thrower's strength for the attack roll. The javelin benefits from any bonuses to ranged attack or damage rolls. 
-
-
-\column
-
-## warlock spells
-
-#### shadowflame strike
-*6th level evocation (warlock)*
-
-**Casting Time:** :: 1 Action
-**Range:**        :: 300ft
-**Components:**   :: V, S, M
-**Duration:**     :: instantaneous 
-A pillar of ghastly blue flame fills the air alongside the screech of sacrificed souls in a 30-foot-radius, 60-foot-high cylinder. Each creature in the cylinder must make a dexterity saving throw, or take 10d6 fire damage, and begin burning with *shadowflame*. A creature that succeeds the save takes half damage and does not begin burning.
-
-
-#### devour mind
-*6th level necromancy (psion, warlock)*
-
-**Casting Time:** :: 1 Action
-**Range:**        :: 5ft
-**Components:**   :: S
-**Duration:**     :: Instantaneous
-
-You sink psychic fangs into a creature, piercing through physical defense. A creature you can see within range must make an intelligence saving throw. On a failed save, they take 10d8+8 psychic damage, and are stunned until the end of your next turn. On a successful save, they take half as much damage, and are not stunned.
-
-
-{{pageNumber,auto}}
-\page
-## artificer spells
-
-
-#### Hollow projection: Shield
-*3rd level abjuration (artificer)*
-
-**Casting Time:** :: 1 action
-**Range:**        :: self (20ft radius)
-**Components:**   :: V, S, M
-**Duration:**     :: 8 hours, Only one hollow projection can be active at one time
-
-You project a shield of shimmering magical energy to protect you and your allies, that moves with you, centered on you. Creatures of your choice within the radius of the spell gain a +1 bonus to their armor class.
-
-:
-**At higher levels.**: When you cast this spell using a spell slot of 4th level or higher, the AC and saving throw bonus increases by 1 for every slot above 3rd level.
-
-\column
-
-#### Hollow projection: Thorn
-*2nd level abjuration (artificer),*
-
-**Casting Time:** :: 1 action
-**Range:**        :: 60ft
-**Components:**   :: V, S, M 
-**Duration:**     :: 8 hours, Only one hollow projection can be active at one time
-
-you project shimmering magical energy that crystallizes around up to six creatures of your choice within range. When a creature affected by the spell is hit with an attack roll, the attacking creature takes 2 points of force damage. 
-:
-**At higher levels.**: When you cast this spell using a spell slot of 3rd level or higher, the force damage increases by 1 for every slot above 2nd level.
-
-#### Hollow projection: sword dance
-*4th level conjuration (artificer),*
-
-**Casting Time:** :: 1 action
-**Range:**        :: self (10ft radius)
-**Components:**   :: V, S, M 
-**Duration:**     :: 8 hours, Only one hollow projection can be active at one time
-
-you coalesce shimmering magical energy into illusory, orbiting blades. When a creature enters the radius of this spell, or begins their turn there, they must make a wisdom saving throw, or take 3d6 magical slashing damage.
-:
-**At higher levels.**: When you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d6 for every slot above 2nd level.
-
-
-
-{{pageNumber,auto}}
 \page
  
 {{partCover}}
@@ -778,10 +723,6 @@ In addition, when you counterspell a creature, they automatically fail their con
 
 \column
 
-#### bewitching gaze
-*Prerequisite: Level 5+ Warlock, pact of the tome*
-:
-You learn the spell *hypnotic pattern*, which doesn't count against the number of spells you can prepare. You can also cast the spell without expending a spell slot. You regain the ability to do so when you finish a long rest.
 
 ### level 7
 
@@ -838,44 +779,196 @@ ___
 
 
 \page
-# new class features
-These are a collection of house rules gathered over time playing with multiple different groups, where we adressed some common sore points, whether it be in 2014 or 2024. Ultimately, the impelementation of these rules depends on the DM's discretion. 
 
+# Full-caster progression changes
+D &D breaks beyond 7th level spells quite easily. However, since campaigns will challenge CR 21+ creatures, these changes are in place to allow full-casters to continue levelling past level 13. They will **still gain spell slots, learn more spells, and access high level magic**, simply not spells of 8th-9th level.
+:
+There is argument to shift the breakpoint to 6th level (via BG3), but I have found 7th level spells to be the best balance between genuinely powerful-feeling magic, and still keeping martials relevant. 
+
+#### nerfs and compensations
+This is a nerf to the full casters, and a significant one. However, it is mandatory for the game to continue running with the minimal amount of DM headache. 
+:
+To compensate, *wizard, sorcerer, warlock, druid*, and *cleric* have all recieved new features, or enhanced existing endgame ones. 
+
+#### spell slot distribution
+The equivalent amount of spell points gained from an 8th and 9th level spell slot are distributed cleanly, backfilling their spell slot progression. They **do not lose any spell points** (DMG: spell point variant rule) worth of spell slots. They are distributed in a manner that mirrors existing 5e spell progression - backfilling earlier spell slots first.
+
+
+#### 6th and 7th level spell slots
+You will notice that this progression grants full casters multiple casts of 6th and 7th level spells. This is intentional. I still want a caster's late-game progression to feel capable of accessing high level magic. Instead, at levels 15 and 17, they still gain a  high level spell slot, just not 8th or 9th level.
+
+
+#### the wizard's capstone
+I intend the wizard to retain it's role as the apex caster. Thusly, it is the only cl
+
+\column
+
+#### further minor details
+
+##### setting-specific bans
+The only banned spell at these levels is *plane shift*.
+
+##### level 20 capstones
+The bard and cleric both gain a 9th level spell as their capstone. However, the bard's power words are not considered *broken*, and the cleric's wish is limited to 2d4 long rests. These are, **for now**, allowed.
+
+##### warlock spell progression
+Warlocks never actually gain any more 6th of 7th level spell slots like full casters, which is offset by the number of pact slots they gain. regardless, they recieve an additional mystic arcanum at levels 15 and 17 to compensate for the 8th and 9th level mystic arcanum.
+ass that can access 8th level spell slots via their level 20 capstone - the height of magic.
+
+### compensation in late game
+D&D's late game bosses were designed with these game-warping, high level spells in mind. With casters' quadratic scaling curved significantly and these broken spells removed, high-CR creatures often feel unfairly powerful. the following rulesets can be used to help make challenging CR 21+ bosses more realistic.
+
+#### legendary resistance
+Each creature only ever gains a single legendary resistance. Alternatively, scale the number of Legendary resistances with the difficulty of the encounter.
+
+#### magic items
+Give out loot generously, to aid in closing the numerical gap in attack rolls and DCs.
+
+#### Double-dipping levelling
+Each level above level 13 grants **+2 Hitpoints.**, and the maximum you can reach on any stat increases to **22**. 
+
+
+\page
+
+## new Caster spell slot progression tables
+
+{{classTable,wide
+### full caster spell slot progression
+| Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | Total Spell Points | Changes from Standard 5e |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **13** | 4 | 3 | 3 | 3 | 2 | 1 | 1 | **83** | Standard |
+| **14** | 4 | 3 | 3 | 3 | 2 | 1 | 1 | **83** | Standard (Subclass feature) |
+| **15** | 4 | 3 | **4** | 3 | 2 | **2** | 1 | **97** | **+1 6th, +1 3rd** *(replaces 8th; 14 pts)* |
+| **16** | 4 | 3 | 4 | 3 | 2 | 2 | 1 | **97** | Standard (ASI / Feat) |
+| **17** | 4 | 3 | 4 | 3 | 2 | 2 | **2** | **107** | **+1 7th** *(replaces 9th; 10 pts)* |
+| **18** | 4 | 3 | 4 | 3 | **3** | 2 | 2 | **114** | Standard (+1 5th) |
+| **19** | 4 | 3 | 4 | 3 | 3 | **3** | 2 | **123** | Standard (+1 6th) |
+| **20** | 4 | 3 | 4 | 3 | 3 | 3 | **3** | **133** | Standard (+1 7th) |
+
+}}
+
+{{classTable,wide
+### warlock spell slot progression
+| Level | Pact Slots | Slot Level | Invocations | Mystic Arcanum | Changes from Standard 5e |
+| :--- | :---: | :---: | :---: | :--- | :--- |
+| **13** | 3 | 5th | 8 | 6th (1), 7th (1) | Standard |
+| **14** | 3 | 5th | 8 | 6th (1), 7th (1) | Standard (Subclass Capstone) |
+| **15** | 3 | 5th | 9 | **6th (2)**, 7th (1) | **2nd 6th-level Arcanum** *(replaces 8th)* |
+| **16** | 3 | 5th | 9 | 6th (2), 7th (1) | Standard|
+| **17** | 4 | 5th | 9 | 6th (2), **7th (2)** | **4th Pact Slot**, **2nd 7th-level Arcanum** *(replaces 9th)* |
+| **18** | 4 | 5th | 10 | 6th (2), 7th (2) | standard (+1 invocation)|
+| **19** | 4 | 5th | 10 | 6th (2), 7th (2) | standard |
+| **20** | **5** | 5th | 10 | 6th (2), 7th (2) | **extra pact slot**  (in place of a 3rd 7th-level arcanum)|
+
+}}
+
+**P.S. martials and half-casters progress as normal.**
+
+
+\page
+
+## adjusted endgame caster features
+
+As part of the above topic, many full caster endgame features have now been **moved down levels or directly buffed** to make up for the loss of power from their highest-level spell slots, and this will give them their endgame features earlier to play with. These will be given usually at levels 15, 17, or 18.
+:
+If a feature is moved down levels and a class has a blank level, they will also gain new features to fill them.
+
+## wizard
+*the wizard suffers the most from the lack of their most powerful high-level spells. To compensate, their original capstone features have been moved down to levels 15 and 18. They are the only class to unlock an 8th level spell slot natively.*
+
+### level 15: spell mastery
+*moved down to level 15 from level 18.*
+
+### level 18: Signature Spells
+*moved down to level 18 from level 20.*
+:
+Choose two level 3 spells in your spellbook as your signature spells. You always have these spells prepared, and you can cast each of them once at level 3 without expending a spell slot. When you do so, you can't cast them in this way again until you finish a Short or Long Rest. To cast either spell at a higher level, you must expend a spell slot.
+
+### Level 20: The Height of Magic
+*new feature, and becomes their capstone.*
+:
+You gain one **8th-level spell slot**, which you regain when you finish a Long Rest. You can add 8th-level Wizard spells to your spellbook and prepare them as normal, and your Wizard features apply to spells cast using this slot.
+
+\column
+
+## sorcerer
+*keep in mind sorcerer already gains two more metamagic options at level 17.*
+
+### level 15: arcane overflow
+*mirrors monk's perfect focus. adjusted as sorcery points are more valuable than short-rest focus points.*
+:
+Whenever you roll Initiative and have fewer than 2 Sorcery Points remaining, you regain Sorcery Points until you have 2.
+
+## cleric
+
+### level 15: destroy undead
+*new feature. keeps sear undead scaling.*
+:
+The d8s you roll from your **Sear Undead** feature become d12s.
+
+### level 17: Enhanced Divine intervention 
+*new feature for level 17.*
+:
+You can now cast any spell of 6th level as your *divine intervention*.
+
+## druid
+### wildshape (CR scaling)
+
+##### Character Advancement
+| Druid Level | Known Forms | Max CR | Fly speed
+|:------------------|:-----:|:-----------------:|:-----------------:|
+| 2                 | 4     | 1/4                | No
+| 4               | 6     | 1/2                | No
+| 8               | 8     | 1                | Yes
+| 12             | 8     | 2           | Yes
+| 16             | 8     | 3               | Yes
+| 18            | 8     | 4               | Yes
+
+## warlock
+
+### level 20: additional pact magic slot
+*self explanatory.*
+
+## ranger
+
+### Level 10: Relentless Hunter
+*originally a level 13 feature, moved down to level 10.*
+:
+*hunter's mark* no longer requires concentration.
+
+\page
+
+# optional class features
+The above scaling changes do not impact martials. However, these are a collection of house rules gathered over time playing with multiple different groups, where we implement some common house rules and brew up other new ones. Ultimately, the impelementation of these rules depends on the DM's discretion. 
 
 ## design commentary
-### warlock
+#### warlock
 2024 made warlock less centered on EB, but it's still **the** damaging cantrip for most builds. Rather awful for the "tax" on your invocations and cantrip slots to something the class is known for, even if it's iconic. 
 :
 The new beshadowed blast feature is much more impactful on a 2014 warlock than a 2024 warlock, as the latter learns more invocations and spells. 
 
-### bard
-These are campaign specific house rules, due to the length of time between long rests in my campaigns, bard simply replenishes all their bardic inspiration on a short rest, and regains the song of rest feature. These features mean the bard can still use their signiature abilities between long rests. 
+#### bard
+These are campaign specific house rules, due to the length of time between long rests in these campaigns, bard simply replenishes all their bardic inspiration on a short rest, and regains the song of rest feature. These features mean the bard can still use their signiature abilities between long rests. 
 
-### fighter
+#### fighter
+Fighter's great in 24. An additional use of action surge between their two existing uses is even nicer.
 
-Fighter's great in 24. It's a common request to add scaling superiority dice into their base class, so here it is. An additional use of action surge between their two existing uses is also nice.
-
-#### master of arms
-Adding maneuvers and superiority dice into the base class is a noticeable power boost, so I've chosen to grant the dice and maneuver gains at important "spike" levels - 5, 9, 13, 17, mirroring half caster progression. This also means they gain a direct damaging feature on levels 9 and 13. 
-
-### monk
+#### monk
 Monk is also quite good in 24. These features offer some QOL and new interactions to enhance pre-existing ones. For example,  ki-reserve makes any unspent focus points feel less wasted. More potential features coming soon.
 \column
 
-### ranger
+#### ranger
 Ranger's *favoured foe* has been updated to allow the expenditure of multiple uses of the ability to upcast hunter's mark, which can be useful for low-encounter number adventuring days. Furthermore, hunter's mark no longer requires concentration by level 10, which is after their powerful, concentration 3rd level spells come online.
 
-### rogue
+#### rogue
 There's a lot to say about rogue, and that's because it's maybe my favourite class. Rogue damage is considered fine for Tier 1. T2 is when they suffer without extra attack. Are these new features individually as good as extra attack? No. I don't think rogues should get Extra attack, and their current 2024 identity still focuses on a single, precise strike. 
 
-#### sneak attack dice increase
+##### sneak attack dice increase
 This is less powerful than it seems, but it scales much nicer into late game play. 
 
-#### Subclass feature
+##### Subclass feature
 With the exception of the arcane trickster, the rogue subclass features at mid levels are not so cripplingly strong, that they can't be given out earlier. The rogue is the only class that waits until level 9 for their second subclass feature. This does mean I will have to create a level 17 feature for the class. This also helps their class power in the notorious level 5-6 range.
 
-#### critcality
-Criticality is a unique custom option. it's an appreciated damage increase at this breakpoint level, but ability to nova is the real selling point. It gives a "pseudo auto crit" - allowing them to turn a sneak attack hit into a crit *after the attack lands*, so it's not a free auto-crit.
 
 
 {{pageNumber,auto}}
@@ -891,14 +984,11 @@ At 6th level, you gain a feature from your Rogue subclass. Your subclass grants 
 :
 This applies for all subclass except the arcane trickster.
 
-### level 10: criticality
-When you hit a creature and are eligible for sneak attack, you can choose to turn that hit into a critical hit. You regain the ability to use this feature after a short rest. 
+
 
 ## warlock 
 ### level 1: beshadowed blast
-A warlock's signiature channel of their eldritch magic is in their *eldritch blast*. 
-:
-you learn the *eldritch blast* cantrip, and gain the *hex* spell. These do not count towards the number of cantrips or spells you know.
+A warlock's signiature channel of their eldritch magic is in the crackling violet energy of an *eldritch blast*. you learn the *eldritch blast* cantrip, and gain the *hex* spell. These do not count towards the number of cantrips or spells you know.
 
 ## bard
 
@@ -906,7 +996,7 @@ you learn the *eldritch blast* cantrip, and gain the *hex* spell. These do not c
 Number of Uses. You can confer a Bardic Inspiration die a number of times equal to your Charisma modifier, and you regain all expended uses when you finish a Short or Long Rest.
 
 ### level 2: song of rest [in use]
-*Restored this 2014 feature in 2024. See commentary notes on the main page.*
+*Restored this 2014 feature in 2024.*
 
 {{pageNumber,auto}}
 
@@ -918,21 +1008,22 @@ You can push yourself beyond your normal limits for a moment. On your turn, you 
 :
 Once you use this feature, you can’t do so again until you finish a Short or Long Rest. Starting at level 10, you can use it twice before a rest but only once on a turn. Starting at level 17, you can use it thrice before a long rest.
 
-### level 5: master of arms [in use]
-As a figher, you understand the techniques of each weapon more than anyone else. 
-:
-**Maneuvers.** You learn one maneuvers of your choice from the “Maneuver Options” list. Many maneuvers enhance an attack in some way. You can use only one maneuver per attack.
-:
-**Superiority Dice.** You have a Superiority Die, which is a d8. A Superiority Die is expended when you use it. You regain all expended Superiority Dice when you finish a Long Rest, and 1 die when you finish a short rest. If you already have superiority dice, these are added to your total pool.
-:
-You learn an additional maneuver of your choice, and gain an additional superiority dice, when you reach Fighter levels 9, 13, 17 an 20. Each time you learn a new maneuver, you can also replace one maneuver you know with a different one.
-:
-**Saving Throws.** If a maneuver requires a saving throw, the DC equals 8 plus your Strength or Dexterity modifier (your choice) and Proficiency Bonus.
 
 ## monk
 ### level 9: ki reserve
 When you finish a short or long rest with focus points remaining, you can store unused energy within your body. You can store a number of focus points equal to your proficiency bonus, and immediately gain them upon reaching 0 focus points.
 
+## ranger 
+
+### Level 1: Favored Enemy
+You always have the Hunter's Mark spell prepared.
+You can cast it twice without expending a spell slot, and you regain all expended uses of this ability when you finish a Long Rest. You can additionally expend multiple uses to cast the spell at a level equal to the number of uses expended.
+:
+The number of times you can cast the spell without a spell slot increases when you reach certain Ranger Levels, as shown in the Favored Enemy column of the Ranger Features table.
+
+
+### hunter's mark
+Using a Higher-Level Spell Slot. The damage die of this spell changes when you cast it with a spell slot of level 2 (1d8), 3 (d10), 4 (1d12) or 5+ (2d6)
 
 {{pageNumber,auto}}
 
@@ -957,37 +1048,6 @@ When you take the magic action of your *divine intervention* feature, you can in
 :
 **Nature, Life**: One creature of your choice regains 6d10 + your cleric level in hitpoints, and is restored as if by the *greater restoration* spell.
 
-### level 18: Divine intervention (x2)
-You can use divine intervention an additional time before you must finish a long rest.
-
-\column
-
-## druid
-### wildshape (now scales)
-
-##### Character Advancement
-| Druid Level | Known Forms | Max CR | Fly speed
-|:------------------|:-----:|:-----------------:|:-----------------:|
-| 2                 | 4     | 1/4                | No
-| 4               | 6     | 1/2                | No
-| 8               | 8     | 1                | Yes
-| 12             | 10     | 2           | Yes
-| 16             | 10     | 3               | Yes
-| 18            | 10     | 4                | Yes
-
-## ranger 
-
-### Level 1: Favored Enemy
-You always have the Hunter's Mark spell prepared.
-You can cast it twice without expending a spell slot, and you regain all expended uses of this ability when you finish a Long Rest. You can additionally expend multiple uses to cast the spell at a level equal to the number of uses expended.
-:
-The number of times you can cast the spell without a spell slot increases when you reach certain Ranger Levels, as shown in the Favored Enemy column of the Ranger Features table.
-
-### Level 10: Relentless Hunter [in use]
-hunter's mark no longer requires concentration.
-
-### hunter's mark
-Using a Higher-Level Spell Slot. The damage die of this spell changes when you cast it with a spell slot of level 2 (1d8), 3 (d10), 4 (1d12) or 5+ (2d6)
 
 \page
 
@@ -1002,59 +1062,39 @@ ___
   ![yeah](https://i.pinimg.com/1200x/8c/ad/f4/8cadf4018cfc329512ac09e5f9374861.jpg){position:absolute,bottom:px,right:0px,height:130%}
 }}
 
-\page
-# new subclasses
-there are currently three new custom subclasses planned. 
-
-
-
-## rogue: mesmer
-
-Rogues of the mesmer archetype hold an intimate connection with the space between light and dark, slipping past eyes and ears to vanish and reappear from thin air. They weave illusions not with magic, but through subtle psionic misdirection - editing themselves out from the perception of other creatures. And when they strike, they sever the body along with a shock to the mind.
-
-### level 3: Phantom step
-you are most deadly when others haven't noticed you yet. whilst *invisible*, the number you need to roll to score a critical hit is reduced by 1, and you can move through other creatures and objects as if they were difficult terrain. If you end your turn inside an objects, you are shunted to the nearest unoccupied space, and the invisible condition ends on you.
-
-### level 3: Mirror casting
-Your psionic focus allows you to replicate the effects of spells through an elegant mirroring.
-:
-You gain a number of mirror slots equal to your proficiency bonus. you regain all expended slots when you finish a long rest, and one slot when you finish a short rest. Mirror slots can be used in place of spell slots to cast certain spells. When you do so, you can cast the spells psionically, without performing the somatic or verbal components.
-:
-At this level, you can expend a mirror slot to cast the spell *invisiblity* or *disguise self*.
-
-### level 9: improved invisibility
-You can now expend two mirror slots to cast the spell *major image*. In addition, when you take your cunning action: hide, you can immediately expend mirror slots to cast *invisibility* as part of the same bonus action.
-
-### level 9: Phantom ambush
-whilst *invisible*, the number you need to roll to score a critical hit is reduced by 2.
-\column
-### level 13: Vanish
-You can now expend three mirror slots to cast the spell *greater invisibility*. 
-
-### level 13: Ghost walk
-Whilst *invisible*, you gain a flying speed equal to your movement speed.
-
-### level 17: With the wind
-You can now expend five mirror slots to cast the spell *steel wind strike*, and you can cast it once without expending any mirror slots. Once you cast this spell this way, you can't do so again until you finish a long rest. 
-:
-When you cast this spell, you may treat the spell attack rolls as melee weapon attack rolls, making one them eligible for *sneak attack*.
-
-### level 17: mirror stalker
-whilst *invisible*, the number you need to roll to score a critical hit is reduced by 3.
 
 \page
 
 # commentary: the psion of 2024
 
-I 'm not the biggest fan of 2024 UA psion. Their multiple-scaling dice mechanic is cool, but ultimately, they still feel too similar to their other d6 caster counterparts - sorcerer and wizard. Whatever the case, the UA psion is a class that is allowed to be used in this campaign, but I am still considering alternative implementations of this class that are better designed and more mechanically distinct.
+I 'm not the biggest fan of 2024 UA psion. Their multiple-scaling dice mechanic is cool, but ultimately, feel too similar to their other d6 caster counterparts. Whatever the case, the UA psion is a class that is allowed to be used in this campaign, but I am still considering alternative implementations of this class that are better designed and more mechanically distinct.
 
 ## commentary: class features
 The 2024 psion's class features are a little all over the place, but it's entirely rescuable. Certain features will be tweaked slightly, and additional small features will be added, to make class progression more satisfying. The psion has very poor resource economy, the class is constantly starved for resources - having to spend multiple resources just to achieve one outcome. Their subclasses show this clearly: take *enhanced telekinetic crush* - an entire subclass feature, that still requires consuming spell slots and psionic energy die. 
 
 #### energy dice progression
-The existing progression is a bit awkward. Made to be as linear  as possible whilst accounting for power spikes at levels 5, 11, 17. Now it's a smooth progression where either: dice size increases, or you gain more dice. **they do not gain any more dice than vanilla, just gain them earlier due to this pattern. A net buff.** 
+this is optional, it's nitpicky. The existing progression is a bit awkward. Now it's a smooth progression where either: dice size increases, or you gain more dice. 
+
+### energy dice progression
+
+{{darkHeader
+
+| level| energy dice| 
+|:---|:---:|
+| 1-2| 4d6 |
+| 3-4 | 5d6  | common |
+| 5-6| 6d8 | 
+| 7-8 | 8d8 | 
+| 9-10 | 9d8 | 
+|11-12| 10d10 |
+|13-14| 11d10|
+|15-16| 12d10|
+|17+ |12d12|
+
+}}
+
 #### psionic restoration
-Reworked to be the psion equivalent of the 2024 monk’s Focus recovery: it restores only expended Psionic Energy Dice, not spell slots. It should come online early, at level 2. A small amount of healing also helps the class’s d6 hit dice.
+Reworked to be the psion equivalent of the 2024 monk’s Focus recovery: it restores only expended Psionic Energy Dice, not spell slots.
 
 #### psionic power
 Psions are starved for their psionic energy die. Tying their level 1 core features to a random roll on a dice - one of your very few dice, is poor resource economy. Telepathy has been standrdized to level x 10 (via kalashtar), and telekinetic propel can now be used as an action or bonus action, and the dice roll's push now scales with your PB.
@@ -1080,21 +1120,18 @@ Most of these are options designed to enhance their combat capabilities. They ar
 
 ### psykinetic
 The psykinetic's subclass features are awkward, convoluted modifications of existing spells **two spell levels lower than the psion had access to**. Requiring a whole subclass feature, spell slot, and an energy dice to cast a low-level spell (comparatively). A major appeal is **they're cheaper to cast with dice**, telekinetic crush is a 3rd level spell cast with 2 die, and telekinesis is a 5th level spell costing 4 dice to cast. Efficient.
-:
-Now, they all follow the same principle: you can cast x spell with y number of dice, and the y number of dice are rolled to enhance the spell, instead of purely being a cost. I considered simply making the features avaliable at earlier levels, but I don't know how balanced that would be, considering they have other class features.
 
- 
 #### level 6: rebounding shield
-The original rebounding shield had you casting shield, the attacker take some damage, and gain some temp hitpoints, but to balance this overloaded feature, you no longer gain temporary hitpoints. Net nerf.
+The original rebounding shield had you casting shield, the attacker take some damage, and gain some temp hitpoints. to balance this overloaded feature, you no longer gain temporary hitpoints. nerf.
 
 #### level 10: enhanced telekinetic crush
-This is a 10th level feature that enhances a middling 3rd level spell. It's not great. Now, the one of the two dice you roll to cast the spell in place of the spell slot trigger the speed-halving effect.
+This is a 10th level feature that enhances a middling 3rd level spell. using dice to cast the spell in place of the spell slot automatically triggers the speed-halving effect.
 
 #### level 14: heightened telekinesis
 The spell the subclass is basically all about, gained 4 levels earlier so you might actually get to use it. It just lets you cast a slightly better telekinesis for a cheaper cost.
 
 #### level 14: new subclass feature
-How about permenant destructive state? Permenant flight, and an additional energy die on all of their damage. An appreciated buff, and a simple capstone. Something you can do outside of casting telekinesis.
+Permenant flight, and an additional energy die on all of their damage. An appreciated buff, and a simple capstone.
 
 \column
 ### telepath
@@ -1114,33 +1151,17 @@ Literally just took draconic sorcerer's AC calculation. I've chosen to refrain f
 Said above under "subclasses" header.
 
 #### level 3: organic weapons
-worded incredibly weirdly. take an action to shape your hand, but make it free (?) if you're taking the attack action? standardized into a bonus action for everything.
+worded weirdly. take an action to shape your hand, but make it free (?) if you're taking the attack action? standardized into a bonus action.
 
 ### psionic disciplines
-A whole dice, and a whole discipline, to gain immunity to effects you might not even be targeted with. psionic guards is beyond niche, this feels like old bard countercharm. They gain the old stillness of mind now at level 7, so this disciplne is near useless. It is to be reworked soon.
+psionic guards is beyond niche, as they gain the old stillness of mind now at level 7, so this disciplne is near useless. It is to be reworked soon.
 
 \page
 
 
 ## psion class features
 
-### energy dice progression
 
-{{darkHeader
-
-| level| energy dice| 
-|:---|:---:|
-| 1-2| 4d6 |
-| 3-4 | 5d6  | common |
-| 5-6| 6d8 | 
-| 7-8 | 8d8 | 
-| 9-10 | 9d8 | 
-|11-12| 10d10 |
-|13-14| 11d10|
-|15-16| 12d10|
-|17+ |12d12|
-
-}}
 
 ### level 2: psionic restoration
 When you roll Initiative, you can perform a meditation that focuses the mind, and regain all expended psionic energy dice.
@@ -1162,8 +1183,6 @@ and the distance moved equals 5 times your proficiency bonus. The die is expende
 **Telepathic Connection.** You have telepathy with a
 range of feet equal to 10 times your psion level. You don't need to share a language with the creature for it to understand your telepathic utterances, but the creature must be able to understand at least one language.
 
-\column
-
 ### level 7: stillness of mind
 You can remove one of the following conditions from yourself at the end of each of your turns: Charmed, Frightened, confused (via the *confusion* spell).
  
@@ -1171,7 +1190,7 @@ You can remove one of the following conditions from yourself at the end of each 
 ### level 10: Intellect fortress
 When you fail a Constitution saving throw to maintain Concentration, or you fail an Intelligence or Wisdom saving throw, you can expend 2 Psionic Energy Dice as a Reaction to succeed instead.
 
-\page
+
 
 ## psykinetic
 ### level 6: rebounding shield
@@ -1203,7 +1222,6 @@ and objects.
 ### level 14: Destructive mode
 You no longer need to expend an energy die to enter a destructive state. The benefits of that state are conferred to you permenantly.
 
-\column
 ## telepath
 ### level 3: Mind infiltrator
 You can cast the spell *detect thoughts* without expending a spell slot a number of times equal to your proficiency bonus, and regain all uses when you finish a long rest.
