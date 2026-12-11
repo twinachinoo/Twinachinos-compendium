@@ -795,11 +795,11 @@ The equivalent amount of spell points gained from an 8th and 9th level spell slo
 
 
 #### 6th and 7th level spell slots
-You will notice that this progression grants full casters multiple casts of 6th and 7th level spells. This is intentional. I still want a caster's late-game progression to feel capable of accessing high level magic. Instead, at levels 15 and 17, they still gain a  high level spell slot, just not 8th or 9th level.
+You will notice that this progression grants full casters multiple slots of 6th and 7th level spells. This is intentional. I still want a caster's late-game progression to feel capable of accessing high level magic, and actually cast it more than once per day. 
 
 
 #### the wizard's capstone
-I intend the wizard to retain it's role as the apex caster. Thusly, it is the only cl
+I intend the wizard to retain it's role as the apex caster. Thusly, it is the only class that can access 8th level spell slots via their level 20 capstone - the height of magic. 9th level spells remain elusive.
 
 \column
 
@@ -813,19 +813,21 @@ The bard and cleric both gain a 9th level spell as their capstone. However, the 
 
 ##### warlock spell progression
 Warlocks never actually gain any more 6th of 7th level spell slots like full casters, which is offset by the number of pact slots they gain. regardless, they recieve an additional mystic arcanum at levels 15 and 17 to compensate for the 8th and 9th level mystic arcanum.
-ass that can access 8th level spell slots via their level 20 capstone - the height of magic.
 
 ### compensation in late game
 D&D's late game bosses were designed with these game-warping, high level spells in mind. With casters' quadratic scaling curved significantly and these broken spells removed, high-CR creatures often feel unfairly powerful. the following rulesets can be used to help make challenging CR 21+ bosses more realistic.
 
 #### legendary resistance
-Each creature only ever gains a single legendary resistance. Alternatively, scale the number of Legendary resistances with the difficulty of the encounter.
+Each creature only ever gains a single legendary resistance. legendary resistance, like stun, is not fun for players.
 
 #### magic items
-Give out loot generously, to aid in closing the numerical gap in attack rolls and DCs.
+Give out loot generously, especially consumables. Magic weapons and armor are nearly mandatory for all party members, martial or not, purely due to the damage numbers at this level of play.
 
-#### Double-dipping levelling
-Each level above level 13 grants **+2 Hitpoints.**, and the maximum you can reach on any stat increases to **22**. 
+#### Double-dipping ASIs
+This will help close the numerical gap between attack rolls, DCs, AC, and similar properties reliant on bounded accuracy, alongside introducing a slight spike of power.
+1. At levels 8, 12, 16, and 19, gain both a **feat** / epic boon (level 19) **and two ASI points** instead of one.
+2. the maximum you can reach on any stat increases to **22** when you reach level 14. 
+
 
 
 \page
@@ -881,35 +883,34 @@ If a feature is moved down levels and a class has a blank level, they will also 
 
 ### level 18: Signature Spells
 *moved down to level 18 from level 20.*
-:
-Choose two level 3 spells in your spellbook as your signature spells. You always have these spells prepared, and you can cast each of them once at level 3 without expending a spell slot. When you do so, you can't cast them in this way again until you finish a Short or Long Rest. To cast either spell at a higher level, you must expend a spell slot.
 
 ### Level 20: The Height of Magic
 *new feature, and becomes their capstone.*
 :
 You gain one **8th-level spell slot**, which you regain when you finish a Long Rest. You can add 8th-level Wizard spells to your spellbook and prepare them as normal, and your Wizard features apply to spells cast using this slot.
 
-\column
-
 ## sorcerer
 *keep in mind sorcerer already gains two more metamagic options at level 17.*
 
 ### level 15: arcane overflow
-*mirrors monk's perfect focus. adjusted as sorcery points are more valuable than short-rest focus points.*
+*mirrors monk's perfect focus. adjusted as sorcery points are more valuable.*
 :
 Whenever you roll Initiative and have fewer than 2 Sorcery Points remaining, you regain Sorcery Points until you have 2.
-
+\column
 ## cleric
 
-### level 15: destroy undead
+### level 15: destroy fiends
 *new feature. keeps sear undead scaling.*
 :
-The d8s you roll from your **Sear Undead** feature become d12s.
+The d8s you roll from your **Sear Undead** feature become d12s. You can now also target *fiend*-type creatures as part of turn or destroy undead.
+
+
 
 ### level 17: Enhanced Divine intervention 
 *new feature for level 17.*
 :
 You can now cast any spell of 6th level as your *divine intervention*.
+
 
 ## druid
 ### wildshape (CR scaling)
@@ -936,6 +937,12 @@ You can now cast any spell of 6th level as your *divine intervention*.
 :
 *hunter's mark* no longer requires concentration.
 
+### level 17: With the wind
+*additional capstone to help this level feel noteworthy.*
+:
+You learn the *steel wind strike* spell, which doesn't count against the number of spells you can prepare. Additionally, you can cast it once without expending any spell slots, and you can't do so again this way until you finish a long rest. 
+:
+When you cast *steel wind strike*, you can replace the spell's spell attack rolls with weapon attack rolls using your held weapon. 
 \page
 
 # optional class features
@@ -943,12 +950,10 @@ The above scaling changes do not impact martials. However, these are a collectio
 
 ## design commentary
 #### warlock
-2024 made warlock less centered on EB, but it's still **the** damaging cantrip for most builds. Rather awful for the "tax" on your invocations and cantrip slots to something the class is known for, even if it's iconic. 
-:
-The new beshadowed blast feature is much more impactful on a 2014 warlock than a 2024 warlock, as the latter learns more invocations and spells. 
+2024 made warlock less centered on EB, but it's still **the** damaging cantrip for most build. It's a rather awful fo the "tax" on your spell and cantrip prepared slots to something the class is known for, even if it's iconic. So now, all warlocks simply gain EB and hex.
 
 #### bard
-These are campaign specific house rules, due to the length of time between long rests in these campaigns, bard simply replenishes all their bardic inspiration on a short rest, and regains the song of rest feature. These features mean the bard can still use their signiature abilities between long rests. 
+These are campaign specific house rules, due to the length of time between long rests in these campaigns, bard simply replenishes all their bardic inspiration on a short rest, and regains the song of rest feature.
 
 #### fighter
 Fighter's great in 24. An additional use of action surge between their two existing uses is even nicer.
@@ -961,15 +966,13 @@ Monk is also quite good in 24. These features offer some QOL and new interaction
 Ranger's *favoured foe* has been updated to allow the expenditure of multiple uses of the ability to upcast hunter's mark, which can be useful for low-encounter number adventuring days. Furthermore, hunter's mark no longer requires concentration by level 10, which is after their powerful, concentration 3rd level spells come online.
 
 #### rogue
-There's a lot to say about rogue, and that's because it's maybe my favourite class. Rogue damage is considered fine for Tier 1. T2 is when they suffer without extra attack. Are these new features individually as good as extra attack? No. I don't think rogues should get Extra attack, and their current 2024 identity still focuses on a single, precise strike. 
+There's a lot to say about rogue, and that's because it's maybe my favourite class. Rogue damage is considered fine for Tier 1. T2 is when they suffer without extra attack. None of new features individually as good as extra attack, but that isn't really the point.
 
 ##### sneak attack dice increase
 This is less powerful than it seems, but it scales much nicer into late game play. 
 
 ##### Subclass feature
-With the exception of the arcane trickster, the rogue subclass features at mid levels are not so cripplingly strong, that they can't be given out earlier. The rogue is the only class that waits until level 9 for their second subclass feature. This does mean I will have to create a level 17 feature for the class. This also helps their class power in the notorious level 5-6 range.
-
-
+With the exception of the arcane trickster, the rogue subclass features at mid levels are not so cripplingly strong, that they can't be given out earlier. The rogue is the only class that waits until level 9 for their second subclass feature. This does mean I will have to create a level 17 feature for the class.
 
 {{pageNumber,auto}}
 \page
@@ -984,10 +987,8 @@ At 6th level, you gain a feature from your Rogue subclass. Your subclass grants 
 :
 This applies for all subclass except the arcane trickster.
 
-
-
 ## warlock 
-### level 1: beshadowed blast
+### level 1: beshadowed blast [in use]
 A warlock's signiature channel of their eldritch magic is in the crackling violet energy of an *eldritch blast*. you learn the *eldritch blast* cantrip, and gain the *hex* spell. These do not count towards the number of cantrips or spells you know.
 
 ## bard
@@ -1003,26 +1004,24 @@ Number of Uses. You can confer a Bardic Inspiration die a number of times equal 
 \column
 ## fighter
 
-### level 10: Action surge (x2)
+### level 10: Action surge (x2) [in use]
 You can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action, except the Magic action.
 :
 Once you use this feature, you can’t do so again until you finish a Short or Long Rest. Starting at level 10, you can use it twice before a rest but only once on a turn. Starting at level 17, you can use it thrice before a long rest.
 
-
 ## monk
 ### level 9: ki reserve
-When you finish a short or long rest with focus points remaining, you can store unused energy within your body. You can store a number of focus points equal to your proficiency bonus, and immediately gain them upon reaching 0 focus points.
+When you finish a short rest, or use *uncanny metabolism* with focus points remaining, you recover an additional 1d6 hitpoints for each unspent focus point, up to a maximum of your wisdom modifier, before regaining all your focus points.
 
 ## ranger 
 
-### Level 1: Favored Enemy
+### Level 1: Favored Enemy (now upcasts) [in use]
 You always have the Hunter's Mark spell prepared.
-You can cast it twice without expending a spell slot, and you regain all expended uses of this ability when you finish a Long Rest. You can additionally expend multiple uses to cast the spell at a level equal to the number of uses expended.
+You can cast it twice without expending a spell slot, and you regain all expended uses of this ability when you finish a Long Rest. You can additionally expend **multiple uses to cast the spell at a level equal to the number of uses expended**.
 :
 The number of times you can cast the spell without a spell slot increases when you reach certain Ranger Levels, as shown in the Favored Enemy column of the Ranger Features table.
 
-
-### hunter's mark
+#### hunter's mark
 Using a Higher-Level Spell Slot. The damage die of this spell changes when you cast it with a spell slot of level 2 (1d8), 3 (d10), 4 (1d12) or 5+ (2d6)
 
 {{pageNumber,auto}}
@@ -1042,12 +1041,14 @@ When you take the magic action of your *divine intervention* feature, you can in
 :
 **tempest**: All creatures of your choice in a 30ft emanation centered on you must make a constitution saving throw or take 6d10 + your cleric level in lightning damage, and half as much on a successful save. 
 :
-**Forge, War:** You summon a +2 simple or martial melee weapon of your choice, that is considered a magical weapon. When you use this feature again, the previous weapon dissapears. at level 18, this becomes a +3 weapon instead.
+**Forge, War:** You summon a +2 simple or martial melee weapon of your choice, that is considered a magical weapon. When you use this feature again, the previous weapon dissapears. 
 :
 **Arcana, Knowledge**: you and a creature of your choice regain spell slots up to a total number of spell levels equal to your proficiency bonus.
 :
 **Nature, Life**: One creature of your choice regains 6d10 + your cleric level in hitpoints, and is restored as if by the *greater restoration* spell.
 
+#### level 17: improved divine intervention
+At level 17, you roll an additional 2d10 on each option for these spells, and the summoned weapon from the **forge** or **war** domain becomes a +3 weapon instead.
 
 \page
 
