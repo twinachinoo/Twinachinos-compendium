@@ -858,7 +858,8 @@ Fighter's great in 24. It's a common request to add scaling superiority dice int
 #### master of arms
 Adding maneuvers and superiority dice into the base class is a noticeable power boost, so I've chosen to grant the dice and maneuver gains at important "spike" levels - 5, 9, 13, 17, mirroring half caster progression. This also means they gain a direct damaging feature on levels 9 and 13. 
 
-
+### monk
+Monk is also quite good in 24. These features offer some QOL and new interactions to enhance pre-existing ones. For example,  ki-reserve makes any unspent focus points feel less wasted. More potential features coming soon.
 \column
 
 ### ranger
@@ -928,6 +929,9 @@ You learn an additional maneuver of your choice, and gain an additional superior
 :
 **Saving Throws.** If a maneuver requires a saving throw, the DC equals 8 plus your Strength or Dexterity modifier (your choice) and Proficiency Bonus.
 
+## monk
+### level 9: ki reserve
+When you finish a short or long rest with focus points remaining, you can store unused energy within your body. You can store a number of focus points equal to your proficiency bonus, and immediately gain them upon reaching 0 focus points.
 
 
 {{pageNumber,auto}}
@@ -1004,35 +1008,39 @@ there are currently three new custom subclasses planned.
 
 
 
-## rogue: mirrors
+## rogue: mesmer
 
-Rogues of the Mirrors archetype hold an intimate connection with the space between light and dark, slipping past eyes and ears to vanish and reappear from thin air. They weave illusions not with magic, but through subtle psionic misdirection - editing themselves out from the perception of other creatures.
+Rogues of the mesmer archetype hold an intimate connection with the space between light and dark, slipping past eyes and ears to vanish and reappear from thin air. They weave illusions not with magic, but through subtle psionic misdirection - editing themselves out from the perception of other creatures. And when they strike, they sever the body along with a shock to the mind.
 
-### level 3: phantom ambush
-you are most deadly when others haven't noticed you yet. whilst *invisible*, the number you need to roll to score a critical hit is reduced by 1. In addition, When you end the invisible condition by attacking a creature, if you hit, you add an additional 2d6 to that damage roll. This increases to 3d6 at level 9, 4d6 at level 13, and 5d6 at level 17,
+### level 3: Phantom step
+you are most deadly when others haven't noticed you yet. whilst *invisible*, the number you need to roll to score a critical hit is reduced by 1, and you can move through other creatures and objects as if they were difficult terrain. If you end your turn inside an objects, you are shunted to the nearest unoccupied space, and the invisible condition ends on you.
 
 ### level 3: Mirror casting
 Your psionic focus allows you to replicate the effects of spells through an elegant mirroring.
 :
-You gain a number of mirror slots equal to your proficiency bonus, and you regain all expended uses when you finish a short or long rest. Mirror slots can be used in place of spell slots to cast certain spells. When you do so, you can cast the spells psionically, without performing the somatic or verbal components.
+You gain a number of mirror slots equal to your proficiency bonus. you regain all expended slots when you finish a long rest, and one slot when you finish a short rest. Mirror slots can be used in place of spell slots to cast certain spells. When you do so, you can cast the spells psionically, without performing the somatic or verbal components.
 :
-At this level, you can expend a mirror slot to cast the spell *invisiblity*.
+At this level, you can expend a mirror slot to cast the spell *invisiblity* or *disguise self*.
 
-### level 9: improved illusions
-You can now expend two mirror slots to cast the spell *major image*. In addition, when you take your cunning action: hide, you can immediately expend mirror slots to cast a spell as part of the same bonus action.
+### level 9: improved invisibility
+You can now expend two mirror slots to cast the spell *major image*. In addition, when you take your cunning action: hide, you can immediately expend mirror slots to cast *invisibility* as part of the same bonus action.
 
+### level 9: Phantom ambush
+whilst *invisible*, the number you need to roll to score a critical hit is reduced by 2.
 \column
 ### level 13: Vanish
 You can now expend three mirror slots to cast the spell *greater invisibility*. 
 
-### level 13: soul mirroring
-whilst *invisible*, the number you need to roll to score a critical hit is now reduced by 2.
+### level 13: Ghost walk
+Whilst *invisible*, you gain a flying speed equal to your movement speed.
 
 ### level 17: With the wind
-You can now expend five slots to cast the spell *mislead*, and you can cast it once without expending any mirror slots. Once you cast this spell this way, you can't do so again until you finish a long rest. 
+You can now expend five mirror slots to cast the spell *steel wind strike*, and you can cast it once without expending any mirror slots. Once you cast this spell this way, you can't do so again until you finish a long rest. 
 :
-When you cast this spell, you may treat the spell attack rolls against selected creatures as melee weapon attack rolls, making them eligible for *sneak attack*.
+When you cast this spell, you may treat the spell attack rolls as melee weapon attack rolls, making one them eligible for *sneak attack*.
 
+### level 17: mirror stalker
+whilst *invisible*, the number you need to roll to score a critical hit is reduced by 3.
 
 \page
 
