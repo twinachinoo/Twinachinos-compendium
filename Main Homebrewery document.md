@@ -666,9 +666,6 @@ You gain the following benefits:
 **Ability Score Increase.** Increase your dexterity, constitution, or Strength score by 1, to a maximum of 20.
 :
 **Improved critical.** The number you need to score a critical hit on a weapon attack roll is further reduced by 1.
-:
-**lethal critical**. Once per turn when you score a critical hit, you roll your weapon's damage die an additional time and add it to the total amount of damage dealt.
-
 
 
 ### weapon expert
@@ -832,25 +829,26 @@ This will help close the numerical gap between attack rolls, DCs, AC, and simila
 
 \page
 
-## new Caster spell slot progression tables
 
 {{classTable,wide
-### full caster spell slot progression
+## full caster spell slot progression
 | Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | Total Spell Points | Changes from Standard 5e |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **13** | 4 | 3 | 3 | 3 | 2 | 1 | 1 | **83** | Standard |
 | **14** | 4 | 3 | 3 | 3 | 2 | 1 | 1 | **83** | Standard (Subclass feature) |
-| **15** | 4 | 3 | **4** | 3 | 2 | **2** | 1 | **97** | **+1 6th, +1 3rd** *(replaces 8th; 14 pts)* |
-| **16** | 4 | 3 | 4 | 3 | 2 | 2 | 1 | **97** | Standard (ASI / Feat) |
-| **17** | 4 | 3 | 4 | 3 | 2 | 2 | **2** | **107** | **+1 7th** *(replaces 9th; 10 pts)* |
-| **18** | 4 | 3 | 4 | 3 | **3** | 2 | 2 | **114** | Standard (+1 5th) |
-| **19** | 4 | 3 | 4 | 3 | 3 | **3** | 2 | **123** | Standard (+1 6th) |
-| **20** | 4 | 3 | 4 | 3 | 3 | 3 | **3** | **133** | Standard (+1 7th) |
+| **15** | 4 | **4** | 3 | 3 | 2 | **2** | 1 | **95** | **+1 6th, +1 2nd** *12 pts; (replaces 8th (11 pts)* |
+| **16** | 4 | 4 | 3 | 3 | 2 | 2 | 1 | **95** | Standard (ASI / Feat) |
+| **17** | 4 | 4 | **4** | 3 | 2 | 2 | **2** | **110** | **+1 7th, +1 3rd** *15 pts; (replaces 9th (13 pts)* |
+| **18** | 4 | 4 | 4 | 3 | **3** | 2 | 2 | **117** | Standard (+1 5th) |
+| **19** | 4 | 4 | 4 | 3 | 3 | **3** | 2 | **126** | Standard (+1 6th) |
+| **20** | 4 | 4 | 4 | 3 | 3 | 3 | **3** | **136**  | Standard (+1 7th) |
 
 }}
 
+spell point difference: +3 pts from vanilla progression.
+
 {{classTable,wide
-### warlock spell slot progression
+## warlock spell slot progression
 | Level | Pact Slots | Slot Level | Invocations | Mystic Arcanum | Changes from Standard 5e |
 | :--- | :---: | :---: | :---: | :--- | :--- |
 | **13** | 3 | 5th | 8 | 6th (1), 7th (1) | Standard |
@@ -865,6 +863,7 @@ This will help close the numerical gap between attack rolls, DCs, AC, and simila
 }}
 
 **P.S. martials and half-casters progress as normal.**
+
 
 
 \page
@@ -895,7 +894,7 @@ You gain one **8th-level spell slot**, which you regain when you finish a Long R
 ### level 15: arcane overflow
 *mirrors monk's perfect focus. adjusted as sorcery points are more valuable.*
 :
-Whenever you roll Initiative and have fewer than 2 Sorcery Points remaining, you regain Sorcery Points until you have 2.
+Whenever you roll Initiative and have fewer than 3 Sorcery Points remaining, you regain Sorcery Points until you have 3  .
 \column
 ## cleric
 
@@ -989,7 +988,7 @@ This applies for all subclass except the arcane trickster.
 
 ## warlock 
 ### level 1: beshadowed blast [in use]
-A warlock's signiature channel of their eldritch magic is in the crackling violet energy of an *eldritch blast*. you learn the *eldritch blast* cantrip, and gain the *hex* spell. These do not count towards the number of cantrips or spells you know.
+A warlock's signiature channel of their eldritch magic is in the crackling violet energy of an *eldritch blast*. you learn the *eldritch blast* cantrip. These do not count towards the number of cantrips you know.
 
 ## bard
 
@@ -1052,6 +1051,59 @@ At level 17, you roll an additional 2d10 on each option for these spells, and th
 
 \page
 
+# new subclasses
+
+
+## rogue: cerise widow
+The cerise widow enters their enclave through a brutal initiation rite, where their body is permenantly scarred through hemomantic hemomantics. They exchange a part of their humanity, to gain a primal lethality, capable of what other rogues are not. Cerise widows fearlessly stride into melee, sniff out weak points on their foe, and sever arteries. They burn through their own flesh and blood for frightening power, reclaiming the blood of their adversaries, spilled to fuel their hunt.
+
+### Level 3:  Blood rites
+you can expend a hemomantic to perform the following. A creature can only be affected by each individual blood rite effect once; An effect cannot be stacked.
+:
+**sense vitals**: As a bonus action or action, Select a creature you can see, and learn their resistances, vunerabilities, and immunities.
+:
+**backstab**: Whilst you are within 5ft of a creature, expend one hemomantic to gain advantage on your next attack roll against them. This has no action cost.
+:
+**venom strike**: You gain the *poison* option from the rogue's level 5 ability: Cunning strike. In addition, when you use this option, you can expend a hemomantic to negate the sneak attack dice cost.
+
+### level 3: Hemomantics
+hemomantics are a resource unique to this rogue archetype, and can be expended to fuel their subclass features. You gain a number of hemomantics equal to your rogue level.
+:
+**expending hemomantics:** Each hemomantic you expend deals 3 points of necrotic damage to yourself, which cannot be negated. 
+:
+**gaining hemomantics:** You regain all expended hemomantics after finishing a long rest.
+:
+**Saving throws**: Some of your hemomantic effects require your target to make a saving throw to resist the effect. The saving throw DC is calculated as follows: 8 + your proficiency bonus + your Consitution modifier
+
+### level 5: extra attack
+Whilst you are *bloodied*, you can attack twice, instead of once, whenever you take the Attack action on your turn.
+
+\column
+
+### level 9: hunt and harvest
+When you reduce a creature to 0 hitpoints, you regain a number of expended hemomantics equal to your *constitution modifier*.
+You cannot regain hemomantics this way until you finish a long rest.
+
+### level 9: Blood rites (x2)
+You gain additional features you can expend a hemomantics to perform. 
+:
+**oppertune leap**: When a creature is blooded, you can expend three hemomantics to take a reaction to immediately move up to your movement speed towards them, and make an attack of oppertunity.
+:
+**Criticality**: When you hit a creature with a weapon attack, and are eligible for sneak attack, you can choose to turn that hit into a critical hit. You regain the ability to use this feature after a long rest, or by expending five hemomantics.
+
+### level 13:  Blood rites (x3)
+You gain additional features you can expend a hemomantics to perform. 
+:
+**Rend flesh**: as a bonus action or action, When you hit a creature with a weapon attack, expend four hemomantics to reduce a creature's AC by 2 for 10 minutes.
+:
+**mutilate**: When you deal *sneak attack* damage to a creature, you can expend six hemomantics to force the creature to make a consitution saving throw. On a failed save, you sever a limb of your choice, provided it has them. On a successful saving throw, you do not expend any hemomantics.
+:
+If the creature does not have any limbs, they instead take 10d6 necrotic damage. 
+
+### level 17: sever life
+Upon expending five or more hemomantics during a round, the next creature you hit with a weapon attack becomes vunerable to your choice between *piercing*, *slashing*, or *bludgeoning* damage until they finish a long rest. Each time you expend five or more hemomantics, you may select a different damage type, even against the same target.
+
+\page
 {{partCover}}
 
 # part: 4
