@@ -396,7 +396,7 @@ In addition to the normal effect of the attack, they take 1d8 poison damage, and
 {{pageNumber,auto}}
 \page
 
-## druid spells
+### druid spells
 
 #### acidic exhalation 
 *2nd level evocation (Druid)*
@@ -411,18 +411,17 @@ On a failed save, they take 6d4 acid damage, and become *coated with acid*, unti
 :
 **At Higher Levels.** When you cast this spell using a spell slot of 4th level or higher, the damage increases by 2d4 for each slot level above 2nd.
 
-#### Mote of moonlight 
-*4th level conjuration (Druid, cleric)*
+#### Crystalthorn
+*4th-level transmutation (druid)*
 
-**Casting Time:** :: Action
-**Range:**        :: 300ft, under open sky
-**Components:**   :: V, S, M
-**Duration:**     :: instantaneous
+**Casting Time:** :: 1 action
+**Range:**        :: 60 feet
+**Components:**   :: V, S, M (a piece of quartz)
+**Duration:**     :: Concentration, up to 1 minute
 
-You call down a silver pillar of moonlight that descends in a 20-foot-radius, 40-foot-high cylinder centered on a point within range. All creatures inside the cylinder must make a constitution saving throw or take 6d8 radiant damage, and are blinded. On a successful save, they take half damage, and are not blinded.
+The ground in a 20-foot-square centered on a point within range is filled with needle-thin, glistening crystals. The area becomes Difficult Terrain for the duration. When a creature moves into or within the area, or the spell's area moves through them, it takes 2d6 Piercing damage for every 5 feet it travels.
 :
-
-**At Higher Levels.** When you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d8 for each slot level above 1st.
+As an action on subseqent turns, you can move the spell's area to another point within range, provided the crystals can move across a solid surface.
 
 \column
 
@@ -439,7 +438,7 @@ You compress whirling winds into a pressurised vortex in a 20ft radius sphere ce
 :
 **At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, the vortex's radius increases by 5ft for each slot level above 1st.
 
-## bard spells
+### bard spells
 
 #### encore
 *1st level enchantment (bard)*
@@ -467,23 +466,8 @@ Protected creatures gain a +2 bonus to their AC against ranged attack rolls, and
 
 \page
 
-## Wizard spells
 
-
-#### Dark-shattering lance
-*4th level evocation (wizard)*
-
-**Casting Time:** :: 1 action
-**Range:**        :: 120ft
-**Components:**   :: S, M
-**Duration:**     :: 8 hours
-
-You manifest a polearm of your choice from wisps of negative energy, which vanishes into the air and reappears to pierce a creature within range. You make a ranged spell attack roll against them. On a hit, the target takes 10d6+6 necrotic damage, and they cannot recieve or grant hitpoints or temporary hitpoints for the duration of the spell.
-:
-Alternatively, you can manifest it as a javelin with a thrown range of 120ft (no long range), which uses the thrower's strength for the attack roll. The javelin benefits from any bonuses to ranged attack or damage rolls. 
-
-
-## warlock spells
+### warlock spells
 
 #### shadowflame strike
 *6th level evocation (warlock)*
@@ -493,7 +477,6 @@ Alternatively, you can manifest it as a javelin with a thrown range of 120ft (no
 **Components:**   :: V, S, M
 **Duration:**     :: instantaneous 
 A pillar of ghastly blue flame fills the air alongside the screech of sacrificed souls in a 30-foot-radius, 60-foot-high cylinder. Each creature in the cylinder must make a dexterity saving throw, or take 10d6 fire damage, and begin burning with *shadowflame*. A creature that succeeds the save takes half damage and does not begin burning.
-
 
 #### devour mind
 *6th level necromancy (psion, warlock)*
@@ -505,11 +488,34 @@ A pillar of ghastly blue flame fills the air alongside the screech of sacrificed
 
 You sink psychic fangs into a creature, piercing through physical defense. A creature you can see within range must make an intelligence saving throw. On a failed save, they take 10d8+8 psychic damage, and are stunned until the end of your next turn. On a successful save, they take half as much damage, and are not stunned.
 
+#### crimson blade
+*3rd level necromancy (warlock)*
 
+**Casting Time:** :: 1 bonus action
+**Range:**        :: self
+**Components:**   :: V, S
+**Duration:**     :: concentration, up to 1 hour
+You coat a weapon in your hand with a hissing, viscous red magic, that eats away flesh and blood. Until the spell ends, that weapon gains a +1 bonus to attack rolls and damage rolls, and deals an extra 1d6 necrotic damage on a hit. 
+:
+once per turn, when you hit a creature, you also regain 1d6 hitpoints. 
+:
+**At Higher Levels.** When you cast this spell using a 4th-level spell slot, the damage increases to 1d8. When you cast it using a 5th-level spell slot, the damage increases to 2d6.
 \column
+### Wizard spells
 
-## artificer spells
+#### Dark-shattering lance
+*4th level evocation (wizard)*
 
+**Casting Time:** :: 1 action
+**Range:**        :: 120ft
+**Components:**   :: S, M
+**Duration:**     :: instanteous
+
+You manifest a polearm of your choice from wisps of negative energy, which vanishes into the air and reappears to pierce a creature within range. You make a ranged spell attack roll against them. On a hit, the target takes 10d6+10 necrotic damage, and they cannot recieve or grant hitpoints or temporary hitpoints for the next 24 hours.
+
+
+
+### artificer spells
 
 #### Hollow projection: Shield
 *3rd level abjuration (artificer)*
@@ -537,6 +543,31 @@ you project shimmering magical energy that crystallizes around up to six creatur
 :
 **At higher levels.**: When you cast this spell using a spell slot of 3rd level or higher, the force damage increases by 1 for every slot above 2nd level.
 
+\page
+
+### cleric / paladin spells
+
+#### Angelic smite
+*4th level conjuration (cleric, paladin)*
+
+**Casting Time:** :: Action
+**Range:**        :: 120ft, under open sky
+**Components:**   :: V, S, M
+**Duration:**     :: instantaneous
+
+You call down judgement from the heavens, and a pillar of silver light descends in a 20-foot-radius, 60-foot-high cylinder centered on a point within range. All creatures inside the cylinder must make a constitution saving throw or take 5d10 radiant damage, and are blinded. On a successful save, they take half damage, and are not blinded.
+:
+**At Higher Levels.** When you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d10 for each slot level above 1st.
+
+#### Lunar smite
+*4th level Transmutation (paladin)*
+
+**Casting Time:** :: Bonus Action, which you take immediately after hitting a creature with a Melee weapon or an Unarmed Strike
+**Range:**        :: Self
+**Components:**   :: V
+**Duration:**     :: instantaneous
+
+The target hit by the strike takes an extra 5d8 cold damage from the attack, and are *moonstruck*, becoming incapacitated until the start of your next turn, and have their movement speed reduced to 0.
 
 {{pageNumber,auto}}
 
@@ -958,7 +989,7 @@ These are campaign specific house rules, due to the length of time between long 
 Fighter's great in 24. An additional use of action surge between their two existing uses is even nicer.
 
 #### monk
-Monk is also quite good in 24. These features offer some QOL and new interactions to enhance pre-existing ones. For example,  ki-reserve makes any unspent focus points feel less wasted. More potential features coming soon.
+Monk is also quite good in 24. I wanted to introduce more disabling mechanics outside of stunning strike, now avaliable at levels 9 and 13. They gain some AOE capacity, and can now also cripple a creature's stats.
 \column
 
 #### ranger
@@ -1000,7 +1031,6 @@ Number of Uses. You can confer a Bardic Inspiration die a number of times equal 
 
 {{pageNumber,auto}}
 
-\column
 ## fighter
 
 ### level 10: Action surge (x2) [in use]
@@ -1008,9 +1038,9 @@ You can push yourself beyond your normal limits for a moment. On your turn, you 
 :
 Once you use this feature, you can’t do so again until you finish a Short or Long Rest. Starting at level 10, you can use it twice before a rest but only once on a turn. Starting at level 17, you can use it thrice before a long rest.
 
-## monk
-### level 9: ki reserve
-When you finish a short rest, or use *uncanny metabolism* with focus points remaining, you recover an additional 1d6 hitpoints for each unspent focus point, up to a maximum of your wisdom modifier, before regaining all your focus points.
+
+\column
+
 
 ## ranger 
 
@@ -1048,6 +1078,35 @@ When you take the magic action of your *divine intervention* feature, you can in
 
 #### level 17: improved divine intervention
 At level 17, you roll an additional 2d10 on each option for these spells, and the summoned weapon from the **forge** or **war** domain becomes a +3 weapon instead.
+
+\column
+
+## monk
+
+### level 9: Ki detonation
+You can now sense and attune the flow of ki in nearby creatures, are capable of internal damage when this flow is cut.
+:
+As an action, you expend a number of focus points equal to your *proficiency bonus*, and roll an equal number of martial arts die and add the rolls together. Then, all creatures of your choice within 15ft of you must make a consitution saving throw, or take force damage equal to the roll’s total.
+
+### level 13: Disrupt ki
+You can set vibrations throughout a creature's body, blocking the flow of ki within them to destroy their physical integrity. 
+:
+Once per turn when you hit a creature with an Unarmed Strike, you can expend six focus points to force that creature to make a constitution saving throw. On a failed save, The creature has their constitution score reduced by 4 until they finish a long rest. On a successful save, you do not expend any focus points.
+
+### level 17: sever soul
+You can sever the connection between mind, body and soul, capable of immobilizing a creature with a single strike. 
+:
+When you hit a creature with an Unarmed Strike, you can expend 10 focus points to force that creature to make a charisma saving throw. On a failed save, the creature falls *unconcious*, and cannot be awoken for the next 24 hours except via the *wish* spell. On a successful save, you do not expend any focus points, and the creature cannot be the target of this ability for the next minute.
+
+### level 20: Flawless focus
+Your Flurry of Blows, Patient Defense, and Step of the Wind gain the following benefits.
+:
+**Flurry of Blows.** You can expend 1 Focus Point to use Flurry of Blows and make four Unarmed Strikes with it instead of three.
+:
+**Patient Defense.** When you expend a Focus Point to use Patient Defense, you automatically succeed one saving throw of your choice until the start of your next turn.
+:
+**Step of the Wind.** When you expend a Focus Point to use Step of the Wind, you can choose to teleport instead of moving, provided it is a point that you can see.
+
 
 \page
 
