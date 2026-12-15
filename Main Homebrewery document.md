@@ -187,10 +187,6 @@ A unique variant of the burning condition avaliable to the warlock, it progressi
 #### affected spells (buffs)
 Creatures that fail the save against *arms of hadar* or *hellish rebuke* also causes the target to *begin burning with shadowflame* on a failed save.
 
-### Hollow projection
-Unique and powerful buff spell options avaliable exclusively to the artificer. This effectively lets them put up an additional "infusion effect" for the whole party, as the spells are non-concentration and last for 8 whole hours; it comes at the cost of a high level spell slot.
-:
-For balance reasons, only a single hollow projection can exist at one time.
 
 {{pageNumber,auto}}
 
@@ -208,15 +204,10 @@ ___
 
 \page
 
-# new spells by class
-### ranger....
-Ranger, 2014 or 2024, has long felt disjointed between their spellcasting and martial ability. I've decided to lean into what martial-style spells cureently have, creating new options that both deal good damage and offer thematic and useful effects, called *elemental arrows*. Other thematic druid spells are also avaliable to them.
-
-#### elemental arrows
-New and thematic to the ranger, this is their "smites" of sorts, and *lightning arrow* is also considered an elemental arrow for class features or other (see: new class features).
-they're also non-concentrationm meaning rangers might be able to do something whilst they have hunter's mark going. 
+# new spells commentary
 
 #### Ranger new spells
+Ranger, 2014 or 2024, has long felt disjointed between their spellcasting and martial ability. I've decided to lean into what martial-style spells cureently have, creating new hematic druid spells are also avaliable to them. These are their "smites" of sorts, non-concentration, to avoid interrupting hunter's mark.
 
 {{spellList,
 
@@ -228,17 +219,11 @@ they're also non-concentrationm meaning rangers might be able to do something wh
 :
 ##### 2nd Level 
 - caustic arrow
-- pressurised gale
 
 }}
 
-
-### druid
-
-Druid's spell list is already fantastic, and the only spells provided here are to offer them a bit of blasting alongside control. *primal shell* spell gives them more direct options to buff a wildshape focused playstyle.
-
 #### Druid New Spells
-
+Druid's spell list is fantastic, and the only spells provided here are higher level, upgraded versions of existing spells, or new fun options.
 {{spellList,
 
 ##### 1st level
@@ -246,40 +231,33 @@ Druid's spell list is already fantastic, and the only spells provided here are t
 - 
 ##### 2nd Level 
 - acidic exhalation
-- pressurised gale
 
 ##### 4th Level 
-- Mote of moonlight
+- Crystalthorn
+- manipulate metal
 
 }}
 
-\column
-
-### bard
-bard's new encore encourages a smite-like tempo, making it great for both other martials in the party, or to cast on yourself as a swords or valor bard. It gives a sink for 1st level spell slots in late game play when their value is diminished.
 
 #### Bard New Spells
-
+bard's new encore encourages a smite-like tempo, great for other martials in the party, or to cast on yourself as a swords or valor bard. It gives a sink for 1st level spell slots when their value is diminished.
 {{spellList,
 
 ##### 1st Level 
 - encore
 
-##### 4th Level 
+##### 3rd Level 
 - symphonic shield
 
 }}
 
-
-### artificer
-We’ve introduced the artificer’s new custom mechanic, hollow projection, in the earlier section “shared content”. Here they are:
+\column
 
 #### Artificer New Spells
 
-{{spellList,
+powerful non-ncentration buff spell avaliable exclusively to the artificer. This is their "Aid" of sorts.
 
-##### 2nd Level 
-- Hollow projection: thorn
+{{spellList,
 
 
 ##### 3rd Level 
@@ -287,12 +265,12 @@ We’ve introduced the artificer’s new custom mechanic, hollow projection, in 
 
 }}
 
-### warlock
-Multiple unique warlock spells are planned, in order to give them more competitive late-game options that are unique to them; warlock doesn't have a single unique spell past 4th level.
-
 #### warlock new spells
-warlock gains new mystic arcanum options:
+Multiple warlock spells are planned, in order to give them more competitive late-game options. warlock doesn't have a single unique spell past 4th level in base rules.
 {{spellList,
+
+##### 5th level
+- scarlet hex (WIP)
 
 ##### 6th Level 
 - brimstone strike
@@ -300,36 +278,58 @@ warlock gains new mystic arcanum options:
 
 
 }}
+
+#### Paladin new spells
+More smites for the rather boring 4th level list. angelic "smite" is a radiant damage AOE.
+
+{{spellList,
+
+##### 4th Level
+
+- Lunar smite
+- Angelic smite
+
+}}
+
+#### cleric new spells
+
+{{spellList,
+
+##### 4th Level
+
+- Angelic smite
+
+}}
+
+
+
 ### work in progress
 warlock and cleric are to recieve some custom spells as well. At the present moment, Wizard a class unique option for 4th level:
 #### Wizard  New Spells
 
 {{spellList,
 
-
 ##### 4th level
 - dark-shattering lance
+
+##### 6th level
+- temporal shear (WIP)
+
+##### 8th level
+- dark lightning (WIP)
 }}
 
 
-#### cleric new spells
-...and cleric gains a new spell they share with the druid.
 
-{{spellList,
 
-##### 4th Level
-
-- Mote of moonlight
-
-}}
 
 {{pageNumber,auto}}
 
 
 \page
-# spells
+# All spells
 
-## Ranger: Elemental arrows
+### ranger spells
 
 #### whistling arrow
 *1st level transmutation (Ranger)*
@@ -355,17 +355,16 @@ You suffuse an piece of ammunition with the elemental energy of water that can f
 :
 When you hit a creature with an attack roll using this ammunition within, In addition to the normal effect of the attack, they take 1d8 cold damage, and must make a strength saving throw or have their speed reduced to 0 and become *vunerable* to lightning damage until the end of your next turn.
 
+
 #### arcane arrow
-*1st level transmutation (Ranger, artificer)*
+*2nd level transmutation (Ranger, artificer)*
 
 **Casting Time:** :: Bonus Action
-**Range:**        :: Self
+**Range:**        :: touch
 **Components:**   :: S
-**Duration:**     :: 8 hours
+**Duration:**     :: special
 
-You suffuse up to three pieces of ammunition with magical potency, allowing them to seek out targets. For the duration of the spell, they become arcane arrows, which gain a +1 to attack and damage rolls. When you miss with an arcane arrow, you can use your reaction to reroll the attack against a different target within 30 feet.
-:
-**At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, the increase to attack and damage rolls increases to by one, and you select an additional three pieces of ammunition for each slot level above 2nd.
+You suffuse a piece of ammunition with magical potency, allowing them to seek out targets and create duplicates that split apart as it travels. Regardless if the ammunition misses or hits, the attacker makes seperate ranged attacks against all creatures within 5ft of the original target using that piece of ammunition. 
 
 \column
 
@@ -380,6 +379,7 @@ You suffuse up to three pieces of ammunition with magical potency, allowing them
 You suffuse an piece of ammunition with the elemental energy of acid that eats away at metal equipment.
 :
 When you hit a creature with an attack roll using this ammunition, In addition to the normal effect of the attack, they must make a Constitution saving throw, or take 2d8 acid damage, and become *coated with acid*, until the acid is washed off or the spell ends.
+### druid spells
 
 #### serpent's bite
 *1st level transmutation (Ranger, druid)*
@@ -392,12 +392,6 @@ When you hit a creature with an attack roll using this ammunition, In addition t
 As your attack strikes the target, you transmute it into a coiling serpent that pulls creatures together.
 :
 In addition to the normal effect of the attack, they take 1d8 poison damage, and must make a strength saving throw, or be pulled up to 15ft towards you. Alternatively, you forgo the save and pull yourself 15ft towards them.
-
-{{pageNumber,auto}}
-\page
-
-### druid spells
-
 #### acidic exhalation 
 *2nd level evocation (Druid)*
 
@@ -411,6 +405,10 @@ On a failed save, they take 6d4 acid damage, and become *coated with acid*, unti
 :
 **At Higher Levels.** When you cast this spell using a spell slot of 4th level or higher, the damage increases by 2d4 for each slot level above 2nd.
 
+{{pageNumber,auto}}
+\page
+
+
 #### Crystalthorn
 *4th-level transmutation (druid)*
 
@@ -423,44 +421,45 @@ The ground in a 20-foot-square centered on a point within range is filled with n
 :
 As an action on subseqent turns, you can move the spell's area to another point within range, provided the crystals can move across a solid surface.
 
-\column
-
-
-#### Pressurised gale 
-*2nd level conjuration (ranger, druid)*
+#### manipulate metal
+*4th level transmutation (artificer, druid)*
 
 **Casting Time:** :: 1 Action
 **Range:**        :: 60ft
 **Components:**   :: S, M
-**Duration:**     :: 10 minutes (wind ball duration)
-
-You compress whirling winds into a pressurised vortex in a 20ft radius sphere centered on a point within range. Each creature within this area and must make a strength saving throw. On a failed save, they are pulled towards the center of the sphere and land prone.
+**Duration:**     :: Concentration, up to 1 hour
+Choose a manufactured metal object, such as a metal weapon or a suit of Heavy metal armor, that you can see within range, and break its structural integrity.
 :
-**At Higher Levels.** When you cast this spell using a spell slot of 3rd level or higher, the vortex's radius increases by 5ft for each slot level above 1st.
+If it offers defense, you can warp and deform the metal around the creature's body, so that the object grants 2 less AC, and loses any of its abilities, if it has any.
+:
+If it offers offense, you can blunt and weaken the metal, and the object always has disadvantage on attack rolls, and loses its abilities, if it has any.
+\column
+
 
 ### bard spells
 
 #### encore
 *1st level enchantment (bard)*
 
-**Casting Time:** :: 1 reaction, which you take when you or a creature you can see within range makes a weapon attack roll as an action.
+**Casting Time:** :: 1 reaction, which you take immediately after you or a creature within range hits a creature with a weapon or an Unarmed Strike.
 **Range:**        :: 30ft
 **Components:**   :: V
 **Duration:**     :: Instantaneous
-If the selected creature can hear you, it can immediately make one weapon attack with the same weapon as part of the same action. This attack follows the weapon’s normal restrictions, including the loading property. If the attack hits, it deals an extra 1d6 thunder damage.
+You call for an encore of a brilliant display of martial prowess. If the selected creature can hear you, they can immediately make one weapon attack with the same weapon as part of the same action. If the attack hits, it deals an extra 1d6 thunder damage.
 :
 **At Higher Levels.** When you cast this spell using a spell slot of 2nd level or higher, the extra thunder damage increases by 1d6 for each slot level above 1st.
 
 #### Symphonic shield
-*4th level abjuration (bard)*
+*3rd level abjuration (bard)*
 
 **Casting Time:** :: 1 action
 **Range:**        :: self (20ft radius)
 **Components:**   :: V
 **Duration:**     :: concentration, up to 1 minute
-Waves of sonic energy reverbate from you, repelling incoming attacks, and protecting you and creatures of your choice within a 20ft sphere centered on you that moves with you. 
+Waves of sonic energy reverbate from you, repelling incoming attackers, and protecting you and creatures of your choice within a 20ft sphere centered on you that moves with you.
 :
-Protected creatures gain a +2 bonus to their AC against ranged attack rolls, and +2 bonus to all dexterity saving throws. A projectile from a ranged attack that misses is deflected back to the attacking creature using the same attack roll.
+Nonmagical ammunition, and spells of 2nd level or lower that uses a spell attack roll, cannot enter this area, instead bouncing off harmlessly against the sonic waves.
+
 
 {{pageNumber,auto}}
 
@@ -482,38 +481,27 @@ A pillar of ghastly blue flame fills the air alongside the screech of sacrificed
 *6th level necromancy (psion, warlock)*
 
 **Casting Time:** :: 1 Action
-**Range:**        :: 5ft
+**Range:**        :: touch
 **Components:**   :: S
 **Duration:**     :: Instantaneous
 
-You sink psychic fangs into a creature, piercing through physical defense. A creature you can see within range must make an intelligence saving throw. On a failed save, they take 10d8+8 psychic damage, and are stunned until the end of your next turn. On a successful save, they take half as much damage, and are not stunned.
+You sink psychic fangs into a creature, piercing through physical defense and drain their magic. A creature you can see within range must make an intelligence saving throw. On a failed save, they take 10d8 psychic damage, and the creature loses 6 levels worth of spell slots. 
+:
+If the creature has no more spell levels left to lose, they take an additional 1d10 damage for each remaining spell level out of 6. On a successful save, the creature takes half as much damage.
 
 #### crimson blade
 *3rd level necromancy (warlock)*
 
 **Casting Time:** :: 1 bonus action
-**Range:**        :: self
+**Range:**        :: touch
 **Components:**   :: V, S
-**Duration:**     :: concentration, up to 1 hour
-You coat a weapon in your hand with a hissing, viscous red magic, that eats away flesh and blood. Until the spell ends, that weapon gains a +1 bonus to attack rolls and damage rolls, and deals an extra 1d6 necrotic damage on a hit. 
+**Duration:**     :: 1 hour
+You coat a weapon with a hissing, viscous red magic, that eats away flesh and blood. Until the spell ends, the weapon +1 bonus to attack and damage rolls, and deals an extra 2d4 necrotic damage on a hit, and once per turn, when the wielder reduces a creature to 0 hitpoints with the weapon, they regain 1d6 hitpoints. 
+
 :
-once per turn, when you hit a creature, you also regain 1d6 hitpoints. 
-:
-**At Higher Levels.** When you cast this spell using a 4th-level spell slot, the damage increases to 1d8. When you cast it using a 5th-level spell slot, the damage increases to 2d6.
+**At Higher Levels.** When you cast this spell using a 4th-level spell slot, the damage and healing increases to 3d4. When you cast it using a 5th-level spell slot, the damage and healing increases to 4d4.
+
 \column
-### Wizard spells
-
-#### Dark-shattering lance
-*4th level evocation (wizard)*
-
-**Casting Time:** :: 1 action
-**Range:**        :: 120ft
-**Components:**   :: S, M
-**Duration:**     :: instanteous
-
-You manifest a polearm of your choice from wisps of negative energy, which vanishes into the air and reappears to pierce a creature within range. You make a ranged spell attack roll against them. On a hit, the target takes 10d6+10 necrotic damage, and they cannot recieve or grant hitpoints or temporary hitpoints for the next 24 hours.
-
-
 
 ### artificer spells
 
@@ -523,25 +511,23 @@ You manifest a polearm of your choice from wisps of negative energy, which vanis
 **Casting Time:** :: 1 action
 **Range:**        :: self (20ft radius)
 **Components:**   :: V, S, M
-**Duration:**     :: 8 hours, Only one hollow projection can be active at one time
+**Duration:**     :: 8 hours
 
 You project a shield of shimmering magical energy to protect you and your allies, that moves with you, centered on you. Creatures of your choice within the radius of the spell gain a +1 bonus to their armor class.
-
 :
 **At higher levels.**: When you cast this spell using a spell slot of 4th level or higher, the AC and saving throw bonus increases by 1 for every slot above 3rd level.
 
 
-#### Hollow projection: Thorn
-*2nd level abjuration (artificer),*
+### sorcerer spells
+#### Chromatic flare
+*5th level evocation (sorcerer)*
 
 **Casting Time:** :: 1 action
-**Range:**        :: 60ft
-**Components:**   :: V, S, M 
-**Duration:**     :: 8 hours, Only one hollow projection can be active at one time
+**Range:**        :: self (30ft radius)
+**Components:**   :: S, V
+**Duration:**     :: instanteous
 
-you project shimmering magical energy that crystallizes around up to six creatures of your choice within range. When a creature affected by the spell is hit with an attack roll, the attacking creature takes 2 points of force damage. 
-:
-**At higher levels.**: When you cast this spell using a spell slot of 3rd level or higher, the force damage increases by 1 for every slot above 2nd level.
+Raw, uncontrollable magic surges through your body, bursting out in chromatic flares of light. All creatures within a 30ft radius centered on you must make a charisma saving throw. On a failed save, they take 1d10 acid, cold, fire, lightning, poison and thunder damage. On a successful save, they take half as much damage. Nonmagical objects within this area are destroyed instantly. Any spell effect of 4th level or lower within this area ends.
 
 \page
 
@@ -550,7 +536,7 @@ you project shimmering magical energy that crystallizes around up to six creatur
 #### Angelic smite
 *4th level conjuration (cleric, paladin)*
 
-**Casting Time:** :: Action
+**Casting Time:** :: 1 action
 **Range:**        :: 120ft, under open sky
 **Components:**   :: V, S, M
 **Duration:**     :: instantaneous
@@ -568,6 +554,37 @@ You call down judgement from the heavens, and a pillar of silver light descends 
 **Duration:**     :: instantaneous
 
 The target hit by the strike takes an extra 5d8 cold damage from the attack, and are *moonstruck*, becoming incapacitated until the start of your next turn, and have their movement speed reduced to 0.
+
+\column
+
+### Wizard spells
+
+#### Dark-shattering lance
+*4th level evocation (wizard)*
+
+**Casting Time:** :: 1 action
+**Range:**        :: 120ft
+**Components:**   :: S, M
+**Duration:**     :: instanteous
+
+You manifest a polearm of your choice from wisps of negative energy, which vanishes into the air and reappears to pierce a creature within range. You make a ranged spell attack roll against them. On a hit, the target takes 10d6+10 necrotic damage, and they cannot recieve or grant hitpoints or temporary hitpoints for the next 24 hours.
+
+#### Dark lightning
+*8th level evocation (wizard)*
+
+**Casting Time:** :: 1 action
+**Range:**        :: 600ft
+**Components:**   :: S, V, M (a piece of obsidian, worth at least 900gp)
+**Duration:**     :: instanteous
+
+#### Temporal shard
+*6th level conjuration (wizard)*
+
+**Casting Time:** :: 1 action
+**Range:**        :: self
+**Components:**   :: S, V, M (a piece of obsidian, worth at least 900gp)
+**Duration:**     :: 30 days
+
 
 {{pageNumber,auto}}
 
@@ -655,14 +672,9 @@ ___
 # martials like good feats
 Title says it all. Sharpshooter, great weapon master, polearm master. It often does feel like these are mandatory in order to make a build work. But when I play a class that is meant to be good at dealing damage, I want to deal a lot of damage, And do it a way I enjoy. These feats are not going to be as intensely powerful as GWM or PM, but should still offer strength and open new build paths.
 
-### feat scaling?
+### feat scaling
 All feats are just suddenly unlocked by level 4. What about making more powerful feats gated behind higher levels? You know - basic progression? There will be some soft requirements in place here. 
 
-#### proficiency with martial weapons
-A simple yet important gate for certain powerful feats, which should not be avaliable to already powerful blaster builds. It does make them avaliable to gishes, though. I'm a swords bard fan.
-
-#### feat at level 6 for rogues
-I would highly reccomend using the optional house rule where the rogue gains an additional ASI at level 6, if you wish to fully utilize the power of these feats. This is a noticeable power increase to the class. (see: chapter 3: house rules)
 
 ## fighting styles
 ### magus
@@ -683,14 +695,14 @@ When you take the Attack action, you can replace one of your attacks with a cast
 
 
 ### Dextrous
-*prerequisite: level 4+, the rogue, fighter, ranger, monk or bard class*
+*prerequisite: level 8+, the rogue, fighter, ranger, monk or bard class*
 :
 **Ability Score Increase.** Increase your dexterity or intelligence score by 1, to a maximum of 20.
 :
 Once per turn, you can give yourself an additional bonus action to use on that turn. You can use this feature a number of times equal to your proficiency bonus per long rest.
 
 ### Critical disaster
-*prerequisite: level 8+, the lethal accuracy feat*
+*prerequisite: level 12+, the lethal accuracy feat*
 :
 You gain the following benefits:
 :
@@ -710,14 +722,12 @@ ou gain a +1 bonus to attack and damage rolls with four weapons of your choice t
 \page
 
 # New invocations
-*warlock is already a decent blaster, but I just really, really like eldritch blast. I've designed some invocations to enable that playstyle further without relying on a subclass.*
-:
-*hex, on the other hand, is a...controversial spell. In optimizer circles, it's often seen as not worth casting. We may look at a hex rework someday.*
+*warlock is already a decent blaster, but I just really, really like blasting. Below are some invocations to enable that playstyle further without relying on a subclass.*
 
 ### level 1
 
 #### Shadow-flame blast
-you gain the cantrip *eldritch blast*. It does not count against the number of cantrips you know. When you hit a creature with your *eldritch blast*, they begin burning in *shadowflame*.
+When you hit a creature with your *eldritch blast*, they begin burning in *shadowflame*.
 
 #### eldritch armament
 *Prerequisite: pact of the blade*
@@ -781,13 +791,6 @@ Once per turn, when you miss with an attack roll with a spell or weapon attack r
 :
 You learn the spell *cone of cold*, which doesn't count against the number of spells you can prepare. You can also cast the spell without expending a spell slot. You regain the ability to do so when you finish a long rest.
 
-### level 11
-
-#### Dark lightning
-*Prerequisite: Level 12+ Warlock, pact of the tome*
-:
-You learn the mystic arcanum option *chain lightning*, which doesn't count against the number of spells you can prepare. You can also cast the spell without expending a spell slot. You regain the ability to do so when you finish a long rest.
-
 {{pageNumber,auto}}
 
 
@@ -821,7 +824,6 @@ To compensate, *wizard, sorcerer, warlock, druid*, and *cleric* have all recieve
 #### spell slot distribution
 The equivalent amount of spell points gained from an 8th and 9th level spell slot are distributed cleanly, backfilling their spell slot progression. They **do not lose any spell points** (DMG: spell point variant rule) worth of spell slots. They are distributed in a manner that mirrors existing 5e spell progression - backfilling earlier spell slots first.
 
-
 #### 6th and 7th level spell slots
 You will notice that this progression grants full casters multiple slots of 6th and 7th level spells. This is intentional. I still want a caster's late-game progression to feel capable of accessing high level magic, and actually cast it more than once per day. 
 
@@ -852,9 +854,9 @@ Each creature only ever gains a single legendary resistance. legendary resistanc
 Give out loot generously, especially consumables. Magic weapons and armor are nearly mandatory for all party members, martial or not, purely due to the damage numbers at this level of play.
 
 #### Double-dipping ASIs
-This will help close the numerical gap between attack rolls, DCs, AC, and similar properties reliant on bounded accuracy, alongside introducing a slight spike of power.
-1. At levels 8, 12, 16, and 19, gain both a **feat** / epic boon (level 19) **and two ASI points** instead of one.
-2. the maximum you can reach on any stat increases to **22** when you reach level 14. 
+This will help close the numerical gap between attack rolls, DCs, AC, and similar properties reliant on bounded accuracy, alongside introducing a slight spike of power. 
+:
+At levels 8, 12, 16, and 19, gain both a **feat** / epic boon (level 19) **and two ASI points** instead of one.
 
 
 
@@ -917,7 +919,7 @@ If a feature is moved down levels and a class has a blank level, they will also 
 ### Level 20: The Height of Magic
 *new feature, and becomes their capstone.*
 :
-You gain one **8th-level spell slot**, which you regain when you finish a Long Rest. You can add 8th-level Wizard spells to your spellbook and prepare them as normal, and your Wizard features apply to spells cast using this slot.
+You gain one **8th-level spell slot**, which you regain when you finish a Long Rest. 
 
 ## sorcerer
 *keep in mind sorcerer already gains two more metamagic options at level 17.*
@@ -933,8 +935,6 @@ Whenever you roll Initiative and have fewer than 3 Sorcery Points remaining, you
 *new feature. keeps sear undead scaling.*
 :
 The d8s you roll from your **Sear Undead** feature become d12s. You can now also target *fiend*-type creatures as part of turn or destroy undead.
-
-
 
 ### level 17: Enhanced Divine intervention 
 *new feature for level 17.*
@@ -955,11 +955,6 @@ You can now cast any spell of 6th level as your *divine intervention*.
 | 16             | 8     | 3               | Yes
 | 18            | 8     | 4               | Yes
 
-## warlock
-
-### level 20: additional pact magic slot
-*self explanatory.*
-
 ## ranger
 
 ### Level 10: Relentless Hunter
@@ -970,17 +965,13 @@ You can now cast any spell of 6th level as your *divine intervention*.
 ### level 17: With the wind
 *additional capstone to help this level feel noteworthy.*
 :
-You learn the *steel wind strike* spell, which doesn't count against the number of spells you can prepare. Additionally, you can cast it once without expending any spell slots, and you can't do so again this way until you finish a long rest. 
-:
-When you cast *steel wind strike*, you can replace the spell's spell attack rolls with weapon attack rolls using your held weapon. 
+You learn the *steel wind strike* spell. Additionally, you can cast it once without expending any spell slots, and you can't do so again this way until you finish a long rest. When you cast this spell, each spell attack roll gains the benefits of your held weapon.
 \page
 
 # optional class features
 The above scaling changes do not impact martials. However, these are a collection of house rules gathered over time playing with multiple different groups, where we implement some common house rules and brew up other new ones. Ultimately, the impelementation of these rules depends on the DM's discretion. 
 
 ## design commentary
-#### warlock
-2024 made warlock less centered on EB, but it's still **the** damaging cantrip for most build. It's a rather awful fo the "tax" on your spell and cantrip prepared slots to something the class is known for, even if it's iconic. So now, all warlocks simply gain EB and hex.
 
 #### bard
 These are campaign specific house rules, due to the length of time between long rests in these campaigns, bard simply replenishes all their bardic inspiration on a short rest, and regains the song of rest feature.
@@ -989,20 +980,20 @@ These are campaign specific house rules, due to the length of time between long 
 Fighter's great in 24. An additional use of action surge between their two existing uses is even nicer.
 
 #### monk
-Monk is also quite good in 24. I wanted to introduce more disabling mechanics outside of stunning strike, now avaliable at levels 9 and 13. They gain some AOE capacity, and can now also cripple a creature's stats.
+Monk is also quite good in 24. level 9 introduces another disabling mechanic outside of stunning strike, that cripples a creature's CON. level 3's learn martial arts is a simple QOL that grants them the ability to still take advantage of martial equipment.
 \column
 
 #### ranger
-Ranger's *favoured foe* has been updated to allow the expenditure of multiple uses of the ability to upcast hunter's mark, which can be useful for low-encounter number adventuring days. Furthermore, hunter's mark no longer requires concentration by level 10, which is after their powerful, concentration 3rd level spells come online.
+Ranger's *favoured foe* has been updated to expend of multiple uses of the ability to upcast hunter's mark, which can be useful for low-encounter number adventuring days. Furthermore, hunter's mark no longer requires concentration by level 10, a common complaint.
 
 #### rogue
 There's a lot to say about rogue, and that's because it's maybe my favourite class. Rogue damage is considered fine for Tier 1. T2 is when they suffer without extra attack. None of new features individually as good as extra attack, but that isn't really the point.
 
 ##### sneak attack dice increase
-This is less powerful than it seems, but it scales much nicer into late game play. 
+less powerful than extra attack, but an appreciated bump. 
 
 ##### Subclass feature
-With the exception of the arcane trickster, the rogue subclass features at mid levels are not so cripplingly strong, that they can't be given out earlier. The rogue is the only class that waits until level 9 for their second subclass feature. This does mean I will have to create a level 17 feature for the class.
+With the exception of the arcane trickster, the rogue subclass mid-level features are moderately strong, and can be given out earlier. The rogue is the only class that waits until level 9 for their second subclass feature. I will have to create a new level 17 feature for the class.
 
 {{pageNumber,auto}}
 \page
@@ -1017,19 +1008,10 @@ At 6th level, you gain a feature from your Rogue subclass. Your subclass grants 
 :
 This applies for all subclass except the arcane trickster.
 
-## warlock 
-### level 1: beshadowed blast [in use]
-A warlock's signiature channel of their eldritch magic is in the crackling violet energy of an *eldritch blast*. you learn the *eldritch blast* cantrip. These do not count towards the number of cantrips you know.
-
 ## bard
-
-### level 1: bardic inspiration [in use]
-Number of Uses. You can confer a Bardic Inspiration die a number of times equal to your Charisma modifier, and you regain all expended uses when you finish a Short or Long Rest.
 
 ### level 2: song of rest [in use]
 *Restored this 2014 feature in 2024.*
-
-{{pageNumber,auto}}
 
 ## fighter
 
@@ -1038,25 +1020,34 @@ You can push yourself beyond your normal limits for a moment. On your turn, you 
 :
 Once you use this feature, you can’t do so again until you finish a Short or Long Rest. Starting at level 10, you can use it twice before a rest but only once on a turn. Starting at level 17, you can use it thrice before a long rest.
 
-
 \column
-
-
 ## ranger 
 
 ### Level 1: Favored Enemy (now upcasts) [in use]
-You always have the Hunter's Mark spell prepared.
-You can cast it twice without expending a spell slot, and you regain all expended uses of this ability when you finish a Long Rest. You can additionally expend **multiple uses to cast the spell at a level equal to the number of uses expended**.
+*the rest of the feature remains untouched.*
 :
-The number of times you can cast the spell without a spell slot increases when you reach certain Ranger Levels, as shown in the Favored Enemy column of the Ranger Features table.
+Additionally, you can additionally expend multiple uses to cast the spell at a level equal to the number of uses expended.
 
 #### hunter's mark
 Using a Higher-Level Spell Slot. The damage die of this spell changes when you cast it with a spell slot of level 2 (1d8), 3 (d10), 4 (1d12) or 5+ (2d6)
+
+## monk
+
+### level 3: learn martial arts
+Over the course of a long rest, you resonate with the Ki within a piece of armor or a weapon, comprehending its purpose and history. You can only resonate with one item this way.
+:
+you gain all benefits the item has has beyond its normal properties, such as a +1 bonus to AC or attack and damage rolls, additional damage die on a hit, resistances to damage types or conditions, etc, and grant these benefits to yourself without needing to equip or use the item. 
+
+### level 9: Disrupt ki
+You can set vibrations through your palm into a creature's body, blocking the flow of ki within them and destroy their physical integrity. 
+:
+Once per turn, when you hit a creature with an Unarmed Strike, you can expend 4 focus points to force that creature to make a constitution saving throw. On a failed save, the creature's constitution score is reduced by 4 for the next minute, and cannot be affected by this ability again until then. On a successful save, the creature still takes four rolls of your martial arts die in necrotic damage.
 
 {{pageNumber,auto}}
 
 \page
 
+## in playtest hell
 ## cleric
 
 ### level 10: divine intervention
@@ -1076,72 +1067,55 @@ When you take the magic action of your *divine intervention* feature, you can in
 :
 **Nature, Life**: One creature of your choice regains 6d10 + your cleric level in hitpoints, and is restored as if by the *greater restoration* spell.
 
-#### level 17: improved divine intervention
-At level 17, you roll an additional 2d10 on each option for these spells, and the summoned weapon from the **forge** or **war** domain becomes a +3 weapon instead.
-
 \column
 
 ## monk
 
-### level 9: Ki detonation
-You can now sense and attune the flow of ki in nearby creatures, are capable of internal damage when this flow is cut.
+### level 15: sever soul
+You can sever the connection between mind, body and soul, capable of immobilizing a creature with a single strike. When you hit a creature with an Unarmed Strike, you can expend 6 focus points to force that creature to make a charisma saving throw. On a failed save, the creature falls *unconcious*, and cannot be awoken for the next hour.
 :
-As an action, you expend a number of focus points equal to your *proficiency bonus*, and roll an equal number of martial arts die and add the rolls together. Then, all creatures of your choice within 15ft of you must make a consitution saving throw, or take force damage equal to the roll’s total.
-
-### level 13: Disrupt ki
-You can set vibrations throughout a creature's body, blocking the flow of ki within them to destroy their physical integrity. 
-:
-Once per turn when you hit a creature with an Unarmed Strike, you can expend six focus points to force that creature to make a constitution saving throw. On a failed save, The creature has their constitution score reduced by 4 until they finish a long rest. On a successful save, you do not expend any focus points.
-
-### level 17: sever soul
-You can sever the connection between mind, body and soul, capable of immobilizing a creature with a single strike. 
-:
-When you hit a creature with an Unarmed Strike, you can expend 10 focus points to force that creature to make a charisma saving throw. On a failed save, the creature falls *unconcious*, and cannot be awoken for the next 24 hours except via the *wish* spell. On a successful save, you do not expend any focus points, and the creature cannot be the target of this ability for the next minute.
+On a successful save, you do not expend any focus points, and the creature cannot be the target of this ability for the next minute.
 
 ### level 20: Flawless focus
 Your Flurry of Blows, Patient Defense, and Step of the Wind gain the following benefits.
 :
 **Flurry of Blows.** You can expend 1 Focus Point to use Flurry of Blows and make four Unarmed Strikes with it instead of three.
 :
-**Patient Defense.** When you expend a Focus Point to use Patient Defense, you automatically succeed one saving throw of your choice until the start of your next turn.
+**Patient Defense.** When you expend a Focus Point to use Patient Defense, you also recover hitpoints equal to two rolls of your martial arts die.
 :
-**Step of the Wind.** When you expend a Focus Point to use Step of the Wind, you can choose to teleport instead of moving, provided it is a point that you can see.
+**Step of the Wind.** When you expend a Focus Point to use Step of the Wind, you can teleport to a point you can see within range, consuming movement as if you were moving normally.
 
 
 \page
 
 # new subclasses
 
-
 ## rogue: cerise widow
 The cerise widow enters their enclave through a brutal initiation rite, where their body is permenantly scarred through hemomantic hemomantics. They exchange a part of their humanity, to gain a primal lethality, capable of what other rogues are not. Cerise widows fearlessly stride into melee, sniff out weak points on their foe, and sever arteries. They burn through their own flesh and blood for frightening power, reclaiming the blood of their adversaries, spilled to fuel their hunt.
 
 ### Level 3:  Blood rites
-you can expend a hemomantic to perform the following. A creature can only be affected by each individual blood rite effect once; An effect cannot be stacked.
+you can expend a hemomantic to perform the following. Each individual ability's effect cannot be stacked on the same creature.
 :
 **sense vitals**: As a bonus action or action, Select a creature you can see, and learn their resistances, vunerabilities, and immunities.
 :
 **backstab**: Whilst you are within 5ft of a creature, expend one hemomantic to gain advantage on your next attack roll against them. This has no action cost.
 :
-**venom strike**: You gain the *poison* option from the rogue's level 5 ability: Cunning strike. In addition, when you use this option, you can expend a hemomantic to negate the sneak attack dice cost.
+**venom strike**: When you later gain the level 5 ability: Cunning strike, you can expend a hemomantic to negate the sneak attack dice cost of a *cunning strike* option.
 
 ### level 3: Hemomantics
 hemomantics are a resource unique to this rogue archetype, and can be expended to fuel their subclass features. You gain a number of hemomantics equal to your rogue level.
 :
-**expending hemomantics:** Each hemomantic you expend deals 3 points of necrotic damage to yourself, which cannot be negated. 
+**expending hemomantics:** Each hemomantic you expend deals 3 points of necrotic damage to yourself, which cannot be negated.
 :
-**gaining hemomantics:** You regain all expended hemomantics after finishing a long rest.
+**gaining hemomantics:** You regain all expended hemomantics after finishing a long rest. Alternatiely, When you reduce a creature to 0 hitpoints, you regain a number of expended hemomantics equal to your *constitution modifier*, and you can't do so again until you finish a long rest.
 :
 **Saving throws**: Some of your hemomantic effects require your target to make a saving throw to resist the effect. The saving throw DC is calculated as follows: 8 + your proficiency bonus + your Consitution modifier
 
-### level 5: extra attack
-Whilst you are *bloodied*, you can attack twice, instead of once, whenever you take the Attack action on your turn.
 
 \column
 
-### level 9: hunt and harvest
-When you reduce a creature to 0 hitpoints, you regain a number of expended hemomantics equal to your *constitution modifier*.
-You cannot regain hemomantics this way until you finish a long rest.
+### level 9: extra attack
+Whilst you are *bloodied*, you can attack twice, instead of once, whenever you take the Attack action on your turn.
 
 ### level 9: Blood rites (x2)
 You gain additional features you can expend a hemomantics to perform. 
@@ -1162,6 +1136,44 @@ If the creature does not have any limbs, they instead take 10d6 necrotic damage.
 ### level 17: sever life
 Upon expending five or more hemomantics during a round, the next creature you hit with a weapon attack becomes vunerable to your choice between *piercing*, *slashing*, or *bludgeoning* damage until they finish a long rest. Each time you expend five or more hemomantics, you may select a different damage type, even against the same target.
 
+\page
+
+## Monk: Sacred sect
+
+Monks of the sacred sect are oracles of a singular practice, an ancient martial art passed down from the gods of war. They are quellers of chaos and silencers of evil spirits, to restore balance between the natural and supernatural realms. They can channel divine energy through their martial arts to dole out devastating strikes of radiant force and cultivate an unearthly defense.
+
+### level 3: Sacred warrior
+The divine ki running through your body shields you from negative energy. You gain the following features:
+- **unearthly constitution**: When you recieve healing through an effect or spell rolls dice to determine the amount healed, you can expend a focus point to maximise the dice rolls.
+- **blessed warrior**: you are permenantly under the effect of the spell *protection from evil and good*.
+- **divine strike**: you add an additional point of radiant damage to all of your damage rolls.
+
+### level 3: Sacred palm
+You channel divine energy through your palm to destroy a Once per turn, when you hit a creature with an Unarmed Strike, you expend up to your *proficiency bonus* in focus points. you deal an additional 1d6 radiant damage for each expended focus point. The damage automatically increases by 1d6 if the target an Undead or from a different plane of existence.
+:
+you can use *sacred palm* once without expending focus points, and roll the maximum number of d6s. You can't do so again until you finish a short or long rest.
+
+\column
+
+### level 6: aura of ki 
+You connect your Ki with that of your allies. your **divine strike** feature is enhanced: You add your wisdom modifier as additional radiant damage to all of your damage rolls. creatures of your choice within 10ft also gain this benefit. 
+:
+you can expend two focus points as a bonus action to expand this range to 20ft.
+
+### level 11: Flurry of sacred palms
+Your sacred palms now use a roll of your martial arts die in place of the 1d6 per focus point expended.
+
+### level 11: Exorcism
+immediately after you hit a creature with an unarmed attack, you can evoke a sacred exorcist's talisman, and expend three focus points to temporarily banish your target. 
+:
+The creature hit succeed on a Charisma saving throw or be banished as if by the *banishment* spell until the end of its next turn. If the target is native to a different plane of existence that the one you’re on, the target is banished instantly, returning to its home plane.
+
+### level 17: manifest divinity
+You conjure an avatar of your divine ki, and cast the spell *conjure celestial* without requiring material components. When you do so, the celestial conjured manifests as an ephemeral, sparkling avatar of you or your chosen deity. 
+:
+In this form, it cannot move on it's own accord, and is physically linked to you through an astral cord for the duration of the spell, but otherwise acts as normal.
+
+{{pageNumber,auto}}
 \page
 {{partCover}}
 
@@ -1405,5 +1417,7 @@ All creatures in the area when you cast this spell must make a strength saving t
 **Duration:**     :: Instantaneous
 
 A brilliant flash of crackling, violet psionic lightning arcs from your mind towards a creature within 60ft, before it leaps to another creature of your choice within 60ft of the first. It can leap this way to up to four additional creatures. Each creature must make an intelligence saving throw, or take 4d8 psychic damage and become *confused*, or half as much on a successful save.
+
+
 
 
