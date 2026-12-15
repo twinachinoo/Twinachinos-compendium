@@ -32,33 +32,32 @@ ___
 
 \page
 
-# this is the everything book.
-Welcome, travellers from afar. Thank you for playing in a twinachino campaign. Below is content that is used in all of my campaigns, though not all of it will be made avaliable at once. Consider this a compendium for all my homebrew.
-
 {{toc,wide
 # Contents
 
 - ### [{{ usage of custom features}}{{ 4}}](#p4)
-- ### [{{ new conditions}}{{ 5}}](#p5)
-- #### [{{ spell (and other) buffs}}{{ 5}}](#p5)
-- #### [{{ coated with acid}}{{ 5}}](#p5)
-- #### [{{ class specific conditions}}{{ 5}}](#p5)
-  - [{{ shadowflame}}{{ 5}}](#p5)
-  - [{{ Hollow projection}}{{ 5}}](#p5)
-- ## [{{ part: 1}}{{ 6}}](#p6)
-- ### [{{ spells}}{{ 8}}](#p8)
-- #### [{{ Ranger: Elemental arrows}}{{ 8}}](#p8)
-- #### [{{ druid spells}}{{ 9}}](#p9)
-- #### [{{ bard spells}}{{ 9}}](#p9)
+- ### [{{ new conditions}}{{ 4}}](#p4)
+- #### [{{ spell (and other) buffs}}{{ 4}}](#p4)
+- #### [{{ coated with acid}}{{ 4}}](#p4)
+- #### [{{ shadowflame}}{{ 4}}](#p4)
+- ### [{{ part: 1}}{{ 5}}](#p5)
+- ### [{{ new spells commentary}}{{ 6}}](#p6)
+- #### [{{ work in progress}}{{ 6}}](#p6)
+- ### [{{ All spells}}{{ 7}}](#p7)
+- #### [{{ ranger spells}}{{ 7}}](#p7)
+- #### [{{ druid spells}}{{ 7}}](#p7)
+- #### [{{ bard spells}}{{ 8}}](#p8)
+- #### [{{ warlock spells}}{{ 9}}](#p9)
+- #### [{{ artificer spells}}{{ 9}}](#p9)
+- #### [{{ sorcerer spells}}{{ 9}}](#p9)
+- #### [{{ cleric / paladin spells}}{{ 10}}](#p10)
 - #### [{{ Wizard spells}}{{ 10}}](#p10)
-- #### [{{ warlock spells}}{{ 10}}](#p10)
-- #### [{{ artificer spells}}{{ 10}}](#p10)
 - #### [{{ magical consumables}}{{ 11}}](#p11)
   - [{{ mana potions}}{{ 11}}](#p11)
   - [{{ runes}}{{ 11}}](#p11)
-- ## [{{ part: 2}}{{ 12}}](#p12)
+- ### [{{ part: 2}}{{ 12}}](#p12)
 - ### [{{ martials like good feats}}{{ 13}}](#p13)
-- #### [{{ feat scaling?}}{{ 13}}](#p13)
+- #### [{{ feat scaling}}{{ 13}}](#p13)
 - #### [{{ fighting styles}}{{ 13}}](#p13)
   - [{{ magus}}{{ 13}}](#p13)
   - [{{ Lethal accuracy}}{{ 13}}](#p13)
@@ -66,13 +65,11 @@ Welcome, travellers from afar. Thank you for playing in a twinachino campaign. B
   - [{{ Critical disaster}}{{ 13}}](#p13)
   - [{{ weapon expert}}{{ 13}}](#p13)
 - ### [{{ New invocations}}{{ 14}}](#p14)
-
-- ## [{{ part: 3}}{{ 15}}](#p15)
+- ### [{{ part: 3}}{{ 15}}](#p15)
 - ### [{{ Full-caster progression changes}}{{ 16}}](#p16)
 - #### [{{ compensation in late game}}{{ 16}}](#p16)
-- #### [{{ new Caster spell slot progression tables}}{{ 17}}](#p17)
-  - [{{ full caster spell slot progression}}{{ 17}}](#p17)
-  - [{{ warlock spell slot progression}}{{ 17}}](#p17)
+- #### [{{ full caster spell slot progression}}{{ 17}}](#p17)
+- #### [{{ warlock spell slot progression}}{{ 17}}](#p17)
 - #### [{{ adjusted endgame caster features}}{{ 18}}](#p18)
 - #### [{{ wizard}}{{ 18}}](#p18)
   - [{{ level 15: spell mastery}}{{ 18}}](#p18)
@@ -81,36 +78,40 @@ Welcome, travellers from afar. Thank you for playing in a twinachino campaign. B
 - #### [{{ sorcerer}}{{ 18}}](#p18)
   - [{{ level 15: arcane overflow}}{{ 18}}](#p18)
 - #### [{{ cleric}}{{ 18}}](#p18)
-  - [{{ level 15: destroy undead}}{{ 18}}](#p18)
+  - [{{ level 15: destroy fiends}}{{ 18}}](#p18)
   - [{{ level 17: Enhanced Divine intervention}}{{ 18}}](#p18)
 - #### [{{ druid}}{{ 18}}](#p18)
   - [{{ wildshape (CR scaling)}}{{ 18}}](#p18)
-- #### [{{ warlock}}{{ 18}}](#p18)
-  - [{{ level 20: additional pact magic slot}}{{ 18}}](#p18)
 - #### [{{ ranger}}{{ 18}}](#p18)
   - [{{ Level 10: Relentless Hunter}}{{ 18}}](#p18)
+  - [{{ level 17: With the wind}}{{ 18}}](#p18)
 - ### [{{ optional class features}}{{ 19}}](#p19)
 - #### [{{ design commentary}}{{ 19}}](#p19)
 - #### [{{ rogue}}{{ 20}}](#p20)
   - [{{ level 5: sneak attack die [in use]}}{{ 20}}](#p20)
   - [{{ level 6: Subclass progression [in use]}}{{ 20}}](#p20)
-- #### [{{ warlock}}{{ 20}}](#p20)
-  - [{{ level 1: beshadowed blast}}{{ 20}}](#p20)
 - #### [{{ bard}}{{ 20}}](#p20)
-  - [{{ level 1: bardic inspiration [in use]}}{{ 20}}](#p20)
   - [{{ level 2: song of rest [in use]}}{{ 20}}](#p20)
 - #### [{{ fighter}}{{ 20}}](#p20)
-  - [{{ level 10: Action surge (x2)}}{{ 20}}](#p20)
-- #### [{{ monk}}{{ 20}}](#p20)
-  - [{{ level 9: ki reserve}}{{ 20}}](#p20)
+  - [{{ level 10: Action surge (x2) [in use]}}{{ 20}}](#p20)
 - #### [{{ ranger}}{{ 20}}](#p20)
-  - [{{ Level 1: Favored Enemy}}{{ 20}}](#p20)
-  - [{{ hunter’s mark}}{{ 20}}](#p20)
+  - [{{ Level 1: Favored Enemy (now upcasts) [in use]}}{{ 20}}](#p20)
+- #### [{{ monk}}{{ 20}}](#p20)
+  - [{{ level 3: learn martial arts}}{{ 20}}](#p20)
+  - [{{ level 9: Disrupt ki}}{{ 20}}](#p20)
+- #### [{{ in playtest hell}}{{ 21}}](#p21)
 - #### [{{ cleric}}{{ 21}}](#p21)
   - [{{ level 10: divine intervention}}{{ 21}}](#p21)
-- ## [{{ part: 4: WIP}}{{ 22}}](#p22)
+- #### [{{ monk}}{{ 21}}](#p21)
+  - [{{ level 15: sever soul}}{{ 21}}](#p21)
+  - [{{ level 20: Flawless focus}}{{ 21}}](#p21)
+- ### [{{ new subclasses}}{{ 22}}](#p22)
+- #### [{{ rogue: cerise widow}}{{ 22}}](#p22)
+- #### [{{ Monk: Sacred sect}}{{ 23}}](#p23)
+- ### [{{ part: 4}}{{ 24}}](#p24)
+- ### [{{ WIP: psion of 2024}}{{ 25}}](#p25)
+- ### [{{ psionic spells}}{{ 28}}](#p28)
 }}
-
 
 
 
@@ -119,6 +120,9 @@ Welcome, travellers from afar. Thank you for playing in a twinachino campaign. B
 
 
 # usage of custom features
+
+Welcome, travellers from afar. Thank you for playing in a twinachino campaign. Below is content that is used in all of my campaigns, though not all of it will be made avaliable at once. Consider this a compendium for all my homebrew.
+:
 The usage of anything within this book depends entirely on an agreement between player and Dm.
 
 #### New conditions
@@ -133,26 +137,15 @@ alongside gaining two new feat options, warlocks additionally gain new invocatio
 #### consumables for spells and spell slots
 the introduction of runes and mana potions offers a spellcaster significantly more leeway with their builds, whilst still preserving an element of dice RNG. This means a spellcasting class can go on longer even without long rest spam.
 
-\column
-
 #### new spells
 
 Spells introduced here are generally designed to suit the campaign's theme as unique abilities. They **do not have to be cast as spells**. Consider these unique abilities that creatures, traps, or others can utilize. Currently, the *artificer, bard, cleric, druid, ranger, sorcerer, warlock and wizard all gain at least one additional spell. More will be added as time goes on.* 
 
-##### core design principle
-Many of these ar designed to give more content for underrepresented damage types, effects, or classes. Consider the *artificer*, for example, would be a fantastic fit to introduce more **lightning damage**, and electricity-themed spells. Or for example, the deeply underrepresented *acid* damage type in spells.
 
 #### new class features
+The design behind these features primarily focus on raising a class's baseline, not pushing their ceiling. This is to aid "subpar" builds still feel strong and capable. D&D is not a balanced game; let's accept that early, and look to ensure a class's mechanical chassis does not get in the way of roleplay, storytelling, and combat.
 
-New class features serve more to *patch weaknesses* than to pump more power into a class. D&D is not a balanced game; let's accept that early, and look to ensure a class's mechanical chassis does not get in the way of roleplay, storytelling, and combat.
-
-##### multiple options
-Many different house rules have been drawn from different campaigns, and ultimately, depend on an agreement between DM and player. If a class has multiple unique options, it is generally advised you only select only 1-2 to implement.
-
-##### Optimizations
-The design behind these features primarily focus on raising a class's baseline, not pushing their ceiling. This is to aid "subpar" builds still feel strong and capable. However, Optimizers might discover combinations I am not aware of. 
-\page
-
+\column
 # new conditions
 Some new abilities, spells, or feats will reference new content. If you see a new term not in D&D's base conditions, refer to here.
 
@@ -161,8 +154,6 @@ These effects help to introduce some more variety into otherwise "subpar" spell 
 :
 other items and class abilities might be affected by these conditions, but I'm not too sure yet. 
 
-#### affected spells (buffs)
-Each new condition or effect will come with a section like this to detail which spells have been granted with new bonuses.
 
 ### coated with acid
 This effect becomes permenant against a *construct*-type creature, or at least, until they are targeted by a *lesser* restoration or greater healing spell.
@@ -171,22 +162,10 @@ This effect becomes permenant against a *construct*-type creature, or at least, 
 :
 **coated with vicious acid:** If the creature wears metal armor, they gain a -2 penalty to AC granted by the armor. If the creature wields metal weapons, they gain a -2 penalty to attack and damage rolls with it. 
 
-#### affected spells (buffs)
-*acid arrow* now also inflicts *coated with acid* on a failed save.
-:
-*vitriolic sphere* now also inflicts *coated with vicious acid* on a failed save.
-
-\column
-## class specific conditions
-
 ### shadowflame
 A unique variant of the burning condition avaliable to the warlock, it progressively grows in power as you gain levels, and cannot be put out with water. It can still be put out by the conventional method of spending your action to drop prone, to roll around and end the burning condition.
 :
-**shadowflame**: When a creature is burning with shadowflame, on the start of each of its turns, it takes necrotic damage equal to **1d4+half your warlock level**. This means it scales into late game with relevancy, compared to the meager 1d4 of burning.
-
-#### affected spells (buffs)
-Creatures that fail the save against *arms of hadar* or *hellish rebuke* also causes the target to *begin burning with shadowflame* on a failed save.
-
+**shadowflame**: When a creature is burning with shadowflame, on the start of each of its turns, it takes necrotic damage equal to **half your warlock level**. This means it scales into late game with relevancy, compared to the meager 1d4 of burning.
 
 {{pageNumber,auto}}
 
@@ -425,14 +404,13 @@ As an action on subseqent turns, you can move the spell's area to another point 
 *4th level transmutation (artificer, druid)*
 
 **Casting Time:** :: 1 Action
-**Range:**        :: 60ft
+**Range:**        :: touch
 **Components:**   :: S, M
-**Duration:**     :: Concentration, up to 1 hour
-Choose a manufactured metal object, such as a metal weapon or a suit of Heavy metal armor, that you can see within range, and break its structural integrity.
+**Duration:**     :: Concentration, up to 1 hour.
+Touch a 5ft cube area of metal, and mold it into a simple geometric shape you desire that fits within the 5ft cube area. If the metal fully encapsulates a creature, they may make a dexterity saving throw. On a failed save, the metal wraps around them, and their movement speed is reduced to 0, and are *restrained.*
 :
-If it offers defense, you can warp and deform the metal around the creature's body, so that the object grants 2 less AC, and loses any of its abilities, if it has any.
-:
-If it offers offense, you can blunt and weaken the metal, and the object always has disadvantage on attack rolls, and loses its abilities, if it has any.
+Alternatively, if you touch a set of metal armor equipped by a creature, they fail their dexterity saving throw automatically, and the armor does not grant its bonus to AC for the duration of the spell.
+
 \column
 
 
@@ -485,21 +463,9 @@ A pillar of ghastly blue flame fills the air alongside the screech of sacrificed
 **Components:**   :: S
 **Duration:**     :: Instantaneous
 
-You sink psychic fangs into a creature, piercing through physical defense and drain their magic. A creature you can see within range must make an intelligence saving throw. On a failed save, they take 10d8 psychic damage, and the creature loses 6 levels worth of spell slots. 
+You sink psychic fangs into a creature, piercing through physical defense and drain their magic. A creature you touch must make an intelligence saving throw. On a failed save, they take 10d8 psychic damage, and the creature loses 6 levels worth of spell slots. 
 :
-If the creature has no more spell levels left to lose, they take an additional 1d10 damage for each remaining spell level out of 6. On a successful save, the creature takes half as much damage.
-
-#### crimson blade
-*3rd level necromancy (warlock)*
-
-**Casting Time:** :: 1 bonus action
-**Range:**        :: touch
-**Components:**   :: V, S
-**Duration:**     :: 1 hour
-You coat a weapon with a hissing, viscous red magic, that eats away flesh and blood. Until the spell ends, the weapon +1 bonus to attack and damage rolls, and deals an extra 2d4 necrotic damage on a hit, and once per turn, when the wielder reduces a creature to 0 hitpoints with the weapon, they regain 1d6 hitpoints. 
-
-:
-**At Higher Levels.** When you cast this spell using a 4th-level spell slot, the damage and healing increases to 3d4. When you cast it using a 5th-level spell slot, the damage and healing increases to 4d4.
+If the creature has no more spell levels left to lose, they are *stunned* until the start of your next turn. On a successful save, the creature takes half as much damage.
 
 \column
 
@@ -669,21 +635,18 @@ ___
 
 \page
 
-# martials like good feats
+# Martial-focused feats
 Title says it all. Sharpshooter, great weapon master, polearm master. It often does feel like these are mandatory in order to make a build work. But when I play a class that is meant to be good at dealing damage, I want to deal a lot of damage, And do it a way I enjoy. These feats are not going to be as intensely powerful as GWM or PM, but should still offer strength and open new build paths.
 
 ### feat scaling
-All feats are just suddenly unlocked by level 4. What about making more powerful feats gated behind higher levels? You know - basic progression? There will be some soft requirements in place here. 
+Some feats are more powerful than existing ones intended for 4th level. This is intentional; I personally believe late-game feats should be more powerful and come with prerequisites.
 
-
-## fighting styles
 ### magus
 *Fighting Style Feat (Prerequisite: Fighting Style Feature)*
 :
 you learn the *green-flame blade* and *booming blade* cantrips.
 :
 When you take the Attack action, you can replace one of your attacks with a casting of Green-Flame Blade or Booming Blade.
-\column
 
 
 ### Lethal accuracy
@@ -691,15 +654,16 @@ When you take the Attack action, you can replace one of your attacks with a cast
 :
 **Ability Score Increase.** Increase your dexterity, constitution, or Strength score by 1, to a maximum of 20.
 :
-**Improved critical.** The number you need to score a critical hit on an weapon attack roll is reduced by 1.
-
+**Improved critical.** The number you need to score a critical hit on an weapon attack roll is reduced by 1. When you score a critical hit, you may add your weapon's damage die an additional time.
 
 ### Dextrous
-*prerequisite: level 8+, the rogue, fighter, ranger, monk or bard class*
+*prerequisite: level 8+, dexterity 15+*
 :
 **Ability Score Increase.** Increase your dexterity or intelligence score by 1, to a maximum of 20.
 :
 Once per turn, you can give yourself an additional bonus action to use on that turn. You can use this feature a number of times equal to your proficiency bonus per long rest.
+
+\column
 
 ### Critical disaster
 *prerequisite: level 12+, the lethal accuracy feat*
@@ -712,11 +676,11 @@ You gain the following benefits:
 
 
 ### weapon expert
-*prerequisite: level 6+, proficiency with martial weapons*
+*prerequisite: level 8+, proficiency with all martial weapons*
 :
 **Ability Score Increase.** Increase your dexterity, constitution, or Strength score by 1, to a maximum of 20.
 :
-ou gain a +1 bonus to attack and damage rolls with four weapons of your choice that  you are proficient with. In addition, you can ignore resistance to piercing, slashing, and bludgeoning damage, and immunity is treated as resistance when attacking with them.
+Whenever you deal damage with a weapon, you roll the weapon's damage die an additional time. 
 
 {{pageNumber,auto}}
 \page
@@ -981,6 +945,10 @@ Fighter's great in 24. An additional use of action surge between their two exist
 
 #### monk
 Monk is also quite good in 24. level 9 introduces another disabling mechanic outside of stunning strike, that cripples a creature's CON. level 3's learn martial arts is a simple QOL that grants them the ability to still take advantage of martial equipment.
+
+#### barbarian
+The fighting style list is shorter than a fighter's and more focused on their brute attacks, but the barbarian deserves this feature nonetheless.
+
 \column
 
 #### ranger
@@ -997,6 +965,10 @@ With the exception of the arcane trickster, the rogue subclass mid-level feature
 
 {{pageNumber,auto}}
 \page
+
+## Barbarian
+### level 2: Fighting style
+You gain one *fighting style feat* of your choice that is not the *archery* or *defense* fighting style.
 
 ## rogue
 
@@ -1017,8 +989,6 @@ This applies for all subclass except the arcane trickster.
 
 ### level 10: Action surge (x2) [in use]
 You can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action, except the Magic action.
-:
-Once you use this feature, you can’t do so again until you finish a Short or Long Rest. Starting at level 10, you can use it twice before a rest but only once on a turn. Starting at level 17, you can use it thrice before a long rest.
 
 \column
 ## ranger 
@@ -1033,15 +1003,15 @@ Using a Higher-Level Spell Slot. The damage die of this spell changes when you c
 
 ## monk
 
-### level 3: learn martial arts
-Over the course of a long rest, you resonate with the Ki within a piece of armor or a weapon, comprehending its purpose and history. You can only resonate with one item this way.
+### level 3: Ki attunement
+Over the course of a long rest, you resonate with the Ki within one piece of armor or a weapon, comprehending its purpose and history. Once you do so, you cannot select another item until you finish a long rest, in which you gain the benefits of that item, and lose the benefits granted by the prior one.
 :
 you gain all benefits the item has has beyond its normal properties, such as a +1 bonus to AC or attack and damage rolls, additional damage die on a hit, resistances to damage types or conditions, etc, and grant these benefits to yourself without needing to equip or use the item. 
 
 ### level 9: Disrupt ki
 You can set vibrations through your palm into a creature's body, blocking the flow of ki within them and destroy their physical integrity. 
 :
-Once per turn, when you hit a creature with an Unarmed Strike, you can expend 4 focus points to force that creature to make a constitution saving throw. On a failed save, the creature's constitution score is reduced by 4 for the next minute, and cannot be affected by this ability again until then. On a successful save, the creature still takes four rolls of your martial arts die in necrotic damage.
+When you hit a creature with an unarmed strike, you can expend four focus points to reduce their strength or constitution score by 4 (your choice) for the next minute, and cannot be affected by this ability again during so.
 
 {{pageNumber,auto}}
 
@@ -1085,6 +1055,12 @@ Your Flurry of Blows, Patient Defense, and Step of the Wind gain the following b
 :
 **Step of the Wind.** When you expend a Focus Point to use Step of the Wind, you can teleport to a point you can see within range, consuming movement as if you were moving normally.
 
+### throw (new universal action)
+*P.S. The monk's martial arts feature works on this as well.*:
+:
+As an action you can toss an object or willing creature, within your reach and equal to your size or smaller, a number of feet equal to 10 times your strength modifier.
+:
+You can also attempt to throw an unwilling target as well. They must make a strength saving throw. The DC is equal to 8 + proficiency bonus + your strength modifier. If they fail, they are thrown.
 
 \page
 
@@ -1189,7 +1165,7 @@ ___
 
 \page
 
-# commentary: the psion of 2024
+# WIP: psion of 2024
 
 I 'm not the biggest fan of 2024 UA psion. Their multiple-scaling dice mechanic is cool, but ultimately, feel too similar to their other d6 caster counterparts. Whatever the case, the UA psion is a class that is allowed to be used in this campaign, but I am still considering alternative implementations of this class that are better designed and more mechanically distinct.
 
