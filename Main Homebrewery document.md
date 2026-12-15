@@ -362,7 +362,7 @@ When you hit a creature with an attack roll using this ammunition within, In add
 **Casting Time:** :: Bonus Action
 **Range:**        :: touch
 **Components:**   :: S
-**Duration:**     :: special
+**Duration:**     :: 8 hours
 
 You suffuse a piece of ammunition with magical potency, allowing them to seek out targets and create duplicates that split apart as it travels. Regardless if the ammunition misses or hits, the attacker makes seperate ranged attacks against all creatures within 5ft of the original target using that piece of ammunition. 
 
