@@ -162,10 +162,10 @@ This effect becomes permenant against a *construct*-type creature, or at least, 
 :
 **coated with vicious acid:** If the creature wears metal armor, they gain a -2 penalty to AC granted by the armor. If the creature wields metal weapons, they gain a -2 penalty to attack and damage rolls with it. 
 
-### shadowflame
+### brimstone flames
 A unique variant of the burning condition avaliable to the warlock, it progressively grows in power as you gain levels, and cannot be put out with water. It can still be put out by the conventional method of spending your action to drop prone, to roll around and end the burning condition.
 :
-**shadowflame**: When a creature is burning with shadowflame, on the start of each of its turns, it takes necrotic damage equal to **half your warlock level**. This means it scales into late game with relevancy, compared to the meager 1d4 of burning.
+**brimstone flames**: When a creature is burning with brimstone flames, on the start of each of its turns, it takes necrotic damage equal to **half your warlock level**. This means it scales into late game with relevancy, compared to the meager 1d4 of burning.
 
 {{pageNumber,auto}}
 
@@ -446,14 +446,14 @@ Nonmagical ammunition, and spells of 2nd level or lower that uses a spell attack
 
 ### warlock spells
 
-#### shadowflame strike
+#### brimstone strike
 *6th level evocation (warlock)*
 
 **Casting Time:** :: 1 Action
 **Range:**        :: 300ft
 **Components:**   :: V, S, M
 **Duration:**     :: instantaneous 
-A pillar of ghastly blue flame fills the air alongside the screech of sacrificed souls in a 30-foot-radius, 60-foot-high cylinder. Each creature in the cylinder must make a dexterity saving throw, or take 10d6 fire damage, and begin burning with *shadowflame*. A creature that succeeds the save takes half damage and does not begin burning.
+A pillar of ghastly blue flame fills the air alongside the screech of sacrificed souls in a 30-foot-radius, 60-foot-high cylinder. Each creature in the cylinder must make a dexterity saving throw, or take 10d6 fire damage, and begin burning with *brimstone flames*. A creature that succeeds the save takes half damage and does not begin burning.
 
 #### devour mind
 *6th level necromancy (psion, warlock)*
@@ -690,8 +690,8 @@ Whenever you deal damage with a weapon, you roll the weapon's damage die an addi
 
 ### level 1
 
-#### Shadow-flame blast
-When you hit a creature with your *eldritch blast*, they begin burning in *shadowflame*.
+#### Azure-flame blast
+When you hit a creature with your *eldritch blast*, they begin burning in *brimstone flames*.
 
 #### eldritch armament
 *Prerequisite: pact of the blade*
@@ -704,11 +704,10 @@ You gain proficiency in medium armor and shields.
 :
 Your spell attack rolls score a critical hit on a roll of 19 or 20 on the d20.
 
-#### Shadow-flame blade
+#### Azure-flame blade
 *Prerequisite: Level 2+ Warlock, pact of the blade*
 :
-when you hit a creature with your pact weapon, they begin burning in shadowflame. 
-
+when you hit a creature with your pact weapon, they begin burning in brimstone flames. 
 
 ### level 5
 #### Eldritch resurgence
@@ -776,59 +775,40 @@ ___
 \page
 
 # Full-caster progression changes
-D &D breaks beyond 7th level spells quite easily. However, since campaigns will challenge CR 21+ creatures, these changes are in place to allow full-casters to continue levelling past level 13. They will **still gain spell slots, learn more spells, and access high level magic**, simply not spells of 8th-9th level.
+D &D breaks beyond 7th level spells quite easily. However, since campaigns will challenge CR 21+ creatures, these changes are in place to allow full-casters to continue levelling past level 13. 
 :
-There is argument to shift the breakpoint to 6th level (via BG3), but I have found 7th level spells to be the best balance between genuinely powerful-feeling magic, and still keeping martials relevant. 
-
-#### nerfs and compensations
-This is a nerf to the full casters, and a significant one. However, it is mandatory for the game to continue running with the minimal amount of DM headache. 
+There are currently two proposed level plans: 
 :
-To compensate, *wizard, sorcerer, warlock, druid*, and *cleric* have all recieved new features, or enhanced existing endgame ones. 
+1. **Plan 1:** Casters never access spell slots of 8th or higher level. There is argument to shift the breakpoint to 6th level (via BG3), but I have found 7th level spells to be mamageable outside of notorious examples (i.e, simulacrum). They will **still gain spell slots, learn more spells, and access high level magic**. This is reccomended if the intended goal is to stretch out the "sweet spot" of mid-tier D&D, and spellcaster PCs prefer throwing multiple mid-high level spells over a singular, game-breaking one.
+2. **Plan 2:** Draw out spell slot progression between 6th-7th-8th-9th to three levels in between each step. This is inspired from older editions of D&D which had assymetric experience levelling, letting martials gain levels at a faster rate. This is preferred for minimal rules-keeping and homebrewing, whilst still immensely improving game balance.
 
 #### spell slot distribution
-The equivalent amount of spell points gained from an 8th and 9th level spell slot are distributed cleanly, backfilling their spell slot progression. They **do not lose any spell points** (DMG: spell point variant rule) worth of spell slots. They are distributed in a manner that mirrors existing 5e spell progression - backfilling earlier spell slots first.
+The equivalent amount of spell points they gain are distributed to match 5e's existing spell point benchmarks, They are distributed in a manner that mirrors existing 5e spell progression - backfilling earlier spell slots first, before they access 8th / 9th level slots later - or none at all.
 
 #### 6th and 7th level spell slots
 You will notice that this progression grants full casters multiple slots of 6th and 7th level spells. This is intentional. I still want a caster's late-game progression to feel capable of accessing high level magic, and actually cast it more than once per day. 
 
-
-#### the wizard's capstone
-I intend the wizard to retain it's role as the apex caster. Thusly, it is the only class that can access 8th level spell slots via their level 20 capstone - the height of magic. 9th level spells remain elusive.
-
 \column
-
-#### further minor details
-
-##### setting-specific bans
-The only banned spell at these levels is *plane shift*.
-
-##### level 20 capstones
-The bard and cleric both gain a 9th level spell as their capstone. However, the bard's power words are not considered *broken*, and the cleric's wish is limited to 2d4 long rests. These are, **for now**, allowed.
-
-##### warlock spell progression
-Warlocks never actually gain any more 6th of 7th level spell slots like full casters, which is offset by the number of pact slots they gain. regardless, they recieve an additional mystic arcanum at levels 15 and 17 to compensate for the 8th and 9th level mystic arcanum.
-
-### compensation in late game
-D&D's late game bosses were designed with these game-warping, high level spells in mind. With casters' quadratic scaling curved significantly and these broken spells removed, high-CR creatures often feel unfairly powerful. the following rulesets can be used to help make challenging CR 21+ bosses more realistic.
-
-#### legendary resistance
-Each creature only ever gains a single legendary resistance. legendary resistance, like stun, is not fun for players.
-
-#### magic items
-Give out loot generously, especially consumables. Magic weapons and armor are nearly mandatory for all party members, martial or not, purely due to the damage numbers at this level of play.
-
-#### Double-dipping ASIs
-This will help close the numerical gap between attack rolls, DCs, AC, and similar properties reliant on bounded accuracy, alongside introducing a slight spike of power. 
+### nerfs and compensations
+This is a nerf to the full casters, and a significant one. However, it is mandatory for the game to continue running with the minimal amount of DM headache. 
 :
-At levels 8, 12, 16, and 19, gain both a **feat** / epic boon (level 19) **and two ASI points** instead of one.
+To compensate, *wizard, sorcerer, warlock, druid*, and *ranger* have all had their endgame features brought down levels, or given new and simple ones. Please see: "adjusted endgame features" for some reccomendations. I have still yet to find something interesting to give the cleric, though there is a custom divine intervention option being tested.
 
+##### warlocks
+Warlocks never actually gain any more 6th of 7th level spell slots like full casters, which is offset by the number of pact slots they gain. They do gain more mystic arcanums to match full casters in both level plans.
+
+#### CR and Boss design
+D&D's late game bosses were designed with these game-warping, high level spells in mind. With casters' quadratic scaling curved significantly and these broken spells removed, high-CR creatures often feel unfairly powerful. An easy, band-aid solution is the following: Each creature only ever gains a single legendary resistance. LR is often considered a poorly designed feature, so having less of it is killing two birds with 1 stone.
+
+#### setting-specific bans
+The only banned spell at these levels is *plane shift*. This is purely for narrative reasons, as campaigns take place in insular planar realms.
 
 
 \page
 
-
+## progression plans
 {{classTable,wide
-## full caster spell slot progression
+### full caster progression (Plan 1)
 | Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | Total Spell Points | Changes from Standard 5e |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | **13** | 4 | 3 | 3 | 3 | 2 | 1 | 1 | **83** | Standard |
@@ -838,14 +818,13 @@ At levels 8, 12, 16, and 19, gain both a **feat** / epic boon (level 19) **and t
 | **17** | 4 | 4 | **4** | 3 | 2 | 2 | **2** | **110** | **+1 7th, +1 3rd** *15 pts; (replaces 9th (13 pts)* |
 | **18** | 4 | 4 | 4 | 3 | **3** | 2 | 2 | **117** | Standard (+1 5th) |
 | **19** | 4 | 4 | 4 | 3 | 3 | **3** | 2 | **126** | Standard (+1 6th) |
-| **20** | 4 | 4 | 4 | 3 | 3 | 3 | **3** | **136**  | Standard (+1 7th) |
-
+| **20** | 4 | 4 | 4 | 3 | 3 | 3 | **3** | **136** | Standard (+1 7th) |
 }}
 
-spell point difference: +3 pts from vanilla progression.
+spell point difference: within 0 to +3 points at every level.
 
 {{classTable,wide
-## warlock spell slot progression
+### warlock progression (plan 1)
 | Level | Pact Slots | Slot Level | Invocations | Mystic Arcanum | Changes from Standard 5e |
 | :--- | :---: | :---: | :---: | :--- | :--- |
 | **13** | 3 | 5th | 8 | 6th (1), 7th (1) | Standard |
@@ -859,55 +838,59 @@ spell point difference: +3 pts from vanilla progression.
 
 }}
 
+
+{{classTable,wide
+### full caster progression (plan 2, 8-9th level spells)
+| Level | 1st–4th | 5th | 6th | 7th | 8th | 9th | Spell Points | Changes from Standard 5e |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| **11** | 4/3/3/3 | 2 | 1 | — | — | — | **73** | Unlock 6th-level spells |
+| **12** | 4/3/3/3 | 2 | 1 | — | — | — | **73** | Standard|
+| **13** | 4/3/3/3 | 2 | 2 | — | — | — | **82** | 2nd 6th-level slot |
+| **14** | 4/3/3/3 | 2 | 2 | 1 | — | — | **92** | Unlock 7th-level spells |
+| **15** | 4/3/3/3 | 2 | 2 | 1 | — | — | **92** | Subclass Feature (moved up 1 level) |
+| **16** | 4/3/3/3 | 2 | 2 | 1 | — | — | **92** | Standard |
+| **17** | 4/3/3/3 | 2 | 2 | 1 | 1 | — | **103** | Unlock 8th-level spells |
+| **18** | 4/3/3/3 | 3 | 2 | 1 | 1 | — | **110** | Standard |
+| **19** | 4/3/3/3 | 3 | 3 | 1 | 1 | — | **119** | Standard |
+| **20** | 4/3/3/3 | 3 | 3 | 2 | 1 | 1 | **142** | Unlock 9th-level spells |
+
+This is overral less spell points than vanilla, though the difference is minor. If mathematical parity is preferred, granting a fourth 2nd, 3rd, or 4th level spell slot at levels 13 andd 17 is reccomended. 
+
+}}
+
 **P.S. martials and half-casters progress as normal.**
-
-
-
 \page
 
-## adjusted endgame caster features
+## adjusted endgame features
 
-As part of the above topic, many full caster endgame features have now been **moved down levels or directly buffed** to make up for the loss of power from their highest-level spell slots, and this will give them their endgame features earlier to play with. These will be given usually at levels 15, 17, or 18.
-:
-If a feature is moved down levels and a class has a blank level, they will also gain new features to fill them.
+As part of the above topic, many full caster endgame features have now been **moved down levels or buffed** to make up for the loss of power, and this will give them their endgame features earlier to play with, or given new options entirely. The title of Level X/Y indicates what level it is reccomended to grant these features, depending on if you are using Path 1 (X) or Path 2 (Y).
 
 ## wizard
-*the wizard suffers the most from the lack of their most powerful high-level spells. To compensate, their original capstone features have been moved down to levels 15 and 18. They are the only class to unlock an 8th level spell slot natively.*
+*the wizard suffers the most from the lack of their most powerful high-level spells. To compensate, their original capstone features have been moved down. They are the only class to unlock an 8th level spell slot natively with plan 1.*
 
-### level 15: spell mastery
+### level 13/15: spell mastery
 *moved down to level 15 from level 18.*
 
-### level 18: Signature Spells
+### level 15/18: Signature Spells
 *moved down to level 18 from level 20.*
 
 ### Level 20: The Height of Magic
 *new feature, and becomes their capstone.*
 :
-You gain one **8th-level spell slot**, which you regain when you finish a Long Rest. 
+You gain one (if plan 2: additional) **8th-level spell slot**, which you regain when you finish a Long Rest. 
 
 ## sorcerer
 *keep in mind sorcerer already gains two more metamagic options at level 17.*
 
-### level 15: arcane overflow
+### level 13/15: arcane overflow
 *mirrors monk's perfect focus. adjusted as sorcery points are more valuable.*
 :
 Whenever you roll Initiative and have fewer than 3 Sorcery Points remaining, you regain Sorcery Points until you have 3  .
 \column
-## cleric
-
-### level 15: destroy fiends
-*new feature. keeps sear undead scaling.*
-:
-The d8s you roll from your **Sear Undead** feature become d12s. You can now also target *fiend*-type creatures as part of turn or destroy undead.
-
-### level 17: Enhanced Divine intervention 
-*new feature for level 17.*
-:
-You can now cast any spell of 6th level as your *divine intervention*.
-
 
 ## druid
 ### wildshape (CR scaling)
+*common homebrew. continues scaling every 4 levels.*
 
 ##### Character Advancement
 | Druid Level | Known Forms | Max CR | Fly speed
@@ -921,15 +904,15 @@ You can now cast any spell of 6th level as your *divine intervention*.
 
 ## ranger
 
-### Level 10: Relentless Hunter
-*originally a level 13 feature, moved down to level 10.*
+### Level 10/13: Relentless Hunter
+*Same level. now removes concentration entirely.*
 :
 *hunter's mark* no longer requires concentration.
 
 ### level 17: With the wind
-*additional capstone to help this level feel noteworthy.*
+*Free SSW for a capstone. No ulterior purpose, it's a popular spell, good damage.*
 :
-You learn the *steel wind strike* spell. Additionally, you can cast it once without expending any spell slots, and you can't do so again this way until you finish a long rest. When you cast this spell, each spell attack roll gains the benefits of your held weapon.
+You learn the *steel wind strike* spell. Additionally, you can cast it once without expending any spell slots, and you can't do so again this way until you finish a long rest. 
 \page
 
 # optional class features
@@ -1002,16 +985,17 @@ Additionally, you can additionally expend multiple uses to cast the spell at a l
 Using a Higher-Level Spell Slot. The damage die of this spell changes when you cast it with a spell slot of level 2 (1d8), 3 (d10), 4 (1d12) or 5+ (2d6)
 
 ## monk
+### level 7: stillness of mind
+When you fail an intelligence, wisdom, or charisma saving throw, you can expend a focus point as a reaction to add one roll of your martial arts die and add that to the result, potentially turning it into a success.
 
-### level 3: Ki attunement
-Over the course of a long rest, you resonate with the Ki within one piece of armor or a weapon, comprehending its purpose and history. Once you do so, you cannot select another item until you finish a long rest, in which you gain the benefits of that item, and lose the benefits granted by the prior one.
-:
-you gain all benefits the item has has beyond its normal properties, such as a +1 bonus to AC or attack and damage rolls, additional damage die on a hit, resistances to damage types or conditions, etc, and grant these benefits to yourself without needing to equip or use the item. 
+### Level 7: extend evasion
+When a creature makes a dexterity saving throw within 5 feet of you, as a reaction, you can expend a focus point to grant them the benefit of your *evasion* feature for that saving throw.
 
 ### level 9: Disrupt ki
-You can set vibrations through your palm into a creature's body, blocking the flow of ki within them and destroy their physical integrity. 
+you can sense and sever flow of ki between body and mind to cripple a creature's physical integrity. When you hit a creature with your *unarmed strike*, you can expend focus points up to a maximum of your *proficiency bonus*. For each expended focus point, the creature's constitution score is reduced by 1.
 :
-When you hit a creature with an unarmed strike, you can expend four focus points to reduce their strength or constitution score by 4 (your choice) for the next minute, and cannot be affected by this ability again during so.
+They restore their original constitution after finishing a long rest, and cannot be affected by this ability again until then.
+
 
 {{pageNumber,auto}}
 
@@ -1040,9 +1024,11 @@ When you take the magic action of your *divine intervention* feature, you can in
 \column
 
 ## monk
+## level 13: Tongue of sun and moon
+You can communicate through a spiritual connection. When you talk to a creature that speaks at least one language, it hears you speak in its native language, and you hear its reply in yours.
 
 ### level 15: sever soul
-You can sever the connection between mind, body and soul, capable of immobilizing a creature with a single strike. When you hit a creature with an Unarmed Strike, you can expend 6 focus points to force that creature to make a charisma saving throw. On a failed save, the creature falls *unconcious*, and cannot be awoken for the next hour.
+You can sever the connection between mind, body and soul, capable of immobilizing a creature with a single strike. When you hit a creature with an Unarmed Strike, you can expend 4 focus points to force that creature to make a charisma saving throw. On a failed save, the creature falls *unconcious*, and cannot be awoken for the next hour.
 :
 On a successful save, you do not expend any focus points, and the creature cannot be the target of this ability for the next minute.
 
@@ -1055,12 +1041,11 @@ Your Flurry of Blows, Patient Defense, and Step of the Wind gain the following b
 :
 **Step of the Wind.** When you expend a Focus Point to use Step of the Wind, you can teleport to a point you can see within range, consuming movement as if you were moving normally.
 
-### throw (new universal action)
-*P.S. The monk's martial arts feature works on this as well.*:
+### Weightless throw
+*prerequisite: *
+As an action you can toss an object or willing creature, within your reach and equal to your size or smaller, a number of feet equal to 10 times your dexterity modifier. The creature lands harmlessly on their feet.
 :
-As an action you can toss an object or willing creature, within your reach and equal to your size or smaller, a number of feet equal to 10 times your strength modifier.
-:
-You can also attempt to throw an unwilling target as well. They must make a strength saving throw. The DC is equal to 8 + proficiency bonus + your strength modifier. If they fail, they are thrown.
+Alternatively, You can also attempt to throw an unwilling target. They must make a strength saving throw. On a failed save, they are thrown.
 
 \page
 
@@ -1083,7 +1068,7 @@ hemomantics are a resource unique to this rogue archetype, and can be expended t
 :
 **expending hemomantics:** Each hemomantic you expend deals 3 points of necrotic damage to yourself, which cannot be negated.
 :
-**gaining hemomantics:** You regain all expended hemomantics after finishing a long rest. Alternatiely, When you reduce a creature to 0 hitpoints, you regain a number of expended hemomantics equal to your *constitution modifier*, and you can't do so again until you finish a long rest.
+**gaining hemomantics:** You regain all expended hemomantics after finishing a long rest. Alternatively, When you reduce a creature to 0 hitpoints, you regain an expended hemomantic.
 :
 **Saving throws**: Some of your hemomantic effects require your target to make a saving throw to resist the effect. The saving throw DC is calculated as follows: 8 + your proficiency bonus + your Consitution modifier
 
@@ -1110,34 +1095,40 @@ You gain additional features you can expend a hemomantics to perform.
 If the creature does not have any limbs, they instead take 10d6 necrotic damage. 
 
 ### level 17: sever life
-Upon expending five or more hemomantics during a round, the next creature you hit with a weapon attack becomes vunerable to your choice between *piercing*, *slashing*, or *bludgeoning* damage until they finish a long rest. Each time you expend five or more hemomantics, you may select a different damage type, even against the same target.
+Upon expending five or more hemomantics during a round, the next creature you hit with a sneak attack becomes vunerable to your choice between *piercing*, *slashing*, or *bludgeoning* damage until they finish a long rest. Each time you expend five or more hemomantics, you may select a different damage type, even against the same target.
 
 \page
 
 ## Monk: Sacred sect
 
 Monks of the sacred sect are oracles of a singular practice, an ancient martial art passed down from the gods of war. They are quellers of chaos and silencers of evil spirits, to restore balance between the natural and supernatural realms. They can channel divine energy through their martial arts to dole out devastating strikes of radiant force and cultivate an unearthly defense.
+]gative energy and empowers your strikes. You gain the following features.
 
-### level 3: Sacred warrior
-The divine ki running through your body shields you from negative energy. You gain the following features:
-- **unearthly constitution**: When you recieve healing through an effect or spell rolls dice to determine the amount healed, you can expend a focus point to maximise the dice rolls.
-- **blessed warrior**: you are permenantly under the effect of the spell *protection from evil and good*.
-- **divine strike**: you add an additional point of radiant damage to all of your damage rolls.
+### level 3: Sanctified martial arts
+Over the course of a long rest, you resonate with the Ki within a melee weapon that lacks the *heavy* property, comprehending its purpose and learn its techniques. 
+
+Whilst attuned, our *unarmed strikes* inherit the weapon's following features:
+- Damage die, if larger than your *martial arts die*.
+- Properties (excluding thrown)
+- Mastery property
+
+...and any additional properties, such as a +1 bonus to attack and damage rolls, an increased crit range, additional damage against a certain creature type, etc. you also gain these benefits, but cannot ignore class, level, attunement, or other restrictions.
 
 ### level 3: Sacred palm
-You channel divine energy through your palm to destroy a Once per turn, when you hit a creature with an Unarmed Strike, you expend up to your *proficiency bonus* in focus points. you deal an additional 1d6 radiant damage for each expended focus point. The damage automatically increases by 1d6 if the target an Undead or from a different plane of existence.
+You channel divine energy through your palm. When you hit a creature with an Unarmed Strike, you can expend 1 Focus Point to deal 1d8 extra radiant damage, and an additional 1d8 against a *fiend* or *undead* creature.
 :
-you can use *sacred palm* once without expending focus points, and roll the maximum number of d6s. You can't do so again until you finish a short or long rest.
+You can expend a maximum number of focus points on this ability equal to your *wisdom* modifier per turn.
 
 \column
 
+
 ### level 6: aura of ki 
-You connect your Ki with that of your allies. your **divine strike** feature is enhanced: You add your wisdom modifier as additional radiant damage to all of your damage rolls. creatures of your choice within 10ft also gain this benefit. 
+You connect your Ki with that of your allies. When you hit a creature with a monk weapon or an unarmed strike, you add your *wisdom* modifier to the damage roll in radiant damage.
 :
-you can expend two focus points as a bonus action to expand this range to 20ft.
+Creatures of your choice (excluding you) within 10ft of you can add half this bonus to any attack they hit, including spell attacks.
 
 ### level 11: Flurry of sacred palms
-Your sacred palms now use a roll of your martial arts die in place of the 1d6 per focus point expended.
+Your sacred palms now use a roll of your martial arts die in place of the 1d8 per focus point expended.
 
 ### level 11: Exorcism
 immediately after you hit a creature with an unarmed attack, you can evoke a sacred exorcist's talisman, and expend three focus points to temporarily banish your target. 
@@ -1145,9 +1136,12 @@ immediately after you hit a creature with an unarmed attack, you can evoke a sac
 The creature hit succeed on a Charisma saving throw or be banished as if by the *banishment* spell until the end of its next turn. If the target is native to a different plane of existence that the one you’re on, the target is banished instantly, returning to its home plane.
 
 ### level 17: manifest divinity
-You conjure an avatar of your divine ki, and cast the spell *conjure celestial* without requiring material components. When you do so, the celestial conjured manifests as an ephemeral, sparkling avatar of you or your chosen deity. 
+You conjure an avatar of your divine ki. As an action, you expend up to 10 focus points to manifest an ephemeral avatar of you or your chosen deity, or a metaphorical representation, such as multiple sets of arms with different weapons. Once you do so, you can't manifest another avatar until you finish long rest. The avatar also vanishes after finishing a long rest.
 :
-In this form, it cannot move on it's own accord, and is physically linked to you through an astral cord for the duration of the spell, but otherwise acts as normal.
+The avatar is linked to you through an astral cord. Whilst the avatar is present, you can command it to take the *attack* action. If you do, It acts immediately after you in initative, where it makes three attacks, using your *unarmed strikes*'s attack and damage rolls. If you do not command it, the avatar instead does nothing on that round.
+:
+The avatar can attack a number of times equal to the number of focus points expended on this feature. On its final action, the avatar uses a *sacred palm* with five rolls of your martial arts die.
+
 
 {{pageNumber,auto}}
 \page
@@ -1165,182 +1159,41 @@ ___
 
 \page
 
-# WIP: psion of 2024
 
-I 'm not the biggest fan of 2024 UA psion. Their multiple-scaling dice mechanic is cool, but ultimately, feel too similar to their other d6 caster counterparts. Whatever the case, the UA psion is a class that is allowed to be used in this campaign, but I am still considering alternative implementations of this class that are better designed and more mechanically distinct.
+### WIP: Wizard: Ressurection butterfly
+A scholar's journey to understand the ressurection butterflies is often an intimate one. Whether it was your own, or another's past life, their arcane knowledge and magic was not lost upon death. Instead, it remains within the soul, fragmented into a flock of ephemeral butterflies. 
 
-## commentary: class features
-The 2024 psion's class features are a little all over the place, but it's entirely rescuable. Certain features will be tweaked slightly, and additional small features will be added, to make class progression more satisfying. The psion has very poor resource economy, the class is constantly starved for resources - having to spend multiple resources just to achieve one outcome. Their subclasses show this clearly: take *enhanced telekinetic crush* - an entire subclass feature, that still requires consuming spell slots and psionic energy die. 
+### level 3: ressurection butterflies
+You are surrounded by a flock of ephemeral butterflies or moths, the appearance of which is often transluent, silver, or similarly colorless. 
+- They do not count as a creature, but an illusion, and can thus move through the space of other creatures or nonmagical material.
+- They remain clustered together within a 5ft cube area, which counts as half cover for a creature of size medium or smaller occupying the same area.
+- You can mentally command the butterflies to fly towards a point you can see, as long as they stay within a range of 60 feet. They automatically return to stay within this range if they exit it.
+- as a bonus action, you close your eyes, and you can see as if you were standing in the space of your butterflies.
+- you can cast spells gained from your *ancient arcana* feature as if you were in your space or the space of your butterflies.
 
-#### energy dice progression
-this is optional, it's nitpicky. The existing progression is a bit awkward. Now it's a smooth progression where either: dice size increases, or you gain more dice. 
+### level 3: ancient arcana
+You can resonate and piece together the magic that your butterflies used to hold in the past. Choose a Wizard spell, which must be no higher than level 2, and add it to your spellbook for free. In addition, whenever you gain access to a new level of spell slots in this class, you can add one Wizard spell to your spellbook for free. The chosen spell must be of a level for which you have spell slots.
 
-### energy dice progression
-
-{{darkHeader
-
-| level| energy dice| 
-|:---|:---:|
-| 1-2| 4d6 |
-| 3-4 | 5d6  | common |
-| 5-6| 6d8 | 
-| 7-8 | 8d8 | 
-| 9-10 | 9d8 | 
-|11-12| 10d10 |
-|13-14| 11d10|
-|15-16| 12d10|
-|17+ |12d12|
-
-}}
-
-#### psionic restoration
-Reworked to be the psion equivalent of the 2024 monk’s Focus recovery: it restores only expended Psionic Energy Dice, not spell slots.
-
-#### psionic power
-Psions are starved for their psionic energy die. Tying their level 1 core features to a random roll on a dice - one of your very few dice, is poor resource economy. Telepathy has been standrdized to level x 10 (via kalashtar), and telekinetic propel can now be used as an action or bonus action, and the dice roll's push now scales with your PB.
+### level 3: Knowledge of a past life
+Over the course of a long rest, you can consult your butterflies for their previous life's knowledge. You may choose to gain expertise in any skill you are proficient with, and this replaces the expertise you gain from your *scholar* feature. 
 
 \column
 
-## new class features
-#### sitllness of mind
-The OG monk's stillness of mind. Buffed so now you can just end the effect at the start of the turn. bard's countercharm got buffed, these two features are very similar at the same level.
-
-#### intellect fortress
-past level 10, the amount of energy dice enters a comfortable range of excess. This is also the level where high level, mental save-or-suck spells become serious threats (dominate person, etc). Both of these come together to give the psion a valuable defensive feature where they can burn dice to auto-succeed mental saves.
-
-### commentary: new spells (psionic spells)
-With many of these campaign settings including users of psionics, these are some additional abilities avaliable to them. Currently, these are made to resemble spells, but may be moved into their own system later, depending on which iteration of the psion or mystic class is being used during a campaign. They're not reliant on 24 UA psion.
-
-#### combat capabilities
-Most of these are options designed to enhance their combat capabilities. They are quite powerful, offering good damage and strong control, but they never get a fireball-level of raw power. They should get something in their psionic niche, like disrupting concentration, exploiting the weak *intelligence* save, etc.
-
-
-\page
-## subclass features and commentary
-
-### psykinetic
-The psykinetic's subclass features are awkward, convoluted modifications of existing spells **two spell levels lower than the psion had access to**. Requiring a whole subclass feature, spell slot, and an energy dice to cast a low-level spell (comparatively). A major appeal is **they're cheaper to cast with dice**, telekinetic crush is a 3rd level spell cast with 2 die, and telekinesis is a 5th level spell costing 4 dice to cast. Efficient.
-
-#### level 6: rebounding shield
-The original rebounding shield had you casting shield, the attacker take some damage, and gain some temp hitpoints. to balance this overloaded feature, you no longer gain temporary hitpoints. nerf.
-
-#### level 10: enhanced telekinetic crush
-This is a 10th level feature that enhances a middling 3rd level spell. using dice to cast the spell in place of the spell slot automatically triggers the speed-halving effect.
-
-#### level 14: heightened telekinesis
-The spell the subclass is basically all about, gained 4 levels earlier so you might actually get to use it. It just lets you cast a slightly better telekinesis for a cheaper cost.
-
-#### level 14: new subclass feature
-Permenant flight, and an additional energy die on all of their damage. An appreciated buff, and a simple capstone.
-
-\column
-### telepath
-Overral decent, some features changed to reduce psionic energy die overreliance. And since their base telepathy is better, their 6th level feature simply buffs it.
-
-#### level 3: mind infiltrator
-This costs a full 2nd level spell slot and a psionic energy die. And that's the entire subclass feature. Are we noticing a pattern? Gave them free casts.
-
-#### level 6: Potent thoughts
-just adds +60 feet to your telepathy. Again, already gain base telepathy for free.
-
-### metamorph
-just needs more surviability.
-Literally just took draconic sorcerer's AC calculation. I've chosen to refrain from also giving max HP, as their other features grant Temp HP. Also, cleaned up wording and mechanical consistency.
-
-#### level 3: Morphic shell
-Said above under "subclasses" header.
-
-#### level 3: organic weapons
-worded weirdly. take an action to shape your hand, but make it free (?) if you're taking the attack action? standardized into a bonus action.
-
-### psionic disciplines
-psionic guards is beyond niche, as they gain the old stillness of mind now at level 7, so this disciplne is near useless. It is to be reworked soon.
-
-\page
-
-
-## psion class features
-
-
-
-### level 2: psionic restoration
-When you roll Initiative, you can perform a meditation that focuses the mind, and regain all expended psionic energy dice.
+### level 6: with the wind
+Whilst your butterflies remain within 5ft of you, you gain a flying speed of 30ft, and can hover. You can fly for up to 1 minute, and land harmlessly once the duration ends.
 :
-Once you use this feature, you can’t use it again until you finish a Long Rest.
+you can use this feature once, before you must finish a short or long rest, or expend a spell slot of 2nd level or higher to regain a use of this feature.
 
-### level 1: psionic power
-*the rest of the freature remains unchanged. Only the following two features have been changed:*
+### level 10: Synchronised souls
+You can now cast any wizard spell you have prepared, as if you were in your space or the space of your butterflies. If you cast a spell that was not gained from your *ancient arcana* feature, you expend a use of your *arcane recovery* to cast it in this way.
+
+### level 14: Past to present
+You can cast the spell *Resurrection*, but only on your butterflies. You still require the costly material components, and consume them as usual.
 :
-**Telekinetic Propel.** As a Bonus action **or Action**, choose one
-Large or smaller creature other than you that you
-can see within 30 feet of yourself. When you do so,
-the target must succeed on a Strength saving throw
-or be moved 5 feet straight toward you or straight
-away from you. Alternatively, you can roll one
-Psionic Energy Die when you take this Action,
-and the distance moved equals 5 times your proficiency bonus. The die is expended only if the target fails the saving throw.
+If you do so, you ressurect the creature that the butterflies used to be before death. When you finish casting, your butterflies coalesce to become a *simulacrum* of the creature, which dissipates back into butterflies after 30 days, or upon death. It has no preference or reason to either live or return to death, and it may be ressurected again.
 :
-**Telepathic Connection.** You have telepathy with a
-range of feet equal to 10 times your psion level. You don't need to share a language with the creature for it to understand your telepathic utterances, but the creature must be able to understand at least one language.
+Whilst it remains a simulacrum, you cannot use any other feature from this subclass.
 
-### level 7: stillness of mind
-You can remove one of the following conditions from yourself at the end of each of your turns: Charmed, Frightened, confused (via the *confusion* spell).
- 
-
-### level 10: Intellect fortress
-When you fail a Constitution saving throw to maintain Concentration, or you fail an Intelligence or Wisdom saving throw, you can expend 2 Psionic Energy Dice as a Reaction to succeed instead.
-
-
-
-## psykinetic
-### level 6: rebounding shield
-
-You can cast telekinetic crush without expending a spell
-slot by instead expending a Psionic Energy Dice. When you cast shield this way, you can modify the spell so that you launch the
-force back at the attacker. The attacker makes a
-Dexterity saving throw. Roll the Psionic Energy Die.
-On a failed save, the attacker takes Force damage
-equal to the amount rolled plus your Intelligence
-modifier, and half as much on a success. 
-
-### level 10: enhanced telekinetic crush
-You can cast telekinetic crush without expending a spell
-slot by instead expending two Psionic Energy Dice. When you cast telekinetic crush this way, you can modify the spell so that
-whether a creature fails or succeeds on the saving
-throw against the spell, its Speed is halved until the
-start of your next turn. 
-
-### level 14: heightened telekineses
-You can cast Telekinesis without expending a spell
-slot by instead expending four Psionic Energy Dice.
-When you cast Telekinesis this way, you can modify the spell so
-that it doesn’t require Concentration. If you do so,
-the spell’s duration becomes 1 minute for that
-casting, and and you can target Gargantuan creatures
-and objects.
-
-### level 14: Destructive mode
-You no longer need to expend an energy die to enter a destructive state. The benefits of that state are conferred to you permenantly.
-
-## telepath
-### level 3: Mind infiltrator
-You can cast the spell *detect thoughts* without expending a spell slot a number of times equal to your proficiency bonus, and regain all uses when you finish a long rest.
-
-### level 6: Potent thoughts
-The range of your telepathy increases by 60 feet. In
-addition, you add your Intelligence modifier to the
-damage you deal with any Psion cantrip.
-
-## metamorph
-### level 3: Morphic shell
-Your skin hums with psionic energy, protecting you incoming attacks with an invisible barrier. While you aren’t wearing armor, your base Armor Class equals 10 plus your Dexterity and intelligence modifiers.
-
-### level 3: organic weapons
-You can shape your limbs into weapons. **As a bonus action**, you can reform your free hand into one of the
-following organic weapons: Bone Blade, Flesh Maul,
-or Viscera Launcher. Your limb retains the form of the organic
-weapon until you take another bonus action to change it
-into another organic weapon, or return it to normal (no action required).
 
 
 \page
