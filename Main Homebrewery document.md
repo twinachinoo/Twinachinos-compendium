@@ -985,17 +985,35 @@ Additionally, you can additionally expend multiple uses to cast the spell at a l
 Using a Higher-Level Spell Slot. The damage die of this spell changes when you cast it with a spell slot of level 2 (1d8), 3 (d10), 4 (1d12) or 5+ (2d6)
 
 ## monk
-### level 7: stillness of mind
-When you fail an intelligence, wisdom, or charisma saving throw, you can expend a focus point as a reaction to add one roll of your martial arts die and add that to the result, potentially turning it into a success.
 
-### Level 7: extend evasion
-When a creature makes a dexterity saving throw within 5 feet of you, as a reaction, you can expend a focus point to grant them the benefit of your *evasion* feature for that saving throw.
+\page
 
-### level 9: Disrupt ki
-you can sense and sever flow of ki between body and mind to cripple a creature's physical integrity. When you hit a creature with your *unarmed strike*, you can expend focus points up to a maximum of your *proficiency bonus*. For each expended focus point, the creature's constitution score is reduced by 1.
+### Ascetic Disciplines (Optional Monk Class Feature)
+*Replaces nothing; expands the Monk starting at Level 2.*
+
+You have learned to focus your ki towards your body, mind or soul, temporarily enhancing it beyond human limits. Through rigorous meditation, you learn to refine and extend your inner energy. Whenever you finish a Long Rest, you can prepare a number of **Ascetic Disciplines** equal to your **Wisdom modifier** (minimum of 1).
+
 :
-They restore their original constitution after finishing a long rest, and cannot be affected by this ability again until then.
+**reach.** the Range of your Ascetic disciplines equals the range of your *unarmed strikes*.
+:
+**Action cost.** An Ascetic discipline may be a *passive* effect that can be used without an action cost, or an *active* effect that requires an action, bonus action, or reaction to grant the benefits of to a target creature.
+:
+**target.** When a Discipline affects another creature, any numerical bonuses, damage reductions, or DCs use your Monk level and ability modifiers.
+:
+**focus point cost**. Ascetic Discipline may cost **Focus Points** when used. 
+{{classTable,wide
+| Discipline name | Action cost | Focus point Cost | Requirement | Effect |
+| :--- | :--- | :---: | :--- | :--- |
+| **Reactive Deflection** | Passive | - | level 3+ | You can use your *Deflect Attacks* (and *Deflect Energy* at Lv 13) reaction when a creature within your reach is hit by an attack. |
+| **Root-breaking Strike** | Passive | - | level 5+ | When you use *Stunning Strike*, force a **Strength** or **wisdom** saving throw instead of Constitution. |
+| **Extend Evasion** | Reaction | 1 FP | level 7+ | As a reaction to an incoming dexterity saving throw, Grant up to **PB** creatures within your reach the benefits of *Evasion* until the start of your next turn. |
+| **Stillness of mind** | Reaction | 1 FP | Level 7+ | When you fail an intelligence, wisdom, or charisma saving throw, you can add one roll of your martial arts die and add that to the result, potentially turning it into a success. |
+| **Stride of the Lotus** | bonus action | 1 FP | level 9+ | creatures within your reach can move across vertical surfaces and liquids with you until the end of your turn. |
+| **Purifying touch** | Passive| 1 FP | level 10+ | At the end of your turn, you can use your *Self-Restoration* feature on 1 creature within your reach. |
+| **Unshakeable Will** | Reaction | 1 FP | level 15+ | When a creature within your reach fails a saving throw, you can expend 1 Focus Point (no action required) to let them reroll it, keeping the new roll. |
+| **Iron Heart** | Passive | - | Lv 18+ | When you activate *Superior Defense*, extend its damage resistance to 1 creature within your reach for the same duration. |
 
+}}
 
 {{pageNumber,auto}}
 
@@ -1023,29 +1041,6 @@ When you take the magic action of your *divine intervention* feature, you can in
 
 \column
 
-## monk
-## level 13: Tongue of sun and moon
-You can communicate through a spiritual connection. When you talk to a creature that speaks at least one language, it hears you speak in its native language, and you hear its reply in yours.
-
-### level 15: sever soul
-You can sever the connection between mind, body and soul, capable of immobilizing a creature with a single strike. When you hit a creature with an Unarmed Strike, you can expend 4 focus points to force that creature to make a charisma saving throw. On a failed save, the creature falls *unconcious*, and cannot be awoken for the next hour.
-:
-On a successful save, you do not expend any focus points, and the creature cannot be the target of this ability for the next minute.
-
-### level 20: Flawless focus
-Your Flurry of Blows, Patient Defense, and Step of the Wind gain the following benefits.
-:
-**Flurry of Blows.** You can expend 1 Focus Point to use Flurry of Blows and make four Unarmed Strikes with it instead of three.
-:
-**Patient Defense.** When you expend a Focus Point to use Patient Defense, you also recover hitpoints equal to two rolls of your martial arts die.
-:
-**Step of the Wind.** When you expend a Focus Point to use Step of the Wind, you can teleport to a point you can see within range, consuming movement as if you were moving normally.
-
-### Weightless throw
-*prerequisite: *
-As an action you can toss an object or willing creature, within your reach and equal to your size or smaller, a number of feet equal to 10 times your dexterity modifier. The creature lands harmlessly on their feet.
-:
-Alternatively, You can also attempt to throw an unwilling target. They must make a strength saving throw. On a failed save, they are thrown.
 
 \page
 
@@ -1115,12 +1110,10 @@ Whilst attuned, our *unarmed strikes* inherit the weapon's following features:
 ...and any additional properties, such as a +1 bonus to attack and damage rolls, an increased crit range, additional damage against a certain creature type, etc. you also gain these benefits, but cannot ignore class, level, attunement, or other restrictions.
 
 ### level 3: Sacred palm
-You channel divine energy through your palm. When you hit a creature with an Unarmed Strike, you can expend 1 Focus Point to deal 1d8 extra radiant damage, and an additional 1d8 against a *fiend* or *undead* creature.
+You channel divine energy through your palm. Once per turn, when you hit a creature with an Unarmed Strike, you can expend 1 Focus Point to deal 2d6 extra radiant damage. You can expend additional focus points, up to a maximum of your *wisdom* modifier, and for each focus point you expend, you add an additional 1d6 extra radiant damage. 
 :
-You can expend a maximum number of focus points on this ability equal to your *wisdom* modifier per turn.
-
+You can use this feature for free, and roll the maximum number of dice once, and you can't do so again until you finish a long rest.
 \column
-
 
 ### level 6: aura of ki 
 You connect your Ki with that of your allies. When you hit a creature with a monk weapon or an unarmed strike, you add your *wisdom* modifier to the damage roll in radiant damage.
@@ -1128,7 +1121,7 @@ You connect your Ki with that of your allies. When you hit a creature with a mon
 Creatures of your choice (excluding you) within 10ft of you can add half this bonus to any attack they hit, including spell attacks.
 
 ### level 11: Flurry of sacred palms
-Your sacred palms now use a roll of your martial arts die in place of the 1d8 per focus point expended.
+Your sacred palms now use a roll of your martial arts die in place of the 1d8. 
 
 ### level 11: Exorcism
 immediately after you hit a creature with an unarmed attack, you can evoke a sacred exorcist's talisman, and expend three focus points to temporarily banish your target. 
@@ -1193,7 +1186,6 @@ You can cast the spell *Resurrection*, but only on your butterflies. You still r
 If you do so, you ressurect the creature that the butterflies used to be before death. When you finish casting, your butterflies coalesce to become a *simulacrum* of the creature, which dissipates back into butterflies after 30 days, or upon death. It has no preference or reason to either live or return to death, and it may be ressurected again.
 :
 Whilst it remains a simulacrum, you cannot use any other feature from this subclass.
-
 
 
 \page
